@@ -1,0 +1,360 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "undergo",
+  "key": "undergo",
+  "created": "2026-11-27T20:41:06.3660878+02:00",
+  "updated": "2026-11-27T20:41:06.3660878+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 1897,
+    "cache_read": 3678,
+    "output": 5437,
+    "cost_usd": 0.1246596
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 1897,
+    "cache_read": 3678,
+    "output": 5437,
+    "cost_usd": 0.1246596
+  },
+  "entry": {
+    "word": "undergo",
+    "lang": "en",
+    "translation": "подвергаться; проходить (через что-то); переносить",
+    "parts_of_speech": [
+      "глагол"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/ˌʌndəˈɡəʊ/",
+        "note": "ударение на последний слог: under-GO"
+      },
+      {
+        "variant": "US",
+        "ipa": "/ˌʌndərˈɡoʊ/",
+        "note": "ударение на последний слог, r произносится"
+      }
+    ],
+    "cefr": "C1",
+    "frequency": {
+      "label": "medium",
+      "rank_approx": 4000,
+      "domains": [
+        "новости",
+        "наука",
+        "медицина",
+        "деловые тексты",
+        "IT-документация"
+      ],
+      "note": "Слово скорее письменное и формальное. В разговоре чаще говорят go through или просто have (have surgery)."
+    },
+    "forms": {
+      "title": "Формы глагола",
+      "items": [
+        {
+          "label": "Infinitive",
+          "value": "undergo"
+        },
+        {
+          "label": "Past Simple",
+          "value": "underwent"
+        },
+        {
+          "label": "Past Participle",
+          "value": "undergone"
+        },
+        {
+          "label": "-ing форма",
+          "value": "undergoing"
+        },
+        {
+          "label": "3-е лицо ед. ч.",
+          "value": "undergoes"
+        }
+      ],
+      "type": "неправильный",
+      "notes": [
+        "Спрягается как go: go → went → gone, поэтому undergo → underwent → undergone.",
+        "В 3-м лице добавляется -es: undergoes (как goes).",
+        "Произношение форм: underwent — UK /ˌʌndəˈwent/, US /ˌʌndərˈwent/; undergone — UK /ˌʌndəˈɡɒn/, US /ˌʌndərˈɡɔːn/."
+      ]
+    },
+    "meanings": [
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "претерпевать, подвергаться (изменениям); проходить (процесс)",
+        "explanation": "Так говорят, когда с чем-то или с кем-то происходит изменение или процесс. Это самое частое значение. Подлежащим часто бывает не человек, а город, компания, система или вещество.",
+        "style": "нейтральное, ближе к формальному",
+        "examples": [
+          {
+            "text": "The city has undergone many changes.",
+            "translation": "Город претерпел много изменений."
+          },
+          {
+            "text": "The company is undergoing a major transformation.",
+            "translation": "Компания проходит через серьёзную трансформацию."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "go through",
+            "cefr": "B2",
+            "note": "разговорнее и проще",
+            "example": {
+              "text": "The city has gone through many changes.",
+              "translation": "Город прошёл через много изменений."
+            }
+          },
+          {
+            "word": "change",
+            "cefr": "A2",
+            "note": "сказать прямо: «изменился»",
+            "example": {
+              "text": "The city has changed a lot.",
+              "translation": "Город сильно изменился."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "перенести (операцию), пройти (лечение)",
+        "explanation": "Медицинский контекст: человек проходит операцию, курс лечения или обследование. Типичное сочетание — undergo surgery.",
+        "style": "нейтральное, часто в новостях и медицине",
+        "examples": [
+          {
+            "text": "She underwent surgery on her knee.",
+            "translation": "Ей сделали операцию на колене."
+          },
+          {
+            "text": "He is undergoing treatment for cancer.",
+            "translation": "Он проходит лечение от рака."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "have",
+            "cefr": "A1",
+            "note": "самый обычный разговорный вариант",
+            "example": {
+              "text": "She had surgery on her knee.",
+              "translation": "Ей сделали операцию на колене."
+            }
+          },
+          {
+            "word": "get",
+            "cefr": "A1",
+            "note": "разговорное, особенно в американском",
+            "example": {
+              "text": "He is getting treatment for cancer.",
+              "translation": "Он проходит лечение от рака."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "проходить (проверку, испытания, обработку, обучение)",
+        "explanation": "Так говорят, когда что-то или кого-то проверяют, тестируют, ремонтируют или обрабатывают. Встречается в технических текстах: про код, системы, плёнку и снимки.",
+        "style": "формальное, техническое",
+        "examples": [
+          {
+            "text": "All code undergoes review before release.",
+            "translation": "Весь код проходит ревью перед релизом."
+          },
+          {
+            "text": "The film undergoes development in the darkroom.",
+            "translation": "Плёнку проявляют в тёмной комнате."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "be + Past Participle (be tested, be reviewed)",
+            "cefr": "B1",
+            "note": "пассив вместо undergo",
+            "example": {
+              "text": "All code is reviewed before release.",
+              "translation": "Весь код проверяют перед релизом."
+            }
+          },
+          {
+            "word": "go through",
+            "cefr": "B2",
+            "example": {
+              "text": "The new app went through a lot of testing.",
+              "translation": "Новое приложение прошло много тестов."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "испытывать, переносить (трудности, страдания)",
+        "explanation": "Так говорят о пережитых тяжёлых испытаниях: лишениях, боли, стрессе. Звучит книжно.",
+        "style": "книжное",
+        "examples": [
+          {
+            "text": "The refugees underwent terrible hardships.",
+            "translation": "Беженцы перенесли ужасные лишения."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "go through",
+            "cefr": "B2",
+            "note": "самый естественный вариант в речи",
+            "example": {
+              "text": "The refugees went through terrible hardships.",
+              "translation": "Беженцы прошли через ужасные лишения."
+            }
+          },
+          {
+            "word": "suffer",
+            "cefr": "B1",
+            "note": "подчёркивает страдание",
+            "example": {
+              "text": "The refugees suffered terrible hardships.",
+              "translation": "Беженцы перенесли ужасные лишения."
+            }
+          }
+        ]
+      }
+    ],
+    "grammar": [
+      "Переходный глагол: дополнение идёт сразу, без предлога. Правильно: undergo surgery, неправильно: undergo through surgery.",
+      "Дополнение — процесс или событие (changes, surgery, testing, repairs), а не человек.",
+      "Пассив практически не используется: не говорят «Surgery was undergone by her». Говорят «She underwent surgery».",
+      "Continuous употребляется, если процесс идёт сейчас: The building is undergoing repairs. — Здание сейчас на ремонте.",
+      "Часто с прилагательными масштаба: undergo major / significant / dramatic changes."
+    ],
+    "collocations": [
+      {
+        "text": "undergo surgery / an operation",
+        "translation": "перенести операцию"
+      },
+      {
+        "text": "undergo treatment",
+        "translation": "проходить лечение"
+      },
+      {
+        "text": "undergo changes",
+        "translation": "претерпевать изменения"
+      },
+      {
+        "text": "undergo a transformation",
+        "translation": "пройти трансформацию, сильно преобразиться"
+      },
+      {
+        "text": "undergo testing / tests",
+        "translation": "проходить испытания, тестирование"
+      },
+      {
+        "text": "undergo repairs / renovation",
+        "translation": "находиться на ремонте, на реконструкции",
+        "note": "обычно в Continuous: is undergoing repairs"
+      },
+      {
+        "text": "undergo training",
+        "translation": "проходить обучение, подготовку"
+      }
+    ],
+    "confusables": [
+      {
+        "words": [
+          "undergo",
+          "undertake"
+        ],
+        "explanation": "Undergo — с тобой что-то происходит, ты проходишь процесс (undergo surgery). Undertake — ты сам берёшься за дело и делаешь его (undertake a project — взяться за проект). Undergo — пассивная роль, undertake — активная."
+      },
+      {
+        "words": [
+          "undergo",
+          "experience",
+          "go through",
+          "suffer"
+        ],
+        "explanation": "Experience — испытать ощущение или событие, нейтрально (experience pain, experience problems). Go through — разговорный аналог undergo, особенно про трудности. Suffer — подчёркивает страдание или ущерб. Undergo — формально и нейтрально: «подвергнуться процессу», без оценки."
+      }
+    ],
+    "etymology": {
+      "source_language": "древнеанглийский",
+      "source_word": "undergān",
+      "literal": "идти под (under + gān «идти»)",
+      "century": "древнеанглийский период, примерно до 11 века",
+      "explanation": "Слово исконно английское: under + go. Идея — «пойти под что-то», то есть оказаться под действием чего-то, подвергнуться. Поэтому и формы как у go: underwent, undergone."
+    },
+    "related": {
+      "simpler": [
+        {
+          "word": "go",
+          "cefr": "A1",
+          "translation": "идти"
+        },
+        {
+          "word": "under",
+          "cefr": "A1",
+          "translation": "под"
+        },
+        {
+          "word": "ongoing",
+          "cefr": "B2",
+          "translation": "продолжающийся, текущий"
+        },
+        {
+          "word": "outgoing",
+          "cefr": "B2",
+          "translation": "общительный; исходящий"
+        }
+      ],
+      "harder": [
+        {
+          "word": "forgo",
+          "cefr": "C2",
+          "translation": "отказаться (от чего-то)"
+        }
+      ],
+      "distant": [
+        {
+          "word": "undertake",
+          "translation": "предпринимать, браться за"
+        },
+        {
+          "word": "undermine",
+          "translation": "подрывать"
+        },
+        {
+          "word": "underground",
+          "translation": "подземный; андеграунд"
+        }
+      ]
+    },
+    "mnemonics": [
+      "«Андеграунд» + go: группа уходит в андеграунд и полностью меняется — undergoes a transformation.",
+      "Under + go = «пойти под нож». В английском есть выражение go under the knife — лечь под нож хирурга. Undergo surgery — ровно это и есть.",
+      "«Андер-ГОУ» ≈ «Андрей, го!»: Андрея зовут «Го!» в операционную, и он проходит операцию."
+    ],
+    "simple_examples": [
+      {
+        "text": "My grandfather underwent heart surgery last year.",
+        "translation": "Мой дедушка перенёс операцию на сердце в прошлом году."
+      },
+      {
+        "text": "The old bridge is undergoing repairs.",
+        "translation": "Старый мост сейчас ремонтируют."
+      },
+      {
+        "text": "The town underwent big changes after the war.",
+        "translation": "Город сильно изменился после войны."
+      }
+    ],
+    "programmer_note": "Undergo часто встречается в технической документации и changelog'ах: «All pull requests undergo code review», «The codebase underwent a major refactor», «The system is undergoing maintenance» (система на техобслуживании). На status-страницах сервисов это почти шаблонная фраза."
+  }
+}

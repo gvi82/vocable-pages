@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-27T18:35:24Z",
+ "generated": "2026-11-27T18:41:06Z",
  "languages": [
   {
    "code": "en",
@@ -67,6 +67,17 @@
    "cefr": "B1",
    "created": "2026-11-27T11:32:39Z",
    "updated": "2026-11-27T11:32:39Z",
+   "image": false,
+   "ru": []
+  },
+  {
+   "lang": "en",
+   "slug": "undergo",
+   "word": "undergo",
+   "translation": "подвергаться; проходить (через что-то); переносить",
+   "cefr": "C1",
+   "created": "2026-11-27T18:41:06Z",
+   "updated": "2026-11-27T18:41:06Z",
    "image": false,
    "ru": []
   },
