@@ -1,0 +1,342 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "excite",
+  "key": "excite",
+  "created": "2026-11-27T19:05:37.441985+02:00",
+  "updated": "2026-11-27T19:05:37.441985+02:00",
+  "model": "claude/opus",
+  "entry": {
+    "word": "excite",
+    "lang": "en",
+    "translation": "волновать; вызывать восторг; возбуждать (интерес)",
+    "parts_of_speech": [
+      "глагол"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/ɪkˈsaɪt/"
+      },
+      {
+        "variant": "US",
+        "ipa": "/ɪkˈsaɪt/"
+      }
+    ],
+    "cefr": "B1",
+    "frequency": {
+      "label": "medium",
+      "rank_approx": 5000,
+      "domains": [
+        "разговор",
+        "СМИ",
+        "реклама",
+        "наука"
+      ],
+      "note": "Формы excited и exciting встречаются гораздо чаще, чем сам глагол excite"
+    },
+    "forms": {
+      "title": "Формы глагола",
+      "items": [
+        {
+          "label": "Infinitive",
+          "value": "excite"
+        },
+        {
+          "label": "Past Simple",
+          "value": "excited"
+        },
+        {
+          "label": "Past Participle",
+          "value": "excited"
+        },
+        {
+          "label": "-ing форма",
+          "value": "exciting"
+        }
+      ],
+      "type": "правильный",
+      "notes": [
+        "Немая e выпадает перед -ing: excite → exciting",
+        "excited и exciting чаще всего работают как прилагательные: «взволнованный» и «увлекательный»"
+      ]
+    },
+    "meanings": [
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B1",
+        "translation": "вызывать восторг, воодушевлять, радовать",
+        "explanation": "Это значит вызвать радостное волнение, обычно в предвкушении чего-то хорошего. Чаще всего глагол встречается в пассиве: be excited about something.",
+        "examples": [
+          {
+            "text": "The idea of working abroad really excites me.",
+            "translation": "Мысль о работе за границей меня очень воодушевляет."
+          },
+          {
+            "text": "The kids were excited about the trip.",
+            "translation": "Дети были в восторге от предстоящей поездки."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "can't wait",
+            "cefr": "A2",
+            "note": "передаёт нетерпеливое предвкушение",
+            "example": {
+              "text": "I can't wait to start working abroad.",
+              "translation": "Не могу дождаться, когда начну работать за границей."
+            }
+          },
+          {
+            "word": "make (someone) happy",
+            "cefr": "A1",
+            "note": "слабее, без оттенка волнения",
+            "example": {
+              "text": "The idea of working abroad makes me happy.",
+              "translation": "Мысль о работе за границей меня радует."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B2",
+        "translation": "возбуждать, вызывать (интерес, любопытство, подозрение, зависть)",
+        "explanation": "Значит вызвать у людей какое-то чувство или реакцию. Чаще всего так говорят про interest, curiosity, suspicion, envy.",
+        "style": "скорее книжное, новости",
+        "examples": [
+          {
+            "text": "The new camera excited a lot of interest.",
+            "translation": "Новая камера вызвала большой интерес."
+          },
+          {
+            "text": "His strange behaviour excited suspicion.",
+            "translation": "Его странное поведение вызвало подозрения."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "attract",
+            "cefr": "B1",
+            "note": "подходит для интереса и внимания",
+            "example": {
+              "text": "The new camera attracted a lot of interest.",
+              "translation": "Новая камера привлекла большой интерес."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B2",
+        "translation": "волновать, будоражить, взвинчивать",
+        "explanation": "Значит вывести из спокойного состояния: сделать слишком активным, нервным или шумным. Часто так говорят о детях, животных и больных.",
+        "examples": [
+          {
+            "text": "Don't excite the dog before bedtime.",
+            "translation": "Не будоражь собаку перед сном."
+          },
+          {
+            "text": "Try not to excite him — he's very ill.",
+            "translation": "Постарайся его не волновать — он очень болен."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "upset",
+            "cefr": "B1",
+            "note": "делает акцент на негативных эмоциях",
+            "example": {
+              "text": "Try not to upset him — he's very ill.",
+              "translation": "Постарайся его не расстраивать — он очень болен."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "возбуждать (сексуально)",
+        "explanation": "Значит вызвать сексуальное желание. В обычной речи excited почти всегда означает «радостно взволнован», а этот смысл понятен из контекста.",
+        "style": "нейтральное, но деликатное",
+        "examples": [
+          {
+            "text": "Some people are excited by danger.",
+            "translation": "Некоторых людей возбуждает опасность."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "turn on",
+            "cefr": "B2",
+            "note": "разговорное",
+            "example": {
+              "text": "Danger turns some people on.",
+              "translation": "Некоторых людей заводит опасность."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C2",
+        "translation": "возбуждать (атом, электрон, нерв); переводить в возбуждённое состояние",
+        "explanation": "Научный термин: передать частице, нерву или системе энергию. Хорошо знаком фотографам: свет, попадая на матрицу камеры, возбуждает электроны в пикселях, и так появляется сигнал.",
+        "style": "научное, техническое",
+        "examples": [
+          {
+            "text": "Light excites electrons in the camera sensor.",
+            "translation": "Свет возбуждает электроны в матрице камеры."
+          },
+          {
+            "text": "The atom is now in an excited state.",
+            "translation": "Теперь атом находится в возбуждённом состоянии."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "give energy to",
+            "cefr": "A2",
+            "note": "описательно, без термина",
+            "example": {
+              "text": "Light gives energy to electrons in the camera sensor.",
+              "translation": "Свет передаёт энергию электронам в матрице камеры."
+            }
+          }
+        ]
+      }
+    ],
+    "grammar": [
+      "Глагол переходный: excite someone/something. Чаще всего он стоит в пассиве или в форме прилагательного excited.",
+      "Предлоги: excited about (событие в будущем), excited by (что вызвало чувство), реже excited at.",
+      "Конструкции: be excited to do something (I'm excited to meet you) и be excited that… (She's excited that she got the job).",
+      "excited описывает того, кто чувствует; exciting описывает то, что вызывает чувство: I'm excited, the film is exciting."
+    ],
+    "collocations": [
+      {
+        "text": "get excited (about something)",
+        "translation": "разволноваться, обрадоваться (чему-то)"
+      },
+      {
+        "text": "nothing to get excited about",
+        "translation": "ничего особенного, не стоит восторгов",
+        "note": "разговорное"
+      },
+      {
+        "text": "excite interest / curiosity",
+        "translation": "вызывать интерес / любопытство"
+      },
+      {
+        "text": "excite suspicion",
+        "translation": "вызывать подозрение"
+      },
+      {
+        "text": "excite the imagination",
+        "translation": "будоражить воображение"
+      },
+      {
+        "text": "excited state",
+        "translation": "возбуждённое состояние",
+        "note": "физика"
+      }
+    ],
+    "confusables": [
+      {
+        "words": [
+          "excited",
+          "exciting"
+        ],
+        "explanation": "excited означает «взволнованный»: так говорят о человеке и его чувствах. exciting означает «захватывающий»: так говорят о том, что вызывает чувство. «I'm exciting» значит «я увлекательный», а не «я взволнован»."
+      },
+      {
+        "words": [
+          "excited",
+          "nervous"
+        ],
+        "explanation": "excited — приятное волнение, предвкушение. nervous — тревожное волнение, страх. Перед экзаменом ты скорее nervous, перед отпуском — excited."
+      },
+      {
+        "words": [
+          "excite",
+          "incite"
+        ],
+        "explanation": "excite значит «вызвать чувство, воодушевить». incite значит «подстрекать к действию», обычно к плохому: incite violence."
+      }
+    ],
+    "etymology": {
+      "source_language": "латынь (через старофранцузский)",
+      "source_word": "excitare",
+      "literal": "вызывать наружу, поднимать, будить",
+      "century": "примерно 14 век",
+      "explanation": "Латинское ex- «наружу» + citare «приводить в движение, звать». Через старофранцузское exciter слово пришло в среднеанглийский. Изначальный образ — «растормошить, поднять»."
+    },
+    "related": {
+      "simpler": [
+        {
+          "word": "excited",
+          "cefr": "A1",
+          "translation": "взволнованный, в восторге"
+        },
+        {
+          "word": "exciting",
+          "cefr": "A1",
+          "translation": "захватывающий, увлекательный"
+        }
+      ],
+      "harder": [
+        {
+          "word": "excitedly",
+          "cefr": "B2",
+          "translation": "взволнованно"
+        },
+        {
+          "word": "excitable",
+          "cefr": "C2",
+          "translation": "легковозбудимый"
+        },
+        {
+          "word": "excitation",
+          "cefr": "C2",
+          "translation": "возбуждение (научн.)"
+        }
+      ],
+      "distant": [
+        {
+          "word": "cite",
+          "translation": "цитировать, ссылаться"
+        },
+        {
+          "word": "recite",
+          "translation": "декламировать"
+        },
+        {
+          "word": "incite",
+          "translation": "подстрекать"
+        },
+        {
+          "word": "resuscitate",
+          "translation": "реанимировать, оживлять"
+        }
+      ]
+    },
+    "mnemonics": [
+      "«Их сайт» — /ɪkˈsaɪt/: представь, как команда конкурентов прыгает до потолка: «Их сайт наконец запустился!» Они excited.",
+      "«Ик! Сайт!» — ты так обрадовался, что твой сайт заработал, что начал икать от восторга.",
+      "«Эк сайт!» — восхищённо: «Эк какой сайт отгрохали!» Он тебя excites."
+    ],
+    "simple_examples": [
+      {
+        "text": "I'm so excited about my new camera!",
+        "translation": "Я так рад своей новой камере!"
+      },
+      {
+        "text": "The news excited everyone in the office.",
+        "translation": "Новость взбудоражила весь офис."
+      },
+      {
+        "text": "Big cities always excite me.",
+        "translation": "Большие города всегда меня воодушевляют."
+      }
+    ]
+  }
+}

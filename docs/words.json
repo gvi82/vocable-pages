@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-27T11:32:39Z",
+ "generated": "2026-11-27T17:05:37Z",
  "languages": [
   {
    "code": "en",
@@ -13,6 +13,17 @@
   }
  ],
  "words": [
+  {
+   "lang": "en",
+   "slug": "excite",
+   "word": "excite",
+   "translation": "волновать; вызывать восторг; возбуждать (интерес)",
+   "cefr": "B1",
+   "created": "2026-11-27T17:05:37Z",
+   "updated": "2026-11-27T17:05:37Z",
+   "image": false,
+   "ru": []
+  },
   {
    "lang": "en",
    "slug": "exposure",
