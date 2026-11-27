@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-27T20:02:53Z",
+ "generated": "2026-11-27T20:03:34Z",
  "languages": [
   {
    "code": "en",
@@ -23,6 +23,17 @@
    "updated": "2026-11-27T20:02:53Z",
    "image": false,
    "brief": true,
+   "ru": []
+  },
+  {
+   "lang": "en",
+   "slug": "encounter",
+   "word": "encounter",
+   "translation": "столкнуться; встретить; встреча",
+   "cefr": "B2",
+   "created": "2026-11-27T20:03:34Z",
+   "updated": "2026-11-27T20:03:34Z",
+   "image": false,
    "ru": []
   },
   {

@@ -1,0 +1,362 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "encounter",
+  "key": "encounter",
+  "created": "2026-11-27T22:03:34.5544915+02:00",
+  "updated": "2026-11-27T22:03:34.5544915+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 1896,
+    "cache_read": 3678,
+    "output": 5563,
+    "cost_usd": 0.1271716
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 1896,
+    "cache_read": 3678,
+    "output": 5563,
+    "cost_usd": 0.1271716
+  },
+  "entry": {
+    "word": "encounter",
+    "lang": "en",
+    "translation": "столкнуться; встретить; встреча",
+    "parts_of_speech": [
+      "глагол",
+      "существительное"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/ɪnˈkaʊntə/",
+        "note": "одинаково для глагола и существительного"
+      },
+      {
+        "variant": "US",
+        "ipa": "/ɪnˈkaʊntər/",
+        "note": "одинаково для глагола и существительного; t часто ослабляется: /ɪnˈkaʊnər/"
+      }
+    ],
+    "cefr": "B2",
+    "frequency": {
+      "label": "high",
+      "rank_approx": 3000,
+      "domains": [
+        "новости",
+        "деловая речь",
+        "академические тексты",
+        "IT (сообщения об ошибках)",
+        "литература"
+      ],
+      "note": "Звучит официальнее, чем meet или have a problem. В бытовом разговоре чаще говорят run into, come across, face."
+    },
+    "forms": {
+      "title": "Формы глагола",
+      "items": [
+        {
+          "label": "Infinitive",
+          "value": "encounter"
+        },
+        {
+          "label": "Past Simple",
+          "value": "encountered"
+        },
+        {
+          "label": "Past Participle",
+          "value": "encountered"
+        },
+        {
+          "label": "-ing форма",
+          "value": "encountering"
+        }
+      ],
+      "type": "правильный",
+      "notes": [
+        "Конечная r не удваивается, потому что ударение не на последнем слоге: encountered, encountering (не encounterred)."
+      ]
+    },
+    "meanings": [
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B2",
+        "translation": "столкнуться (с проблемой, трудностью, ошибкой)",
+        "explanation": "Самое частое значение. Так говорят о неприятностях, которые встретились на пути: проблемы, сопротивление, ошибки, опасность.",
+        "style": "нейтральное, слегка формальное",
+        "examples": [
+          {
+            "text": "We encountered a few problems during the update.",
+            "translation": "Во время обновления мы столкнулись с несколькими проблемами."
+          },
+          {
+            "text": "The plan encountered strong resistance.",
+            "translation": "План встретил сильное сопротивление."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "have",
+            "cefr": "A1",
+            "note": "самый простой и разговорный вариант",
+            "example": {
+              "text": "We had a few problems during the update.",
+              "translation": "Во время обновления у нас было несколько проблем."
+            }
+          },
+          {
+            "word": "face",
+            "cefr": "B1",
+            "note": "подчёркивает, что с трудностью придётся разбираться",
+            "example": {
+              "text": "We faced a few problems during the update.",
+              "translation": "Во время обновления мы столкнулись с несколькими проблемами."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "(неожиданно) встретить, повстречать",
+        "explanation": "Встретить кого-то или что-то случайно, без договорённости. Часто так говорят о животных, незнакомцах, новых явлениях.",
+        "style": "формальное, книжное",
+        "examples": [
+          {
+            "text": "We encountered a bear on the trail.",
+            "translation": "На тропе мы повстречали медведя."
+          },
+          {
+            "text": "It's the strangest bird I've ever encountered.",
+            "translation": "Это самая странная птица, какую я когда-либо встречал."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "meet",
+            "cefr": "A1",
+            "note": "о людях",
+            "example": {
+              "text": "I met an old friend at the station.",
+              "translation": "Я встретил старого друга на вокзале."
+            }
+          },
+          {
+            "word": "see",
+            "cefr": "A1",
+            "note": "о животных и предметах",
+            "example": {
+              "text": "We saw a bear on the trail.",
+              "translation": "На тропе мы увидели медведя."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "B2",
+        "translation": "встреча (обычно неожиданная или короткая)",
+        "explanation": "Случайная, необычная или запоминающаяся встреча с кем-то или чем-то. Исчисляемое.",
+        "examples": [
+          {
+            "text": "I had a strange encounter on the train.",
+            "translation": "В поезде со мной случилась странная встреча."
+          },
+          {
+            "text": "It was a brief encounter, but I remember it.",
+            "translation": "Это была короткая встреча, но я её помню."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "meeting",
+            "cefr": "A2",
+            "note": "без оттенка неожиданности",
+            "example": {
+              "text": "It was a short meeting, but I remember it.",
+              "translation": "Это была короткая встреча, но я её помню."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "B2",
+        "translation": "первое знакомство, опыт (с чем-то)",
+        "explanation": "Момент, когда человек впервые сталкивается с каким-то явлением, искусством, технологией.",
+        "examples": [
+          {
+            "text": "My first encounter with a film camera was at age 10.",
+            "translation": "Впервые я познакомился с плёночной камерой в 10 лет."
+          },
+          {
+            "text": "It was his first encounter with Linux.",
+            "translation": "Это было его первое знакомство с Linux."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "experience",
+            "cefr": "B1",
+            "note": "более общее слово",
+            "example": {
+              "text": "It was his first experience with Linux.",
+              "translation": "Это был его первый опыт работы с Linux."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C1",
+        "translation": "столкновение, стычка",
+        "explanation": "Короткая схватка или конфликт между людьми, армиями, командами.",
+        "style": "книжное, новости",
+        "examples": [
+          {
+            "text": "Two soldiers were hurt in the encounter.",
+            "translation": "В стычке были ранены 2 солдата."
+          },
+          {
+            "text": "It was a tense encounter between the two leaders.",
+            "translation": "Это была напряжённая встреча двух лидеров."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "fight",
+            "cefr": "A2",
+            "note": "прямо о драке или бое",
+            "example": {
+              "text": "Two soldiers were hurt in the fight.",
+              "translation": "В бою были ранены 2 солдата."
+            }
+          }
+        ]
+      }
+    ],
+    "other_meanings": [
+      {
+        "part_of_speech": "существительное",
+        "translation": "встреча с противником, бой",
+        "note": "в компьютерных играх: random encounter — случайная встреча с монстрами"
+      },
+      {
+        "part_of_speech": "существительное",
+        "translation": "приём пациента, визит к врачу",
+        "note": "американская медицинская документация: patient encounter"
+      }
+    ],
+    "grammar": [
+      "Глагол переходный, без предлога: encounter a problem, а не encounter with a problem.",
+      "У существительного предлог with: an encounter with a bear, my first encounter with Python.",
+      "Существительное исчисляемое: an encounter, encounters.",
+      "Часто стоит в пассиве, особенно в текстах и документации: problems that may be encountered — проблемы, с которыми можно столкнуться.",
+      "Ударение одинаковое у глагола и существительного: en-COUN-ter."
+    ],
+    "collocations": [
+      {
+        "text": "encounter problems / difficulties",
+        "translation": "столкнуться с проблемами / трудностями"
+      },
+      {
+        "text": "encounter an error",
+        "translation": "столкнуться с ошибкой",
+        "note": "типично для сообщений программ"
+      },
+      {
+        "text": "encounter resistance / opposition",
+        "translation": "встретить сопротивление"
+      },
+      {
+        "text": "a chance encounter",
+        "translation": "случайная встреча"
+      },
+      {
+        "text": "a close encounter",
+        "translation": "близкий контакт; встреча вплотную",
+        "note": "в том числе с НЛО: «Близкие контакты третьей степени»"
+      },
+      {
+        "text": "a brief encounter",
+        "translation": "мимолётная встреча"
+      },
+      {
+        "text": "first encounter with",
+        "translation": "первое знакомство с"
+      }
+    ],
+    "confusables": [
+      {
+        "words": [
+          "encounter",
+          "meet"
+        ],
+        "explanation": "Meet — обычная встреча, часто договорённая (meet a friend for coffee). Encounter — неожиданная встреча, звучит книжно. О друзьях в кафе encounter не говорят."
+      },
+      {
+        "words": [
+          "encounter",
+          "face"
+        ],
+        "explanation": "Face a problem: проблема перед тобой, и с ней надо разбираться. Encounter a problem: просто наткнулся на неё по ходу дела."
+      },
+      {
+        "words": [
+          "encounter",
+          "come across",
+          "run into"
+        ],
+        "explanation": "Разговорные замены. Come across — случайно найти или наткнуться (come across an old photo). Run into — случайно встретить человека или нарваться на проблему (run into a bug)."
+      }
+    ],
+    "etymology": {
+      "source_language": "старофранцузский",
+      "source_word": "encontrer",
+      "literal": "оказаться напротив, выйти навстречу (in- «в» + contra «против»)",
+      "century": "примерно 13–14 век",
+      "explanation": "Из народной латыни (*incontrare) через старофранцузский. Изначально чаще значило «столкнуться с противником», отсюда значение «стычка». Тот же корень contra есть в counter, contrary, contrast."
+    },
+    "related": {
+      "distant": [
+        {
+          "word": "counter",
+          "translation": "противо-, контр-; счётчик; прилавок"
+        },
+        {
+          "word": "contrary",
+          "translation": "противоположный"
+        },
+        {
+          "word": "contrast",
+          "translation": "контраст"
+        },
+        {
+          "word": "country",
+          "translation": "страна; сельская местность (буквально «земля, лежащая напротив»)"
+        }
+      ]
+    },
+    "mnemonics": [
+      "ин-КАУНТ-ер ≈ «Каунтер-Страйк»: забегаешь за угол и неожиданно сталкиваешься нос к носу с противником. Это и есть encounter.",
+      "Внутри слова сидит counter — «против, контра». Encounter — пойти «в контру», столкнуться лоб в лоб.",
+      "Внутри спрятан count (граф): ночью в замке ты неожиданно встречаешь графа Дракулу. Вот это encounter!"
+    ],
+    "simple_examples": [
+      {
+        "text": "We encountered a problem with the app.",
+        "translation": "Мы столкнулись с проблемой в приложении."
+      },
+      {
+        "text": "I had a strange encounter on the bus.",
+        "translation": "В автобусе со мной случилась странная встреча."
+      },
+      {
+        "text": "Many beginners encounter this error.",
+        "translation": "Многие новички сталкиваются с этой ошибкой."
+      }
+    ],
+    "programmer_note": "Классика сообщений об ошибках: «The server encountered an internal error or misconfiguration» (стандартная страница HTTP 500 в Apache), «An error was encountered», «unexpected token encountered». В документации часто встречается «If you encounter any issues, please open an issue on GitHub»."
+  }
+}
