@@ -1,0 +1,281 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "wage",
+  "key": "wage",
+  "created": "2026-11-27T21:41:26.4214493+02:00",
+  "updated": "2026-11-27T21:41:26.4214493+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 1896,
+    "cache_read": 3678,
+    "output": 5020,
+    "cost_usd": 0.1163116
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 1896,
+    "cache_read": 3678,
+    "output": 5020,
+    "cost_usd": 0.1163116
+  },
+  "entry": {
+    "word": "wage",
+    "lang": "en",
+    "translation": "зарплата; заработная плата; вести (войну, кампанию)",
+    "parts_of_speech": [
+      "существительное",
+      "глагол"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/weɪdʒ/",
+        "note": "одинаково для существительного и глагола"
+      },
+      {
+        "variant": "US",
+        "ipa": "/weɪdʒ/",
+        "note": "одинаково для существительного и глагола"
+      }
+    ],
+    "cefr": "B1",
+    "frequency": {
+      "label": "high",
+      "rank_approx": 2500,
+      "domains": [
+        "новости",
+        "экономика",
+        "работа",
+        "политика"
+      ],
+      "note": "Существительное намного частотнее глагола. Глагол почти всегда стоит в сочетании wage war / wage a campaign."
+    },
+    "forms": {
+      "title": "Формы глагола",
+      "items": [
+        {
+          "label": "Infinitive",
+          "value": "wage"
+        },
+        {
+          "label": "Past Simple",
+          "value": "waged"
+        },
+        {
+          "label": "Past Participle",
+          "value": "waged"
+        },
+        {
+          "label": "-ing форма",
+          "value": "waging"
+        }
+      ],
+      "type": "правильный",
+      "notes": [
+        "Перед -ing конечная e выпадает: wage → waging."
+      ]
+    },
+    "meanings": [
+      {
+        "part_of_speech": "существительное",
+        "cefr": "B1",
+        "translation": "заработная плата, зарплата (почасовая или понедельная)",
+        "explanation": "Деньги за работу, которые обычно считают за час, день или неделю. Чаще говорят о рабочих, продавцах, официантах. Месячный оклад офисного сотрудника — скорее salary.",
+        "examples": [
+          {
+            "text": "He earns a good wage.",
+            "translation": "Он хорошо зарабатывает."
+          },
+          {
+            "text": "Workers want higher wages.",
+            "translation": "Рабочие хотят более высоких зарплат."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "money",
+            "cefr": "A1",
+            "note": "разговорно, без уточнения, как платят",
+            "example": {
+              "text": "He earns good money.",
+              "translation": "Он хорошо зарабатывает."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "вести (войну, борьбу, кампанию)",
+        "explanation": "Долго и упорно вести войну или борьбу против кого-то или чего-то. Дополнение почти всегда war, campaign, battle, struggle.",
+        "style": "формальное, книжное; частое в новостях",
+        "examples": [
+          {
+            "text": "The country waged war for ten years.",
+            "translation": "Страна вела войну 10 лет."
+          },
+          {
+            "text": "They are waging a campaign against smoking.",
+            "translation": "Они ведут кампанию против курения."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "fight",
+            "cefr": "A2",
+            "note": "fight a war / fight against",
+            "example": {
+              "text": "The country fought a war for ten years.",
+              "translation": "Страна вела войну 10 лет."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C2",
+        "translation": "расплата, возмездие (the wages of …)",
+        "explanation": "Неизбежные последствия чьих-то поступков, обычно плохие. Выражение пришло из Библии: «the wages of sin is death» — «возмездие за грех — смерть».",
+        "style": "книжное, литературное",
+        "examples": [
+          {
+            "text": "The wages of sin is death.",
+            "translation": "Возмездие за грех — смерть."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "punishment",
+            "cefr": "B1",
+            "note": "прямо называет наказание",
+            "example": {
+              "text": "Death is the punishment for sin.",
+              "translation": "Смерть — наказание за грех."
+            }
+          }
+        ]
+      }
+    ],
+    "grammar": [
+      "Существительное исчисляемое. Часто стоит во множественном числе: wages (pay wages, wages are low).",
+      "Предлоги: on a low wage — получать низкую зарплату; a wage of $15 an hour — зарплата 15 долларов в час.",
+      "Часто служит определением к другим существительным: wage increase, wage gap, wage cuts.",
+      "Глагол переходный, без предлога: wage war (не wage in war). Против кого — on или against: wage war on drugs.",
+      "В библейском выражении the wages of sin is… глагол стоит в единственном числе."
+    ],
+    "collocations": [
+      {
+        "text": "minimum wage",
+        "translation": "минимальная зарплата",
+        "note": "установленная законом"
+      },
+      {
+        "text": "living wage",
+        "translation": "прожиточная зарплата",
+        "note": "зарплата, на которую реально можно жить"
+      },
+      {
+        "text": "hourly wage",
+        "translation": "почасовая оплата"
+      },
+      {
+        "text": "wage gap",
+        "translation": "разрыв в оплате труда",
+        "note": "например, между мужчинами и женщинами"
+      },
+      {
+        "text": "wage war on/against something",
+        "translation": "вести войну против чего-либо",
+        "note": "и в прямом, и в переносном смысле: wage war on poverty"
+      },
+      {
+        "text": "wage a campaign",
+        "translation": "вести кампанию"
+      },
+      {
+        "text": "wage slave",
+        "translation": "раб зарплаты",
+        "note": "разговорное, ироничное: о том, кто живёт от зарплаты до зарплаты на нелюбимой работе"
+      }
+    ],
+    "confusables": [
+      {
+        "words": [
+          "wage",
+          "salary"
+        ],
+        "explanation": "Wage считают за час, день или неделю, обычно у рабочих и персонала. Salary — фиксированный оклад за месяц или год, у офисных специалистов. У программиста обычно salary."
+      },
+      {
+        "words": [
+          "wage",
+          "pay",
+          "income"
+        ],
+        "explanation": "Pay — общее слово для денег за работу, подходит почти всегда. Income — все доходы человека, включая аренду, проценты и подработки."
+      },
+      {
+        "words": [
+          "wage",
+          "fee"
+        ],
+        "explanation": "Fee — плата за разовую услугу или гонорар (юристу, фрилансеру, за курс). Wage — регулярная оплата наёмного труда."
+      }
+    ],
+    "etymology": {
+      "source_language": "старосеверофранцузский (из франкского)",
+      "source_word": "wage (франкск. *wadi)",
+      "literal": "залог, обязательство, плата",
+      "century": "примерно 14 век",
+      "explanation": "Исходное значение — «залог» (сравни gage, mortgage). Отсюда глагол «давать обязательство», а затем «обязаться вести войну» → wage war. Существительное сместилось к смыслу «плата за труд»."
+    },
+    "related": {
+      "harder": [
+        {
+          "word": "wage earner",
+          "cefr": "C1",
+          "translation": "наёмный работник; кормилец"
+        },
+        {
+          "word": "wager",
+          "cefr": "C2",
+          "translation": "пари, ставка; держать пари"
+        }
+      ],
+      "distant": [
+        {
+          "word": "engage",
+          "translation": "вовлекать; обязываться"
+        },
+        {
+          "word": "mortgage",
+          "translation": "ипотека (букв. «мёртвый залог»)"
+        },
+        {
+          "word": "wedding",
+          "translation": "свадьба (wed — германский родственник со значением «залог, обет»)"
+        }
+      ]
+    },
+    "mnemonics": [
+      "«Вэйдж» ≈ «вей, жди»: рабочий машет («вей!») у окошка кассы и ждёт («жди») свою недельную зарплату.",
+      "wage war звучит почти как «вэйдж вор»: вор ведёт целую войну, чтобы отобрать у всех зарплату."
+    ],
+    "simple_examples": [
+      {
+        "text": "The wage here is ten dollars an hour.",
+        "translation": "Зарплата здесь — 10 долларов в час."
+      },
+      {
+        "text": "She gets her wages every Friday.",
+        "translation": "Она получает зарплату каждую пятницу."
+      },
+      {
+        "text": "Wages are low in this town.",
+        "translation": "В этом городе низкие зарплаты."
+      }
+    ]
+  }
+}
