@@ -1,0 +1,379 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "gather",
+  "key": "gather",
+  "created": "2026-11-27T20:44:06.6995445+02:00",
+  "updated": "2026-11-27T20:44:06.6995445+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 1896,
+    "cache_read": 3678,
+    "output": 5616,
+    "cost_usd": 0.1282316
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 1896,
+    "cache_read": 3678,
+    "output": 5616,
+    "cost_usd": 0.1282316
+  },
+  "entry": {
+    "word": "gather",
+    "lang": "en",
+    "translation": "собирать(ся); понимать, делать вывод; набирать (скорость)",
+    "parts_of_speech": [
+      "глагол",
+      "существительное"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/ˈɡæðə/"
+      },
+      {
+        "variant": "US",
+        "ipa": "/ˈɡæðɚ/"
+      }
+    ],
+    "cefr": "B1",
+    "frequency": {
+      "label": "high",
+      "rank_approx": 2000,
+      "domains": [
+        "разговор",
+        "новости",
+        "художественная литература",
+        "наука и IT (сбор данных)"
+      ]
+    },
+    "forms": {
+      "title": "Формы глагола",
+      "items": [
+        {
+          "label": "Infinitive",
+          "value": "gather"
+        },
+        {
+          "label": "Past Simple",
+          "value": "gathered"
+        },
+        {
+          "label": "Past Participle",
+          "value": "gathered"
+        },
+        {
+          "label": "-ing форма",
+          "value": "gathering"
+        }
+      ],
+      "type": "правильный",
+      "notes": [
+        "Ударение на 1-м слоге, поэтому r не удваивается: gathered, gathering (не gatherred)."
+      ]
+    },
+    "meanings": [
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B1",
+        "translation": "собираться (о людях); собирать (людей)",
+        "explanation": "Когда люди сходятся в одно место, часто вокруг чего-то или кого-то.",
+        "examples": [
+          {
+            "text": "A crowd gathered outside the station.",
+            "translation": "У вокзала собралась толпа."
+          },
+          {
+            "text": "We gathered around the fire.",
+            "translation": "Мы собрались вокруг костра."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "come together",
+            "cefr": "A2",
+            "note": "просто «сойтись вместе»",
+            "example": {
+              "text": "A crowd came together outside the station.",
+              "translation": "У вокзала собралась толпа."
+            }
+          },
+          {
+            "word": "meet",
+            "cefr": "A1",
+            "note": "о заранее назначенной встрече",
+            "example": {
+              "text": "We met around the fire.",
+              "translation": "Мы встретились у костра."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B1",
+        "translation": "собирать (вещи, информацию, данные, свет)",
+        "explanation": "Собирать что-то из разных мест в одно. Часто: gather information, gather data, gather evidence. В фотографии: объектив «собирает» свет.",
+        "examples": [
+          {
+            "text": "We need to gather more data before the release.",
+            "translation": "Перед релизом нам нужно собрать больше данных."
+          },
+          {
+            "text": "A wide aperture gathers more light.",
+            "translation": "Широко открытая диафрагма собирает больше света."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "collect",
+            "cefr": "A2",
+            "note": "почти то же самое, чуть нейтральнее",
+            "example": {
+              "text": "We need to collect more data before the release.",
+              "translation": "Перед релизом нам нужно собрать больше данных."
+            }
+          },
+          {
+            "word": "get",
+            "cefr": "A1",
+            "note": "очень общее «получить»",
+            "example": {
+              "text": "A wide aperture gets more light.",
+              "translation": "Широко открытая диафрагма пропускает больше света."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B2",
+        "translation": "понимать, делать вывод, полагать",
+        "explanation": "Понять что-то из услышанного или увиденного, а не из прямых слов. Часто вводное I gather… — «как я понимаю…».",
+        "examples": [
+          {
+            "text": "I gather you're leaving the company.",
+            "translation": "Как я понимаю, ты уходишь из компании."
+          },
+          {
+            "text": "From his face, I gathered the news was bad.",
+            "translation": "По его лицу я понял, что новости плохие."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "understand",
+            "cefr": "A1",
+            "note": "прямое «понимать»",
+            "example": {
+              "text": "I understand you're leaving the company.",
+              "translation": "Я так понимаю, ты уходишь из компании."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B2",
+        "translation": "набирать (скорость, силу, обороты)",
+        "explanation": "Постепенно увеличивать скорость или силу. Обычно: gather speed, gather momentum, gather strength.",
+        "examples": [
+          {
+            "text": "The train slowly gathered speed.",
+            "translation": "Поезд постепенно набирал скорость."
+          },
+          {
+            "text": "The project is gathering momentum.",
+            "translation": "Проект набирает обороты."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "get faster",
+            "cefr": "A2",
+            "note": "только про скорость",
+            "example": {
+              "text": "The train slowly got faster.",
+              "translation": "Поезд постепенно ускорялся."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B2",
+        "translation": "собирать (урожай, цветы, ягоды)",
+        "explanation": "Собирать растения, плоды, дрова и т. п. в природе.",
+        "examples": [
+          {
+            "text": "The children gathered flowers in the field.",
+            "translation": "Дети собирали цветы в поле."
+          },
+          {
+            "text": "They gathered wood for the fire.",
+            "translation": "Они собрали дров для костра."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "pick",
+            "cefr": "A2",
+            "note": "о цветах, ягодах, фруктах",
+            "example": {
+              "text": "The children picked flowers in the field.",
+              "translation": "Дети рвали цветы в поле."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "собраться (с мыслями, силами, духом)",
+        "explanation": "Внутренне собраться перед трудным делом: gather your thoughts, gather your strength, gather your courage.",
+        "examples": [
+          {
+            "text": "Give me a minute to gather my thoughts.",
+            "translation": "Дай мне минуту собраться с мыслями."
+          },
+          {
+            "text": "She gathered her courage and spoke.",
+            "translation": "Она собралась с духом и заговорила."
+          }
+        ]
+      }
+    ],
+    "other_meanings": [
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "прижать к себе, обнять",
+        "note": "gather somebody in your arms, книжное"
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C2",
+        "translation": "собирать в сборку, присборить",
+        "note": "шитьё"
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C2",
+        "translation": "сборка, складка на ткани",
+        "note": "обычно мн. ч. gathers, шитьё"
+      }
+    ],
+    "grammar": [
+      "Бывает непереходным (People gathered) и переходным (She gathered the papers).",
+      "Предлоги: gather around / round somebody (собраться вокруг), gather from something (понять из чего-то): I gathered from his email that…",
+      "Вводное I gather / as far as I can gather — «насколько я понимаю». В этом значении Continuous не используется.",
+      "gather up — собрать с пола, со стола: gather up your things — собери свои вещи.",
+      "Существительное gathering — встреча, собрание (family gathering — семейное застолье)."
+    ],
+    "collocations": [
+      {
+        "text": "gather information / data",
+        "translation": "собирать информацию / данные"
+      },
+      {
+        "text": "gather dust",
+        "translation": "пылиться",
+        "note": "о ненужных вещах и забытых проектах"
+      },
+      {
+        "text": "gather speed / momentum",
+        "translation": "набирать скорость / обороты"
+      },
+      {
+        "text": "gather round",
+        "translation": "собраться вокруг",
+        "note": "часто призыв: Gather round, everyone!"
+      },
+      {
+        "text": "gather your thoughts",
+        "translation": "собраться с мыслями"
+      },
+      {
+        "text": "as far as I can gather",
+        "translation": "насколько я понимаю"
+      },
+      {
+        "text": "requirements gathering",
+        "translation": "сбор требований",
+        "note": "IT, управление проектами"
+      }
+    ],
+    "confusables": [
+      {
+        "words": [
+          "gather",
+          "collect"
+        ],
+        "explanation": "Collect — систематически собирать, в том числе как хобби (collect stamps), или забирать (collect a parcel). Gather — сводить в одно место разрозненное, особенно людей. Люди gather, марки collect."
+      },
+      {
+        "words": [
+          "gather",
+          "assemble"
+        ],
+        "explanation": "Assemble — формальнее (assemble in the hall). Ещё это «собирать механизм из деталей»: assemble a PC. Gather так не говорят."
+      },
+      {
+        "words": [
+          "gather",
+          "meet"
+        ],
+        "explanation": "Meet — встретиться, часто по договорённости. Gather — сойтись группой, иногда стихийно: толпа gathers, а не meets."
+      }
+    ],
+    "etymology": {
+      "source_language": "древнеанглийский",
+      "source_word": "gaderian / gadrian",
+      "literal": "соединять, собирать вместе",
+      "century": "древнеанглийский период, до 12 века",
+      "explanation": "Родственно слову together (древнеангл. tōgædere). Звук d перешёл в th перед -er примерно в 16 веке, как в father и mother."
+    },
+    "related": {
+      "harder": [
+        {
+          "word": "gathering",
+          "cefr": "B2",
+          "translation": "встреча, собрание"
+        },
+        {
+          "word": "gatherer",
+          "cefr": "C1",
+          "translation": "собиратель (hunter-gatherer — охотник-собиратель)"
+        }
+      ],
+      "distant": [
+        {
+          "word": "together",
+          "translation": "вместе"
+        }
+      ]
+    },
+    "mnemonics": [
+      "gather ≈ to-GATHER ≈ together: собраться вместе. Слова и правда родственники.",
+      "«Гэ́зэ» ≈ «газ»: зимой все соседи gather вокруг одной газовой плиты погреться.",
+      "«Гэ́зэ» ≈ «газе-та»: журналист бегает по городу и gathers новости для газеты."
+    ],
+    "simple_examples": [
+      {
+        "text": "Many people gathered in the square.",
+        "translation": "Много людей собралось на площади."
+      },
+      {
+        "text": "She gathered her books and left.",
+        "translation": "Она собрала свои книги и ушла."
+      },
+      {
+        "text": "We gathered for dinner on Friday.",
+        "translation": "В пятницу мы собрались на ужин."
+      }
+    ],
+    "programmer_note": "В Python asyncio.gather() запускает несколько корутин параллельно и собирает их результаты в список. В параллельных вычислениях (MPI) операция gather собирает данные со всех процессов в один, обратная операция — scatter. Ещё часто встречаются data gathering и requirements gathering."
+  }
+}
