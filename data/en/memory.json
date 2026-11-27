@@ -1,0 +1,278 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "memory",
+  "key": "memory",
+  "ru_aliases": [
+    "воспоминания"
+  ],
+  "created": "2026-11-27T00:30:13.349733+02:00",
+  "updated": "2026-11-27T00:30:13.349733+02:00",
+  "model": "claude/opus",
+  "entry": {
+    "word": "memory",
+    "lang": "en",
+    "translation": "память; воспоминание",
+    "parts_of_speech": [
+      "существительное"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/ˈmeməri/"
+      },
+      {
+        "variant": "US",
+        "ipa": "/ˈmeməri/"
+      }
+    ],
+    "cefr": "B1",
+    "frequency": {
+      "label": "high",
+      "rank_approx": 1000,
+      "domains": [
+        "разговор",
+        "литература",
+        "новости",
+        "IT",
+        "психология"
+      ]
+    },
+    "meanings": [
+      {
+        "part_of_speech": "существительное",
+        "cefr": "B1",
+        "translation": "память (способность помнить)",
+        "explanation": "Способность запоминать и вспоминать. Часто с прилагательными: good, bad, short.",
+        "examples": [
+          {
+            "text": "My grandmother has an amazing memory.",
+            "translation": "У моей бабушки удивительная память."
+          },
+          {
+            "text": "I have a terrible memory for names.",
+            "translation": "У меня ужасная память на имена."
+          }
+        ]
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "B1",
+        "translation": "воспоминание",
+        "explanation": "Конкретное событие или картинка из прошлого, которые человек помнит. В этом значении часто во множественном числе.",
+        "examples": [
+          {
+            "text": "I have happy memories of that summer.",
+            "translation": "У меня счастливые воспоминания о том лете."
+          },
+          {
+            "text": "This song brings back memories.",
+            "translation": "Эта песня навевает воспоминания."
+          }
+        ]
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "B1",
+        "translation": "память (компьютера, устройства)",
+        "explanation": "Место, где компьютер, телефон или камера хранят данные. Сюда относятся оперативная память (RAM) и карта памяти в фотоаппарате.",
+        "examples": [
+          {
+            "text": "This laptop has 16 GB of memory.",
+            "translation": "У этого ноутбука 16 ГБ памяти."
+          },
+          {
+            "text": "My camera's memory card is full.",
+            "translation": "Карта памяти в моём фотоаппарате заполнена."
+          }
+        ]
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "B2",
+        "translation": "память (о ком-то умершем)",
+        "explanation": "То, как помнят человека после его смерти. Обычно в выражении in memory of — «в память о».",
+        "style": "нейтральное, часто торжественное",
+        "examples": [
+          {
+            "text": "They planted a tree in memory of their father.",
+            "translation": "Они посадили дерево в память об отце."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "to remember",
+            "cefr": "A1",
+            "note": "проще перестроить фразу через глагол",
+            "example": {
+              "text": "They planted a tree to remember their father.",
+              "translation": "Они посадили дерево, чтобы помнить об отце."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C1",
+        "translation": "память (период, который люди помнят)",
+        "explanation": "Время, которое ещё помнят живые люди. Обычно в выражениях in living memory, in recent memory.",
+        "style": "скорее письменное, новости",
+        "examples": [
+          {
+            "text": "It was the coldest winter in living memory.",
+            "translation": "Это была самая холодная зима на памяти живущих."
+          }
+        ]
+      }
+    ],
+    "other_meanings": [
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C1",
+        "translation": "память формы (материала)",
+        "note": "свойство материала возвращать форму: memory foam, shape memory"
+      }
+    ],
+    "grammar": [
+      "В значении «способность помнить» обычно с артиклем в единственном числе: a good memory, a bad memory (не «good memory» без артикля).",
+      "В значении «воспоминание» — исчисляемое, часто во множественном числе: memories (y → ies).",
+      "Компьютерная память — неисчисляемое: 8 GB of memory, not enough memory.",
+      "Предлоги: memory for (память на что-то): a memory for faces; memory of (воспоминание о чём-то): memories of childhood.",
+      "in memory of somebody — «в память о ком-то»; from memory — «по памяти, наизусть»."
+    ],
+    "collocations": [
+      {
+        "text": "lose your memory",
+        "translation": "потерять память"
+      },
+      {
+        "text": "from memory",
+        "translation": "по памяти, наизусть",
+        "note": "play / draw / recite from memory"
+      },
+      {
+        "text": "bring back memories",
+        "translation": "навевать воспоминания"
+      },
+      {
+        "text": "short-term / long-term memory",
+        "translation": "кратковременная / долговременная память"
+      },
+      {
+        "text": "if my memory serves me (right)",
+        "translation": "если память мне не изменяет"
+      },
+      {
+        "text": "in memory of",
+        "translation": "в память о"
+      },
+      {
+        "text": "memory leak",
+        "translation": "утечка памяти",
+        "note": "IT"
+      }
+    ],
+    "confusables": [
+      {
+        "words": [
+          "memory",
+          "souvenir"
+        ],
+        "explanation": "«Взять на память» (предмет) — take something as a souvenir или as a keepsake, а не «for memory». Memory — это само воспоминание в голове, а не вещь."
+      },
+      {
+        "words": [
+          "memory",
+          "memoir"
+        ],
+        "explanation": "Memoirs — мемуары, книга воспоминаний о своей жизни. Memory — память или отдельное воспоминание."
+      },
+      {
+        "words": [
+          "memory",
+          "memorial"
+        ],
+        "explanation": "Memorial — памятник, мемориал (камень, здание). Memory — память о человеке: a memorial to the soldiers = памятник солдатам; in memory of the soldiers = в память о солдатах."
+      },
+      {
+        "words": [
+          "memory",
+          "remembrance"
+        ],
+        "explanation": "Remembrance — книжное и торжественное слово: память о погибших, поминовение (Remembrance Day). В обычной речи говорят memory."
+      }
+    ],
+    "etymology": {
+      "source_language": "латынь (через старофранцузский)",
+      "source_word": "memoria (от memor)",
+      "literal": "память; от memor — «помнящий»",
+      "century": "примерно 13–14 век",
+      "explanation": "Латинское memoria перешло в старофранцузский как memorie, а оттуда в среднеанглийский. От того же корня memor произошло и remember: латинское rememorari означало «снова вспоминать»."
+    },
+    "related": {
+      "simpler": [
+        {
+          "word": "remember",
+          "cefr": "A1",
+          "translation": "помнить, вспоминать"
+        }
+      ],
+      "harder": [
+        {
+          "word": "memorable",
+          "cefr": "B2",
+          "translation": "запоминающийся"
+        },
+        {
+          "word": "memorize",
+          "cefr": "B2",
+          "translation": "запоминать, заучивать (брит. memorise)"
+        },
+        {
+          "word": "memorial",
+          "cefr": "C1",
+          "translation": "мемориал, памятник"
+        },
+        {
+          "word": "commemorate",
+          "cefr": "C2",
+          "translation": "чтить память, отмечать годовщину"
+        }
+      ],
+      "distant": [
+        {
+          "word": "memo",
+          "translation": "служебная записка (от memorandum — «то, что надо помнить»)"
+        },
+        {
+          "word": "memoir",
+          "translation": "мемуары"
+        },
+        {
+          "word": "remembrance",
+          "translation": "память, поминовение"
+        }
+      ]
+    },
+    "mnemonics": [
+      "«МЕМы + мОРе» → «мемори»: в памяти телефона целое море мемов, и памяти больше не осталось.",
+      "«МЭ-МЭРИ»: бабушка Мэри помнит всё, у неё лучшая memory в деревне.",
+      "Похоже на «мемуары»: мемуары пишут по памяти, из воспоминаний."
+    ],
+    "simple_examples": [
+      {
+        "text": "I have a bad memory.",
+        "translation": "У меня плохая память."
+      },
+      {
+        "text": "These photos bring back good memories.",
+        "translation": "Эти фото навевают хорошие воспоминания."
+      },
+      {
+        "text": "My phone is out of memory.",
+        "translation": "В моём телефоне закончилась память."
+      }
+    ],
+    "programmer_note": "Базовый IT-термин: memory leak (утечка памяти), memory allocation (выделение памяти), stack и heap memory, ошибка Out of memory / OutOfMemoryError. От того же корня через memo происходит memoization — кэширование результатов функции, то есть функция «помнит» уже вычисленные значения."
+  }
+}
