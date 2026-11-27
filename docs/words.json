@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-27T09:34:45Z",
+ "generated": "2026-11-27T11:32:39Z",
  "languages": [
   {
    "code": "en",
@@ -36,6 +36,17 @@
    "ru": [
     "воспоминания"
    ]
+  },
+  {
+   "lang": "en",
+   "slug": "spread",
+   "word": "spread",
+   "translation": "распространять(ся); намазывать; раскладывать",
+   "cefr": "B1",
+   "created": "2026-11-27T11:32:39Z",
+   "updated": "2026-11-27T11:32:39Z",
+   "image": false,
+   "ru": []
   },
   {
    "lang": "lt",

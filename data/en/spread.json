@@ -1,0 +1,373 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "spread",
+  "key": "spread",
+  "created": "2026-11-27T13:32:39.1564922+02:00",
+  "updated": "2026-11-27T13:32:39.1564922+02:00",
+  "model": "claude/opus",
+  "entry": {
+    "word": "spread",
+    "lang": "en",
+    "translation": "распространять(ся); намазывать; раскладывать",
+    "parts_of_speech": [
+      "глагол",
+      "существительное"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/spred/",
+        "note": "одинаково для глагола и существительного"
+      },
+      {
+        "variant": "US",
+        "ipa": "/spred/",
+        "note": "одинаково для глагола и существительного"
+      }
+    ],
+    "cefr": "B1",
+    "frequency": {
+      "label": "high",
+      "rank_approx": 1800,
+      "domains": [
+        "новости",
+        "медицина",
+        "разговор",
+        "кулинария",
+        "финансы",
+        "IT"
+      ],
+      "note": "Особенно часто встречается в новостях о болезнях, пожарах и слухах."
+    },
+    "forms": {
+      "title": "Формы глагола",
+      "items": [
+        {
+          "label": "Infinitive",
+          "value": "spread"
+        },
+        {
+          "label": "Past Simple",
+          "value": "spread"
+        },
+        {
+          "label": "Past Participle",
+          "value": "spread"
+        },
+        {
+          "label": "-ing форма",
+          "value": "spreading"
+        }
+      ],
+      "type": "неправильный",
+      "notes": [
+        "Все 3 формы одинаковые, как у cut, put, set.",
+        "В 3 лице настоящего времени — spreads. Поэтому «It spread quickly» без -s — это прошедшее время."
+      ]
+    },
+    "meanings": [
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B1",
+        "translation": "распространяться; распространять",
+        "explanation": "Так говорят, когда что-то охватывает всё бо́льшую площадь или всё больше людей: болезнь, огонь, новости, слухи, идеи.",
+        "examples": [
+          {
+            "text": "The fire spread to the next house.",
+            "translation": "Огонь перекинулся на соседний дом."
+          },
+          {
+            "text": "Please don't spread this news.",
+            "translation": "Пожалуйста, не распространяй эту новость."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "move",
+            "cefr": "A1",
+            "note": "о болезни или огне: перешёл в другое место",
+            "example": {
+              "text": "The virus moved to other cities.",
+              "translation": "Вирус перешёл в другие города."
+            }
+          },
+          {
+            "word": "tell",
+            "cefr": "A1",
+            "note": "о новостях и секретах",
+            "example": {
+              "text": "Please don't tell anyone this news.",
+              "translation": "Пожалуйста, никому не рассказывай эту новость."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B1",
+        "translation": "намазывать",
+        "explanation": "Наносить что-то мягкое тонким слоем на поверхность: масло, джем, крем, клей.",
+        "examples": [
+          {
+            "text": "She spread butter on the toast.",
+            "translation": "Она намазала масло на тост."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "put",
+            "cefr": "A1",
+            "note": "менее точно, но понятно",
+            "example": {
+              "text": "She put butter on the toast.",
+              "translation": "Она положила масло на тост."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B2",
+        "translation": "раскладывать; расстилать; раскидывать (руки), расправлять (крылья)",
+        "explanation": "Раскрыть или разложить что-то так, чтобы оно заняло больше места: карту, скатерть, покрывало, руки, крылья.",
+        "examples": [
+          {
+            "text": "We spread a blanket on the grass.",
+            "translation": "Мы расстелили плед на траве."
+          },
+          {
+            "text": "The bird spread its wings.",
+            "translation": "Птица расправила крылья."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "open",
+            "cefr": "A1",
+            "note": "о карте, руках, крыльях",
+            "example": {
+              "text": "The bird opened its wings.",
+              "translation": "Птица раскрыла крылья."
+            }
+          },
+          {
+            "word": "put",
+            "cefr": "A1",
+            "note": "о пледе, скатерти",
+            "example": {
+              "text": "We put a blanket on the grass.",
+              "translation": "Мы положили плед на траву."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "B2",
+        "translation": "распространение",
+        "explanation": "Процесс, когда что-то охватывает всё больше мест или людей. Обычно в конструкции the spread of something.",
+        "examples": [
+          {
+            "text": "Masks slow the spread of the virus.",
+            "translation": "Маски замедляют распространение вируса."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "growth",
+            "cefr": "B1",
+            "note": "рост, увеличение",
+            "example": {
+              "text": "Masks slow the growth of the virus.",
+              "translation": "Маски замедляют рост вируса."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B2",
+        "translation": "распределять (по времени, между людьми)",
+        "explanation": "Разделить работу, оплату или нагрузку на части. Обычно spread something over/across something.",
+        "examples": [
+          {
+            "text": "You can spread the payments over 12 months.",
+            "translation": "Можно распределить платежи на 12 месяцев."
+          },
+          {
+            "text": "Let's spread the work across the team.",
+            "translation": "Давай распределим работу по команде."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "divide",
+            "cefr": "A2",
+            "note": "разделить на части",
+            "example": {
+              "text": "Let's divide the work between the team.",
+              "translation": "Давай разделим работу между членами команды."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C1",
+        "translation": "разворот (в журнале, книге); материал на развороте",
+        "explanation": "2 соседние страницы, свёрстанные как единое целое: большая фотография или фоторепортаж. Часто: a two-page spread, a photo spread.",
+        "examples": [
+          {
+            "text": "Her photos got a two-page spread in the magazine.",
+            "translation": "Её фотографии напечатали в журнале на целом развороте."
+          }
+        ]
+      }
+    ],
+    "other_meanings": [
+      {
+        "part_of_speech": "существительное",
+        "cefr": "B2",
+        "translation": "намазка, паста для бутербродов",
+        "note": "cheese spread, chocolate spread"
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C1",
+        "translation": "разброс, диапазон",
+        "note": "статистика: a wide spread of values"
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C1",
+        "translation": "спред",
+        "note": "финансы: разница между ценой покупки и продажи"
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C1",
+        "translation": "обильное угощение, накрытый стол",
+        "note": "разговорное: What a lovely spread!"
+      }
+    ],
+    "grammar": [
+      "Глагол бывает непереходным (The news spread fast) и переходным (They spread the news).",
+      "Предлоги: spread to (перекинуться на что-то), spread across/through (распространиться по), spread something on/over (намазать на), spread something with (намазать чем-то: spread bread with jam).",
+      "Фразовый глагол spread out: 1) рассредоточиться (The police spread out); 2) разложить (spread out the map).",
+      "Существительное в значении «распространение» — неисчисляемое (the spread of the disease). В значениях «разворот», «намазка», «угощение» — исчисляемое (a spread, spreads).",
+      "Пассив обычный: The disease is spread by mosquitoes — Болезнь переносят комары."
+    ],
+    "collocations": [
+      {
+        "text": "spread the word",
+        "translation": "рассказать всем, распространить информацию",
+        "note": "очень частое, нейтрально-разговорное"
+      },
+      {
+        "text": "spread like wildfire",
+        "translation": "распространиться молниеносно",
+        "note": "о слухах, новостях, трендах"
+      },
+      {
+        "text": "spread rumours (US rumors)",
+        "translation": "распускать слухи"
+      },
+      {
+        "text": "spread your wings",
+        "translation": "расправить крылья; начать самостоятельную жизнь",
+        "note": "в переносном смысле"
+      },
+      {
+        "text": "spread yourself too thin",
+        "translation": "браться за слишком многое сразу",
+        "note": "разговорное"
+      },
+      {
+        "text": "a two-page spread",
+        "translation": "разворот на 2 страницы"
+      },
+      {
+        "text": "middle-age spread",
+        "translation": "полнота среднего возраста, «животик»",
+        "note": "шутливое"
+      }
+    ],
+    "confusables": [
+      {
+        "words": [
+          "spread",
+          "distribute"
+        ],
+        "explanation": "distribute — целенаправленно раздавать или распределять между людьми (distribute leaflets, distribute files). spread — что-то расходится само (болезнь, слух) или распределяется по поверхности либо по времени."
+      },
+      {
+        "words": [
+          "spread",
+          "scatter"
+        ],
+        "explanation": "scatter — разбрасывать беспорядочно, в разные стороны (scatter seeds, scatter toys). spread — раскладывать ровно, слоем или широко (spread butter, spread a map)."
+      },
+      {
+        "words": [
+          "spread",
+          "spray"
+        ],
+        "explanation": "spray — распылять жидкость (spray paint). spread — намазывать или распространять. Слова звучат похоже, но spray всегда про брызги."
+      }
+    ],
+    "false_friends": [
+      {
+        "word": "spread",
+        "looks_like": "спред",
+        "explanation": "По-русски «спред» — обычно смесь сливочного масла с растительными жирами (или финансовый термин). Английское spread как еда — любая намазка: cheese spread, chocolate spread. А чаще всего spread — глагол «распространяться»."
+      }
+    ],
+    "etymology": {
+      "source_language": "древнеанглийский",
+      "source_word": "sprǣdan",
+      "literal": "расстилать, растягивать",
+      "century": "древнеанглийский период, до 12 века",
+      "explanation": "Германское слово, родственное нидерландскому spreiden и немецкому spreiten (расстилать). Исходное значение «расстилать» (ткань, сеть) позже расширилось до «распространяться» (о новостях, болезнях)."
+    },
+    "related": {
+      "harder": [
+        {
+          "word": "widespread",
+          "cefr": "B2",
+          "translation": "широко распространённый"
+        },
+        {
+          "word": "spreadsheet",
+          "cefr": "B2",
+          "translation": "электронная таблица"
+        },
+        {
+          "word": "outspread",
+          "cefr": "C2",
+          "translation": "раскинутый, распростёртый"
+        }
+      ]
+    },
+    "mnemonics": [
+      "spread ≈ «с-бред»: один человек сказал бред — и бред распространился по всему интернету, как вирус. Spread rumours — распускать бред.",
+      "spread ≈ «спред»: намазываешь спред на хлеб, и он расползается по всему бутерброду, с края до края.",
+      "spread ≈ «спрей»: пшикнул спрей в углу — запах распространился по всей комнате."
+    ],
+    "simple_examples": [
+      {
+        "text": "Bad news spreads fast.",
+        "translation": "Плохие новости распространяются быстро."
+      },
+      {
+        "text": "He spread jam on his bread.",
+        "translation": "Он намазал джем на хлеб."
+      },
+      {
+        "text": "The cold spread through the whole office.",
+        "translation": "Простуда распространилась по всему офису."
+      }
+    ],
+    "programmer_note": "В JavaScript есть spread syntax (spread operator) — оператор ..., который «раскладывает» массив или объект на элементы: [...arr, 4], {...obj}. Spreadsheet — электронная таблица (Excel, Google Sheets). Также говорят spread the load across servers — распределить нагрузку по серверам."
+  }
+}
