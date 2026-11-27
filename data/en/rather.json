@@ -1,0 +1,342 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "rather",
+  "key": "rather",
+  "created": "2026-11-27T21:30:09.7235553+02:00",
+  "updated": "2026-11-27T21:30:09.7235553+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 1896,
+    "cache_read": 3678,
+    "output": 5648,
+    "cost_usd": 0.1288716
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 1896,
+    "cache_read": 3678,
+    "output": 5648,
+    "cost_usd": 0.1288716
+  },
+  "entry": {
+    "word": "rather",
+    "lang": "en",
+    "translation": "скорее; довольно; лучше (бы)",
+    "parts_of_speech": [
+      "наречие",
+      "междометие"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/ˈrɑːðə/",
+        "note": "наречие, основные значения"
+      },
+      {
+        "variant": "US",
+        "ipa": "/ˈræðər/",
+        "note": "наречие, основные значения"
+      },
+      {
+        "variant": "UK",
+        "ipa": "/ˌrɑːˈðɜː/",
+        "note": "междометие «Rather!» («Ещё бы!»), ударение на 2-м слоге; устаревшее"
+      }
+    ],
+    "cefr": "B1",
+    "frequency": {
+      "label": "very_high",
+      "rank_approx": 900,
+      "domains": [
+        "разговор",
+        "письменная речь",
+        "академические тексты",
+        "новости"
+      ],
+      "note": "«rather than» очень частотно в академических и деловых текстах. «Rather» в значении «довольно» звучит более по-британски."
+    },
+    "meanings": [
+      {
+        "part_of_speech": "наречие",
+        "cefr": "B2",
+        "translation": "вместо того чтобы; а не",
+        "explanation": "Конструкция «rather than»: противопоставляет 2 варианта и показывает, какой выбран, а какой нет.",
+        "examples": [
+          {
+            "text": "Let's meet online rather than in the office.",
+            "translation": "Давай встретимся онлайн, а не в офисе."
+          },
+          {
+            "text": "Rather than wait, he left.",
+            "translation": "Вместо того чтобы ждать, он ушёл."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "not",
+            "cefr": "A1",
+            "note": "проще перестроить фразу через отрицание",
+            "example": {
+              "text": "Let's meet online, not in the office.",
+              "translation": "Давай встретимся онлайн, не в офисе."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "наречие",
+        "cefr": "B1",
+        "translation": "довольно; весьма; скорее",
+        "explanation": "Усиливает прилагательное или наречие. Часто звучит с оттенком удивления или неодобрения, особенно в британском английском.",
+        "examples": [
+          {
+            "text": "It's rather cold today.",
+            "translation": "Сегодня довольно холодно."
+          },
+          {
+            "text": "The photo came out rather dark.",
+            "translation": "Фото получилось довольно тёмным."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "quite",
+            "cefr": "A2",
+            "note": "почти то же, чуть нейтральнее",
+            "example": {
+              "text": "It's quite cold today.",
+              "translation": "Сегодня довольно холодно."
+            }
+          },
+          {
+            "word": "very",
+            "cefr": "A1",
+            "note": "сильнее, без оттенка удивления",
+            "example": {
+              "text": "The photo came out very dark.",
+              "translation": "Фото получилось очень тёмным."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "наречие",
+        "cefr": "B1",
+        "translation": "лучше бы; предпочёл бы",
+        "explanation": "Конструкция «would rather» (в речи «I'd rather»): говорим, что предпочитаем, чего хотим больше.",
+        "examples": [
+          {
+            "text": "I'd rather stay at home tonight.",
+            "translation": "Я бы лучше остался сегодня дома."
+          },
+          {
+            "text": "I'd rather not talk about it.",
+            "translation": "Я бы предпочёл не говорить об этом."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "prefer",
+            "cefr": "A2",
+            "note": "чуть формальнее, без «бы»",
+            "example": {
+              "text": "I prefer to stay at home tonight.",
+              "translation": "Я предпочитаю остаться сегодня дома."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "наречие",
+        "cefr": "B2",
+        "translation": "скорее; пожалуй (с глаголом)",
+        "explanation": "Смягчает глагол чувства или мнения: like, enjoy, think, hope. Типично для британской речи.",
+        "style": "скорее британское",
+        "examples": [
+          {
+            "text": "I rather like this old camera.",
+            "translation": "Мне, пожалуй, нравится эта старая камера."
+          },
+          {
+            "text": "I rather think he's right.",
+            "translation": "Я склоняюсь к тому, что он прав."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "quite",
+            "cefr": "A2",
+            "note": "в британском «I quite like» — почти то же",
+            "example": {
+              "text": "I quite like this old camera.",
+              "translation": "Мне вполне нравится эта старая камера."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "наречие",
+        "cefr": "B2",
+        "translation": "точнее; вернее",
+        "explanation": "«Or rather»: поправляем себя или уточняем только что сказанное.",
+        "examples": [
+          {
+            "text": "See you on Monday, or rather Tuesday.",
+            "translation": "Увидимся в понедельник, вернее, во вторник."
+          },
+          {
+            "text": "He's my friend, or rather my colleague.",
+            "translation": "Он мой друг, точнее, коллега."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "I mean",
+            "cefr": "A2",
+            "note": "разговорная поправка",
+            "example": {
+              "text": "See you on Monday, I mean, Tuesday.",
+              "translation": "Увидимся в понедельник, то есть во вторник."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "наречие",
+        "cefr": "C1",
+        "translation": "напротив; наоборот; на самом деле",
+        "explanation": "Стоит в начале предложения после отрицания и вводит правильный вариант вместо отвергнутого.",
+        "style": "книжное, формальное",
+        "examples": [
+          {
+            "text": "The problem isn't the code. Rather, it's the data.",
+            "translation": "Проблема не в коде. Скорее, в данных."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "actually",
+            "cefr": "A2",
+            "note": "разговорный аналог",
+            "example": {
+              "text": "The problem isn't the code. Actually, it's the data.",
+              "translation": "Проблема не в коде. На самом деле — в данных."
+            }
+          }
+        ]
+      }
+    ],
+    "other_meanings": [
+      {
+        "part_of_speech": "междометие",
+        "cefr": "C2",
+        "translation": "ещё бы!; конечно!",
+        "note": "восторженное «да», устаревшее британское"
+      }
+    ],
+    "grammar": [
+      "would rather + инфинитив без to: I'd rather go (не «to go»).",
+      "would rather + кто-то + Past Simple — когда хотим, чтобы другой сделал иначе: I'd rather you didn't smoke here.",
+      "would rather … than …: I'd rather walk than take the bus. После than тоже инфинитив без to.",
+      "Отрицание ставится после rather: I'd rather not (а не «I wouldn't rather»).",
+      "rather than + инфинитив без to или -ing: Rather than wait / waiting, he left.",
+      "Возможны 2 порядка слов: rather a long time и a rather long time.",
+      "Сочетается со сравнительной степенью и с too: rather better, rather more, rather too long (very так не употребляется: нельзя «very better»).",
+      "Само rather не имеет степеней сравнения: оно уже исторически сравнительная форма."
+    ],
+    "collocations": [
+      {
+        "text": "would rather / I'd rather",
+        "translation": "лучше бы; я бы предпочёл"
+      },
+      {
+        "text": "rather than",
+        "translation": "вместо того чтобы; а не"
+      },
+      {
+        "text": "or rather",
+        "translation": "точнее; вернее"
+      },
+      {
+        "text": "I'd rather not",
+        "translation": "лучше не надо; я бы не хотел",
+        "note": "вежливый отказ"
+      },
+      {
+        "text": "rather a lot",
+        "translation": "довольно много"
+      },
+      {
+        "text": "rather too",
+        "translation": "слишком уж",
+        "note": "rather too expensive — слишком уж дорого"
+      },
+      {
+        "text": "rather you than me",
+        "translation": "лучше ты, чем я; не завидую",
+        "note": "разговорное, когда кому-то предстоит неприятное дело"
+      }
+    ],
+    "confusables": [
+      {
+        "words": [
+          "rather",
+          "quite",
+          "fairly",
+          "pretty"
+        ],
+        "explanation": "Все значат «довольно». Fairly — слабее всего, нейтрально. Quite — чуть сильнее. Pretty — разговорное. Rather — сильнее, часто с оттенком «больше, чем ожидал» или неодобрения: rather expensive — дороговато."
+      },
+      {
+        "words": [
+          "would rather",
+          "prefer"
+        ],
+        "explanation": "Would rather — про конкретный выбор сейчас, после него инфинитив без to: I'd rather stay. Prefer — про общие предпочтения, после него to или -ing: I prefer to stay / I prefer staying. Конструкции разные: prefer X to Y, а would rather X than Y."
+      },
+      {
+        "words": [
+          "rather than",
+          "instead of"
+        ],
+        "explanation": "Instead of — предлог, после него существительное или -ing: instead of coffee. Rather than гибче: после него можно поставить и инфинитив, и прилагательное, и целую фразу: online rather than in the office."
+      }
+    ],
+    "etymology": {
+      "source_language": "древнеанглийский",
+      "source_word": "hraþor",
+      "literal": "скорее, быстрее (сравнительная степень от hraþe — «быстро, рано»)",
+      "century": "древнеанглийский период (до 12 века)",
+      "explanation": "Путь значения такой же, как у русского «скорее»: от «быстрее» к «охотнее, предпочтительнее» и дальше к «в большей степени, довольно». I'd rather буквально значит «я бы скорее»."
+    },
+    "related": {
+      "distant": [
+        {
+          "word": "rathe",
+          "translation": "(устар., поэт.) ранний, быстрый — исходное слово, от которого rather образовано как сравнительная степень"
+        }
+      ]
+    },
+    "mnemonics": [
+      "Буквально rather — «скорее», как и по-русски: «Я бы скорее остался дома» = I'd rather stay at home. Запомни, что это одно и то же слово-мысль.",
+      "«Ра́зе» → «разве»: «Разве я пойду под дождь? Я бы лучше (rather) остался дома». Представь кота, который смотрит на ливень за окном и возмущённо фыркает: «Разве?!»",
+      "«Ра́зер» → «раз»: «Раз уж выбирать — я бы лучше…» Каждый раз, когда выбираешь из 2 вариантов, говори «раз-зер» и показывай на тот, что получше."
+    ],
+    "simple_examples": [
+      {
+        "text": "I'd rather have tea, please.",
+        "translation": "Я бы лучше выпил чаю, пожалуйста."
+      },
+      {
+        "text": "This lens is rather heavy.",
+        "translation": "Этот объектив довольно тяжёлый."
+      },
+      {
+        "text": "Let's walk rather than take a taxi.",
+        "translation": "Давай пойдём пешком, а не поедем на такси."
+      }
+    ]
+  }
+}
