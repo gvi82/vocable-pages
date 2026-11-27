@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-27T20:24:59Z",
+ "generated": "2026-11-27T22:25:23Z",
  "languages": [
   {
    "code": "en",
@@ -78,6 +78,18 @@
    "created": "2026-11-27T18:44:06Z",
    "updated": "2026-11-27T18:44:06Z",
    "image": false,
+   "ru": []
+  },
+  {
+   "lang": "en",
+   "slug": "melt",
+   "word": "melt",
+   "translation": "таять; плавиться; растапливать",
+   "cefr": "B1",
+   "created": "2026-11-27T22:25:23Z",
+   "updated": "2026-11-27T22:25:23Z",
+   "image": false,
+   "brief": true,
    "ru": []
   },
   {

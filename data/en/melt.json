@@ -1,0 +1,152 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "melt",
+  "key": "melt",
+  "created": "2026-11-28T00:25:23.4007496+02:00",
+  "updated": "2026-11-28T00:25:23.4007496+02:00",
+  "brief": true,
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 6117,
+    "output": 2116,
+    "cost_usd": 0.091264
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 6117,
+    "output": 2116,
+    "cost_usd": 0.091264
+  },
+  "entry": {
+    "word": "melt",
+    "lang": "en",
+    "translation": "таять; плавиться; растапливать",
+    "parts_of_speech": [
+      "глагол",
+      "существительное"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/melt/"
+      },
+      {
+        "variant": "US",
+        "ipa": "/melt/"
+      }
+    ],
+    "cefr": "B1",
+    "frequency": {
+      "label": "medium",
+      "rank_approx": 5000,
+      "domains": [
+        "разговор",
+        "кулинария",
+        "наука",
+        "новости о климате",
+        "художественная литература"
+      ]
+    },
+    "forms": {
+      "title": "Формы глагола",
+      "items": [
+        {
+          "label": "Infinitive",
+          "value": "melt"
+        },
+        {
+          "label": "Past Simple",
+          "value": "melted"
+        },
+        {
+          "label": "Past Participle",
+          "value": "melted"
+        },
+        {
+          "label": "-ing форма",
+          "value": "melting"
+        }
+      ],
+      "type": "правильный",
+      "notes": [
+        "Есть старое причастие molten. Сегодня это только прилагательное про металл, лаву и стекло: molten lava (расплавленная лава), molten steel (расплавленная сталь).",
+        "Про еду, лёд и снег говорят melted: melted butter (растопленное масло), melted cheese (расплавленный сыр)."
+      ]
+    },
+    "meanings": [
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B1",
+        "translation": "таять, плавиться; растапливать, расплавлять",
+        "explanation": "Твёрдое вещество от тепла становится жидким. Так говорят про лёд, снег, масло, шоколад, сыр, металл. Без дополнения это «таять / плавиться» само по себе, с дополнением — «растопить что-то».",
+        "examples": [
+          {
+            "text": "The snow melted quickly in the sun.",
+            "translation": "Снег быстро растаял на солнце."
+          },
+          {
+            "text": "Melt the butter in a small pan.",
+            "translation": "Растопите масло в маленькой сковороде."
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B2",
+        "translation": "смягчаться, таять (о чувствах)",
+        "explanation": "Человек или его сердце становится мягче: гнев проходит, появляется нежность или сочувствие. Часто так говорят, когда кто-то тронут милым видом или словами.",
+        "examples": [
+          {
+            "text": "My heart melted when I saw the puppy.",
+            "translation": "Моё сердце растаяло, когда я увидел щенка."
+          },
+          {
+            "text": "Her anger melted when he said sorry.",
+            "translation": "Её злость прошла, когда он извинился."
+          }
+        ]
+      }
+    ],
+    "other_meanings": [
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B2",
+        "translation": "незаметно исчезать, рассеиваться",
+        "note": "melt away: о толпе, страхе, деньгах"
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "сливаться, плавно переходить; растворяться (в толпе, в темноте)",
+        "note": "melt into: цвета, фон, силуэт; для фото — плавный переход тонов"
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B2",
+        "translation": "растворяться (в жидкости)",
+        "note": "разговорное: sugar melts in tea; точнее — dissolve"
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C1",
+        "translation": "таяние; талая вода",
+        "note": "чаще в составе snowmelt, the spring melt"
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C1",
+        "translation": "горячий бутерброд с расплавленным сыром",
+        "note": "кулинария: tuna melt, patty melt"
+      }
+    ],
+    "grammar": [
+      "Глагол бывает и непереходным, и переходным: The ice melted (лёд растаял) — The sun melted the ice (солнце растопило лёд).",
+      "Частые предлоги и частицы: melt into (слиться с чем-то, превратиться во что-то), melt away (постепенно исчезнуть), melt down (переплавить металл).",
+      "Устойчивая конструкция melt in your mouth — «тает во рту» (о нежной еде).",
+      "Melted — для еды и льда, molten — только для металла, лавы и стекла: melted chocolate, но molten iron."
+    ],
+    "simple_examples": null
+  }
+}
