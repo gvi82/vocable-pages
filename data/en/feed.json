@@ -1,0 +1,412 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "feed",
+  "key": "feed",
+  "created": "2026-11-27T20:35:23.9777795+02:00",
+  "updated": "2026-11-27T20:35:23.9777795+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 1896,
+    "cache_read": 3678,
+    "output": 6755,
+    "cost_usd": 0.1510116
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 1896,
+    "cache_read": 3678,
+    "output": 6755,
+    "cost_usd": 0.1510116
+  },
+  "entry": {
+    "word": "feed",
+    "lang": "en",
+    "translation": "кормить; лента (новостей); корм",
+    "parts_of_speech": [
+      "глагол",
+      "существительное"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/fiːd/",
+        "note": "формы прошедшего времени fed — /fed/"
+      },
+      {
+        "variant": "US",
+        "ipa": "/fiːd/",
+        "note": "формы прошедшего времени fed — /fed/"
+      }
+    ],
+    "cefr": "A2",
+    "frequency": {
+      "label": "high",
+      "rank_approx": 2500,
+      "domains": [
+        "разговор",
+        "соцсети и медиа",
+        "IT",
+        "сельское хозяйство",
+        "уход за детьми и животными"
+      ]
+    },
+    "forms": {
+      "title": "Формы глагола",
+      "items": [
+        {
+          "label": "Infinitive",
+          "value": "feed"
+        },
+        {
+          "label": "Past Simple",
+          "value": "fed"
+        },
+        {
+          "label": "Past Participle",
+          "value": "fed"
+        },
+        {
+          "label": "-ing форма",
+          "value": "feeding"
+        }
+      ],
+      "type": "неправильный",
+      "notes": [
+        "Формы «feeded» не существует: правильно fed.",
+        "fed — та же форма, что в выражении fed up («сыт по горло»)."
+      ]
+    },
+    "meanings": [
+      {
+        "part_of_speech": "глагол",
+        "cefr": "A2",
+        "translation": "кормить",
+        "explanation": "Давать еду человеку или животному. Также «прокормить» в смысле «обеспечивать едой» (семью, страну).",
+        "examples": [
+          {
+            "text": "Can you feed the cat tonight?",
+            "translation": "Можешь покормить кота сегодня вечером?"
+          },
+          {
+            "text": "He works two jobs to feed his family.",
+            "translation": "Он работает на двух работах, чтобы прокормить семью."
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B2",
+        "translation": "питаться, есть",
+        "explanation": "Обычно о животных и младенцах; чаще всего в конструкции feed on something — «питаться чем-то».",
+        "examples": [
+          {
+            "text": "These birds feed on insects.",
+            "translation": "Эти птицы питаются насекомыми."
+          },
+          {
+            "text": "The baby is feeding right now.",
+            "translation": "Малыш сейчас ест."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "eat",
+            "cefr": "A1",
+            "note": "нейтрально, о ком угодно",
+            "example": {
+              "text": "These birds eat insects.",
+              "translation": "Эти птицы едят насекомых."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B2",
+        "translation": "подавать, вводить; снабжать",
+        "explanation": "Подавать материал, данные или сигнал в устройство или систему: бумагу в принтер, данные в программу, монету в автомат.",
+        "examples": [
+          {
+            "text": "Feed the paper into the printer slowly.",
+            "translation": "Подавай бумагу в принтер медленно."
+          },
+          {
+            "text": "We feed this data into the model.",
+            "translation": "Мы подаём эти данные на вход модели."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "put",
+            "cefr": "A1",
+            "note": "просто «положить, вставить», без идеи непрерывной подачи",
+            "example": {
+              "text": "Put the paper into the printer slowly.",
+              "translation": "Вставь бумагу в принтер медленно."
+            }
+          },
+          {
+            "word": "give",
+            "cefr": "A1",
+            "note": "о данных и информации",
+            "example": {
+              "text": "We give this data to the model.",
+              "translation": "Мы даём эти данные модели."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "B2",
+        "translation": "лента (новостей, публикаций); фид",
+        "explanation": "Постоянно обновляемый поток записей в соцсети, на сайте или в приложении; также RSS-фид.",
+        "examples": [
+          {
+            "text": "I saw your photo in my feed.",
+            "translation": "Я видел твоё фото у себя в ленте."
+          },
+          {
+            "text": "Subscribe to our RSS feed.",
+            "translation": "Подпишитесь на наш RSS-фид."
+          }
+        ]
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "B2",
+        "translation": "корм (для животных)",
+        "explanation": "Еда для скота, птиц и домашних животных. В этом значении обычно неисчисляемое.",
+        "examples": [
+          {
+            "text": "We need to buy more chicken feed.",
+            "translation": "Нужно купить ещё корма для кур."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "food",
+            "cefr": "A1",
+            "note": "общее слово; о кормах обычно говорят dog food, cat food",
+            "example": {
+              "text": "We need to buy more food for the chickens.",
+              "translation": "Нужно купить ещё еды для кур."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C1",
+        "translation": "трансляция, видеопоток, сигнал",
+        "explanation": "Видео или сигнал, который в реальном времени идёт с камеры или канала: live feed, camera feed, video feed.",
+        "examples": [
+          {
+            "text": "We watched the live feed from the camera.",
+            "translation": "Мы смотрели прямую трансляцию с камеры."
+          },
+          {
+            "text": "The security camera feed went black.",
+            "translation": "Изображение с камеры наблюдения пропало."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "video",
+            "cefr": "A1",
+            "note": "«видео»; live video — «видео в прямом эфире»",
+            "example": {
+              "text": "We watched the live video from the camera.",
+              "translation": "Мы смотрели видео с камеры в прямом эфире."
+            }
+          }
+        ]
+      }
+    ],
+    "other_meanings": [
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "подпитывать, разжигать",
+        "note": "о чувствах, огне, слухах: feed the fire, feed his anger"
+      },
+      {
+        "part_of_speech": "фразовый глагол",
+        "cefr": "C1",
+        "translation": "feed into — влиять на, вносить вклад в",
+        "note": "одно становится частью другого"
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C1",
+        "translation": "кормление (младенца)",
+        "note": "британское, разговорное: the 3 am feed"
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C2",
+        "translation": "подача; механизм подачи",
+        "note": "техника: paper feed у принтера, подача плёнки"
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C2",
+        "translation": "подсовывать, скармливать (ложь, информацию)",
+        "note": "разговорное: feed somebody lies"
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C2",
+        "translation": "отдавать пас",
+        "note": "спорт: feed the ball to a striker"
+      }
+    ],
+    "grammar": [
+      "Неправильный глагол: feed – fed – fed.",
+      "Две конструкции: feed somebody something и feed something to somebody (She fed the dog meat / She fed meat to the dog).",
+      "feed on something — «питаться чем-то» (о животных); passive: be fed on something.",
+      "feed something into something — «подавать что-то во что-то» (данные, бумагу, монеты).",
+      "Может быть непереходным: The baby is feeding — «малыш ест».",
+      "Существительное: «лента» и «трансляция» — исчисляемое (a feed, feeds); «корм» — обычно неисчисляемое (animal feed).",
+      "be fed up with something/doing — «устать от, быть сытым по горло»; это прилагательное, а не еда."
+    ],
+    "collocations": [
+      {
+        "text": "be fed up (with)",
+        "translation": "быть сытым по горло, надоесть",
+        "note": "разговорное; I'm fed up with this bug"
+      },
+      {
+        "text": "news feed",
+        "translation": "новостная лента"
+      },
+      {
+        "text": "live feed",
+        "translation": "прямая трансляция, живой видеопоток"
+      },
+      {
+        "text": "mouths to feed",
+        "translation": "рты, которые надо кормить",
+        "note": "о членах семьи на иждивении"
+      },
+      {
+        "text": "bite the hand that feeds you",
+        "translation": "кусать руку, которая тебя кормит",
+        "note": "быть неблагодарным к тому, кто тебя обеспечивает"
+      },
+      {
+        "text": "breastfeed",
+        "translation": "кормить грудью"
+      },
+      {
+        "text": "feed the meter",
+        "translation": "докинуть монет в паркомат",
+        "note": "разговорное"
+      }
+    ],
+    "confusables": [
+      {
+        "words": [
+          "feed",
+          "eat"
+        ],
+        "explanation": "eat — есть самому; feed — кормить кого-то. «Я ем» — I eat, а не I feed. Исключение: о животных и младенцах feed может значить «питаться» (feed on grass)."
+      },
+      {
+        "words": [
+          "feed",
+          "food"
+        ],
+        "explanation": "food — еда (существительное); feed — прежде всего глагол «кормить». Как существительное feed — это корм для скота или лента новостей, а не еда для людей."
+      },
+      {
+        "words": [
+          "fed up",
+          "full"
+        ],
+        "explanation": "I'm full — «я наелся». I'm fed up — «мне надоело», к еде отношения не имеет."
+      },
+      {
+        "words": [
+          "feed",
+          "feedback"
+        ],
+        "explanation": "feedback — отзыв, обратная связь (буквально «обратная подача» сигнала). Это не «кормление назад», хотя слово образовано от feed."
+      }
+    ],
+    "etymology": {
+      "source_language": "древнеанглийский",
+      "source_word": "fēdan",
+      "literal": "давать пищу; производное от fōda «пища»",
+      "century": "до 12 века (исконное слово)",
+      "explanation": "feed и food — родные братья: глагол образован от существительного fōda со сменой гласной (o → e), так же как blood → bleed. Германский корень восходит к индоевропейскому *pā- «пасти, кормить». От того же корня через латынь пришли pastor («пастух») и pasture («пастбище»)."
+    },
+    "related": {
+      "simpler": [
+        {
+          "word": "food",
+          "cefr": "A1",
+          "translation": "еда"
+        }
+      ],
+      "harder": [
+        {
+          "word": "feedback",
+          "cefr": "B1",
+          "translation": "обратная связь, отзыв"
+        },
+        {
+          "word": "fed up",
+          "cefr": "B1",
+          "translation": "сытый по горло, раздражённый"
+        },
+        {
+          "word": "foster",
+          "cefr": "C1",
+          "translation": "воспитывать (приёмного ребёнка); способствовать"
+        },
+        {
+          "word": "fodder",
+          "cefr": "C2",
+          "translation": "фураж, корм для скота; «пушечное мясо» (cannon fodder)"
+        }
+      ],
+      "distant": [
+        {
+          "word": "pasture",
+          "translation": "пастбище"
+        },
+        {
+          "word": "pastor",
+          "translation": "пастор (буквально «пастух»)"
+        },
+        {
+          "word": "pantry",
+          "translation": "кладовая (через латинское panis «хлеб»)"
+        }
+      ]
+    },
+    "mnemonics": [
+      "«Фидер»: в русском так называют питающий кабель, который «кормит» током подстанцию. Это слово пришло именно из английского feeder — «кормилец».",
+      "«Фидель»: Фидель Кастро в военной форме кормит с ложечки всю Кубу — feed.",
+      "Прошедшее время fed — «Федя»: «Федя уже покормил кота» — Fedya fed the cat."
+    ],
+    "simple_examples": [
+      {
+        "text": "I feed my cat twice a day.",
+        "translation": "Я кормлю кота 2 раза в день."
+      },
+      {
+        "text": "Who feeds your dog when you travel?",
+        "translation": "Кто кормит твою собаку, когда ты в поездке?"
+      },
+      {
+        "text": "She fed the ducks in the park.",
+        "translation": "Она покормила уток в парке."
+      }
+    ],
+    "programmer_note": "Знакомые термины: RSS/Atom feed, data feed (поток данных от поставщика), feed data into a pipeline или model. Классика — line feed (LF, символ \\n, «перевод строки»: буквально «подать бумагу на строку») и form feed (\\f, «прогон листа»). Оба названия остались от телетайпов и принтеров."
+  }
+}

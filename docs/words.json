@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-27T18:04:05Z",
+ "generated": "2026-11-27T18:35:24Z",
  "languages": [
   {
    "code": "en",
@@ -32,6 +32,17 @@
    "cefr": "B2",
    "created": "2026-11-26T22:13:16Z",
    "updated": "2026-11-26T22:13:16Z",
+   "image": false,
+   "ru": []
+  },
+  {
+   "lang": "en",
+   "slug": "feed",
+   "word": "feed",
+   "translation": "кормить; лента (новостей); корм",
+   "cefr": "A2",
+   "created": "2026-11-27T18:35:23Z",
+   "updated": "2026-11-27T18:35:23Z",
    "image": false,
    "ru": []
   },
