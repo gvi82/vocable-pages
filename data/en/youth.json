@@ -1,0 +1,317 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "youth",
+  "key": "youth",
+  "created": "2026-11-27T20:04:04.9106395+02:00",
+  "updated": "2026-11-27T20:04:04.9106395+02:00",
+  "model": "claude/opus",
+  "entry": {
+    "word": "youth",
+    "lang": "en",
+    "translation": "юность; молодость; молодёжь",
+    "parts_of_speech": [
+      "существительное"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/juːθ/",
+        "note": "единственное число"
+      },
+      {
+        "variant": "US",
+        "ipa": "/juːθ/",
+        "note": "единственное число"
+      },
+      {
+        "variant": "UK",
+        "ipa": "/juːðz/",
+        "note": "множественное число youths: th звучит звонко, как в this"
+      },
+      {
+        "variant": "US",
+        "ipa": "/juːθs/",
+        "note": "множественное число youths; встречается и /juːðz/"
+      }
+    ],
+    "cefr": "B1",
+    "frequency": {
+      "label": "high",
+      "rank_approx": 2500,
+      "domains": [
+        "новости",
+        "литература",
+        "социология",
+        "спорт",
+        "разговор"
+      ],
+      "note": "Часто стоит перед другим существительным: youth club, youth team, youth unemployment"
+    },
+    "meanings": [
+      {
+        "part_of_speech": "существительное",
+        "cefr": "B1",
+        "translation": "юность, молодость (период жизни)",
+        "explanation": "Время, когда человек молод, обычно от подросткового возраста до 20 с небольшим. Чаще всего так говорят о прошлом.",
+        "examples": [
+          {
+            "text": "In my youth, I played football every day.",
+            "translation": "В юности я каждый день играл в футбол."
+          },
+          {
+            "text": "She spent her youth in a small village.",
+            "translation": "Она провела молодость в маленькой деревне."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "when I was young",
+            "cefr": "A1",
+            "note": "самый простой и естественный вариант в разговоре",
+            "example": {
+              "text": "When I was young, I played football every day.",
+              "translation": "Когда я был молодым, я каждый день играл в футбол."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "B2",
+        "translation": "молодёжь",
+        "explanation": "Молодые люди как группа. Обычно с артиклем the или в роли определения перед другим существительным.",
+        "examples": [
+          {
+            "text": "The youth of today spend a lot of time online.",
+            "translation": "Современная молодёжь проводит много времени в интернете."
+          },
+          {
+            "text": "Youth unemployment is a big problem here.",
+            "translation": "Безработица среди молодёжи здесь большая проблема."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "young people",
+            "cefr": "A1",
+            "note": "нейтрально и понятно всем",
+            "example": {
+              "text": "Young people today spend a lot of time online.",
+              "translation": "Молодые люди сегодня проводят много времени в интернете."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "B2",
+        "translation": "юноша, подросток, парень",
+        "explanation": "Один молодой человек, обычно парень лет 15–20. Особенно часто в новостях и полицейских сводках, нередко с неодобрительным оттенком.",
+        "style": "часто неодобрительное; новости",
+        "examples": [
+          {
+            "text": "A gang of youths broke the window.",
+            "translation": "Банда подростков разбила окно."
+          },
+          {
+            "text": "Police arrested a 17-year-old youth.",
+            "translation": "Полиция задержала 17-летнего юношу."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "teenager",
+            "cefr": "A2",
+            "note": "без неодобрительного оттенка",
+            "example": {
+              "text": "A group of teenagers broke the window.",
+              "translation": "Группа подростков разбила окно."
+            }
+          },
+          {
+            "word": "young man",
+            "cefr": "A1",
+            "example": {
+              "text": "Police arrested a young man.",
+              "translation": "Полиция задержала молодого человека."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C1",
+        "translation": "молодость (как качество), моложавость",
+        "explanation": "То, что человек молод или выглядит и ведёт себя молодо: энергия, свежесть, неопытность.",
+        "examples": [
+          {
+            "text": "He has the energy of youth.",
+            "translation": "У него энергия молодости."
+          },
+          {
+            "text": "Her youth was against her in the job interview.",
+            "translation": "На собеседовании против неё сыграла её молодость."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "being young",
+            "cefr": "A1",
+            "example": {
+              "text": "Being young was against her in the job interview.",
+              "translation": "На собеседовании против неё сыграло то, что она молода."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C2",
+        "translation": "ранний этап, начало (чего-либо)",
+        "explanation": "Ранняя стадия развития чего-то: отрасли, технологии, страны.",
+        "style": "книжное",
+        "examples": [
+          {
+            "text": "This was the youth of the internet.",
+            "translation": "Это была юность интернета."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "early days",
+            "cefr": "B1",
+            "example": {
+              "text": "These were the early days of the internet.",
+              "translation": "Это были первые годы интернета."
+            }
+          }
+        ]
+      }
+    ],
+    "grammar": [
+      "В значении «юность» — неисчисляемое, без артикля a: in my youth, in his youth (с предлогом in).",
+      "В значении «молодёжь» — собирательное с the: the youth; в британском английском глагол может стоять во множественном числе: the youth are…",
+      "В значении «юноша» — исчисляемое: a youth, two youths. Во множественном числе в UK звучит /juːðz/.",
+      "Очень часто работает как определение перед существительным: youth club, youth team, youth policy (не young club).",
+      "Прилагательные от этого корня: young («молодой») и youthful («моложавый, юношеский»)."
+    ],
+    "collocations": [
+      {
+        "text": "in my youth",
+        "translation": "в молодости, в юности"
+      },
+      {
+        "text": "youth hostel",
+        "translation": "молодёжный хостел",
+        "note": "дешёвое жильё для путешественников"
+      },
+      {
+        "text": "youth club",
+        "translation": "молодёжный клуб"
+      },
+      {
+        "text": "youth unemployment",
+        "translation": "безработица среди молодёжи"
+      },
+      {
+        "text": "the fountain of youth",
+        "translation": "источник вечной молодости"
+      },
+      {
+        "text": "youth culture",
+        "translation": "молодёжная культура"
+      },
+      {
+        "text": "misspent youth",
+        "translation": "бездарно (бурно) проведённая молодость",
+        "note": "часто с юмором"
+      }
+    ],
+    "confusables": [
+      {
+        "words": [
+          "youth",
+          "childhood"
+        ],
+        "explanation": "childhood — детство (примерно до 12–13 лет), youth — юность и молодость, то есть подростковый возраст и чуть старше."
+      },
+      {
+        "words": [
+          "youth",
+          "young people",
+          "teenager"
+        ],
+        "explanation": "young people — нейтральное «молодые люди»; youth (о человеке) — часто из новостей и с негативным оттенком; teenager — подросток 13–19 лет, без оценки."
+      },
+      {
+        "words": [
+          "young",
+          "youthful"
+        ],
+        "explanation": "young — молодой по возрасту; youthful — моложавый, полный молодой энергии, даже если человек немолод: a youthful 60-year-old."
+      }
+    ],
+    "etymology": {
+      "source_language": "древнеанглийский",
+      "source_word": "geoguþ",
+      "literal": "молодость, молодые люди",
+      "century": "древнеанглийский период, до 12 века",
+      "explanation": "Родственно слову young. Через общий индоевропейский корень *yeu- («молодой») связано с латинским iuvenis «юный», откуда пришли juvenile и junior."
+    },
+    "related": {
+      "simpler": [
+        {
+          "word": "young",
+          "cefr": "A1",
+          "translation": "молодой"
+        }
+      ],
+      "harder": [
+        {
+          "word": "youngster",
+          "cefr": "B2",
+          "translation": "ребёнок, подросток, юнец"
+        },
+        {
+          "word": "youthful",
+          "cefr": "C1",
+          "translation": "моложавый, юношеский"
+        }
+      ],
+      "distant": [
+        {
+          "word": "junior",
+          "translation": "младший"
+        },
+        {
+          "word": "juvenile",
+          "translation": "юный, подростковый; несовершеннолетний"
+        },
+        {
+          "word": "rejuvenate",
+          "translation": "омолаживать"
+        }
+      ]
+    },
+    "mnemonics": [
+      "«Юз»: в юности жизнь несёт юзом, как машину на льду: без тормозов и не туда.",
+      "Буква «Ю» — первая буква «юности», а youth и звучит как «Ю» плюс лёгкий свист (th).",
+      "«Юзать»: в юности юзаешь всё подряд — тусовки, гаджеты, время, будто его бесконечно много."
+    ],
+    "simple_examples": [
+      {
+        "text": "I lived in London in my youth.",
+        "translation": "В молодости я жил в Лондоне."
+      },
+      {
+        "text": "He was a good runner in his youth.",
+        "translation": "В юности он хорошо бегал."
+      },
+      {
+        "text": "We stayed in a youth hostel in Prague.",
+        "translation": "Мы жили в молодёжном хостеле в Праге."
+      }
+    ]
+  }
+}

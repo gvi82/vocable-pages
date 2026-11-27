@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-27T17:05:37Z",
+ "generated": "2026-11-27T18:04:05Z",
  "languages": [
   {
    "code": "en",
@@ -56,6 +56,17 @@
    "cefr": "B1",
    "created": "2026-11-27T11:32:39Z",
    "updated": "2026-11-27T11:32:39Z",
+   "image": false,
+   "ru": []
+  },
+  {
+   "lang": "en",
+   "slug": "youth",
+   "word": "youth",
+   "translation": "юность; молодость; молодёжь",
+   "cefr": "B1",
+   "created": "2026-11-27T18:04:04Z",
+   "updated": "2026-11-27T18:04:04Z",
    "image": false,
    "ru": []
   },
