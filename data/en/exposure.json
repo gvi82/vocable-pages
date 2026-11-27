@@ -1,0 +1,343 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "exposure",
+  "key": "exposure",
+  "created": "2026-11-27T00:13:16.142293+02:00",
+  "updated": "2026-11-27T00:13:16.142293+02:00",
+  "model": "claude/opus",
+  "entry": {
+    "word": "exposure",
+    "lang": "en",
+    "translation": "воздействие; экспозиция (в фото); разоблачение",
+    "parts_of_speech": [
+      "существительное"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/ɪkˈspəʊʒə(r)/"
+      },
+      {
+        "variant": "US",
+        "ipa": "/ɪkˈspoʊʒər/"
+      }
+    ],
+    "cefr": "B2",
+    "frequency": {
+      "label": "medium",
+      "rank_approx": 4000,
+      "domains": [
+        "новости",
+        "медицина и здоровье",
+        "наука",
+        "фотография",
+        "финансы",
+        "IT-безопасность"
+      ],
+      "note": "Чаще всего в сочетании exposure to something: воздействие чего-то на человека."
+    },
+    "meanings": [
+      {
+        "part_of_speech": "существительное",
+        "cefr": "B2",
+        "translation": "воздействие (вредного); пребывание под действием чего-либо",
+        "explanation": "Так говорят, когда человек находится под действием солнца, холода, радиации, химии, шума и т. п. Обычно что-то вредное.",
+        "examples": [
+          {
+            "text": "Too much exposure to the sun is bad for your skin.",
+            "translation": "Долгое пребывание на солнце вредно для кожи."
+          },
+          {
+            "text": "Workers had long exposure to dangerous chemicals.",
+            "translation": "Рабочие долго подвергались воздействию опасных химикатов."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "contact",
+            "cefr": "B1",
+            "note": "прямой контакт, без оттенка длительности",
+            "example": {
+              "text": "Workers had a lot of contact with dangerous chemicals.",
+              "translation": "Рабочие много контактировали с опасными химикатами."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "B2",
+        "translation": "знакомство (с чем-то); опыт соприкосновения",
+        "explanation": "Возможность увидеть, услышать или попробовать что-то новое: язык, культуру, идеи, технологию.",
+        "examples": [
+          {
+            "text": "Kids need early exposure to foreign languages.",
+            "translation": "Детям нужно рано знакомиться с иностранными языками."
+          },
+          {
+            "text": "This job gave me exposure to cloud technologies.",
+            "translation": "На этой работе я познакомился с облачными технологиями."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "experience",
+            "cefr": "B1",
+            "note": "более общее слово: опыт",
+            "example": {
+              "text": "This job gave me experience with cloud technologies.",
+              "translation": "Эта работа дала мне опыт работы с облачными технологиями."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "B2",
+        "translation": "экспозиция (в фотографии)",
+        "explanation": "Количество света, попавшего на матрицу или плёнку. Его задают выдержка (shutter speed), диафрагма (aperture) и ISO. В значении «снимок с такими-то параметрами» исчисляемое: a long exposure — снимок на длинной выдержке.",
+        "style": "специальное (фотография)",
+        "examples": [
+          {
+            "text": "The exposure is wrong — the sky is completely white.",
+            "translation": "Экспозиция неправильная: небо совсем белое."
+          },
+          {
+            "text": "I used a long exposure to shoot the waterfall.",
+            "translation": "Я снял водопад на длинной выдержке."
+          }
+        ]
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C1",
+        "translation": "публичность; внимание СМИ",
+        "explanation": "Когда о человеке, компании или продукте много говорят и пишут, его много показывают.",
+        "examples": [
+          {
+            "text": "The band got a lot of media exposure after the festival.",
+            "translation": "После фестиваля группа получила много внимания в СМИ."
+          },
+          {
+            "text": "Our startup needs more exposure.",
+            "translation": "Нашему стартапу нужно больше известности."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "attention",
+            "cefr": "B1",
+            "note": "внимание",
+            "example": {
+              "text": "The band got a lot of media attention after the festival.",
+              "translation": "После фестиваля группа привлекла много внимания СМИ."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C1",
+        "translation": "разоблачение",
+        "explanation": "Когда раскрывают чью-то тайну, преступление или обман.",
+        "examples": [
+          {
+            "text": "He was afraid of exposure as a liar.",
+            "translation": "Он боялся, что его разоблачат как лжеца."
+          },
+          {
+            "text": "The exposure of the scandal shocked everyone.",
+            "translation": "Раскрытие скандала шокировало всех."
+          }
+        ]
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C1",
+        "translation": "кадр (на плёнке)",
+        "explanation": "Один снимок на фотоплёнке. Сейчас так говорят в основном про плёночную фотографию.",
+        "style": "специальное (фотография)",
+        "examples": [
+          {
+            "text": "This roll of film has 36 exposures.",
+            "translation": "На этой плёнке 36 кадров."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "photo",
+            "cefr": "A1",
+            "note": "просто «снимок»",
+            "example": {
+              "text": "This roll of film takes 36 photos.",
+              "translation": "На эту плёнку помещается 36 снимков."
+            }
+          }
+        ]
+      }
+    ],
+    "other_meanings": [
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C1",
+        "translation": "переохлаждение (от пребывания на холоде)",
+        "note": "die of exposure: умереть от переохлаждения"
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C2",
+        "translation": "риск; вложения, подверженные риску",
+        "note": "финансы: exposure to the market, credit exposure"
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C2",
+        "translation": "ориентация, вид (дома, окон)",
+        "note": "a southern exposure: окна на юг"
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C2",
+        "translation": "утечка, раскрытие данных",
+        "note": "IT-безопасность: data exposure"
+      }
+    ],
+    "grammar": [
+      "Главный предлог — to: exposure to the sun / to radiation / to new ideas.",
+      "В значениях «воздействие», «знакомство», «публичность», «разоблачение» обычно неисчисляемое: too much exposure, без артикля a.",
+      "В фотографии исчисляемое: an exposure of 1/250, a long exposure, 36 exposures.",
+      "При разоблачении — exposure of somebody/something: the exposure of the fraud.",
+      "Образовано от глагола expose (выставлять, подвергать, разоблачать). Очень частая конструкция — be exposed to something: подвергаться чему-то."
+    ],
+    "collocations": [
+      {
+        "text": "long exposure",
+        "translation": "длинная выдержка; снимок на длинной выдержке",
+        "note": "фото: ночные города, водопады, следы фар"
+      },
+      {
+        "text": "overexposure / underexposure",
+        "translation": "пересвет / недосвет (переэкспонирование / недоэкспонирование)",
+        "note": "фото; также overexposed / underexposed photo"
+      },
+      {
+        "text": "exposure compensation",
+        "translation": "экспокоррекция",
+        "note": "фото: кнопка «+/–» на камере"
+      },
+      {
+        "text": "media exposure",
+        "translation": "внимание СМИ, медийность"
+      },
+      {
+        "text": "exposure to radiation",
+        "translation": "радиационное облучение"
+      },
+      {
+        "text": "die of exposure",
+        "translation": "умереть от переохлаждения"
+      },
+      {
+        "text": "indecent exposure",
+        "translation": "непристойное обнажение (эксгибиционизм)",
+        "note": "юридический термин"
+      }
+    ],
+    "confusables": [
+      {
+        "words": [
+          "exposure",
+          "shutter speed"
+        ],
+        "explanation": "Русское «выдержка» — это shutter speed. Exposure — экспозиция в целом, итог выдержки, диафрагмы и ISO. Исключение — сочетания long exposure и exposure time, где по-русски тоже говорят «выдержка»."
+      },
+      {
+        "words": [
+          "exposure",
+          "exposition",
+          "exhibition"
+        ],
+        "explanation": "Музейная экспозиция — exhibition или display. Exposition — книжное слово: подробное изложение, а также большая выставка. Exposure к выставкам отношения не имеет."
+      },
+      {
+        "words": [
+          "exposure",
+          "exposé"
+        ],
+        "explanation": "Exposure — сам факт разоблачения. Exposé /ekˈspəʊzeɪ/ — журналистская статья или фильм-разоблачение."
+      }
+    ],
+    "false_friends": [
+      {
+        "word": "exposure",
+        "looks_like": "экспозиция (выставки)",
+        "explanation": "Совпадает с русским только в фотографии. Экспозиция в музее — exhibition или display."
+      }
+    ],
+    "etymology": {
+      "source_language": "латынь (через французский)",
+      "source_word": "exponere (ex- + ponere)",
+      "literal": "выставлять наружу (ex- «наружу» + ponere «класть, ставить»)",
+      "century": "начало 17 века (глагол expose — около 15 века)",
+      "explanation": "Глагол expose пришёл из старофранцузского exposer, где латинское exponere смешалось с poser «ставить». Существительное образовано в английском с суффиксом -ure, как pressure от press. Буквально «выставленность наружу»: под солнце, под свет объектива, под взгляды людей."
+    },
+    "related": {
+      "harder": [
+        {
+          "word": "exposed",
+          "cefr": "C1",
+          "translation": "открытый, незащищённый; экспонированный"
+        },
+        {
+          "word": "overexposed",
+          "cefr": "C2",
+          "translation": "пересвеченный (фото); примелькавшийся"
+        },
+        {
+          "word": "exposé",
+          "cefr": "C2",
+          "translation": "разоблачительная статья или репортаж"
+        }
+      ],
+      "distant": [
+        {
+          "word": "position",
+          "translation": "положение, позиция"
+        },
+        {
+          "word": "deposit",
+          "translation": "депозит, вклад"
+        },
+        {
+          "word": "component",
+          "translation": "компонент"
+        },
+        {
+          "word": "exponent",
+          "translation": "показатель степени, экспонента"
+        }
+      ]
+    },
+    "mnemonics": [
+      "«Экс-ПОза»: человек разделся и встал в позу на морозе. Тут сразу три значения: воздействие холода, переохлаждение (die of exposure) и indecent exposure.",
+      "«ЭКСПО»: тебя выставили на всемирной выставке Expo, и на тебя светят тысячи вспышек. Это и публичность, и экспозиция в кадре.",
+      "Фотографу проще всего так: exposure — это сколько света «выставили» на матрицу. Всё остальное — тоже «выставить под что-то»: под солнце, под взгляды, под правду."
+    ],
+    "simple_examples": [
+      {
+        "text": "Avoid long exposure to the sun.",
+        "translation": "Избегай долгого пребывания на солнце."
+      },
+      {
+        "text": "This photo has the perfect exposure.",
+        "translation": "У этого снимка идеальная экспозиция."
+      },
+      {
+        "text": "Travel gives children exposure to other cultures.",
+        "translation": "Путешествия знакомят детей с другими культурами."
+      }
+    ],
+    "programmer_note": "В IT часто встречаются глагол expose и существительное exposure: expose a port (инструкция EXPOSE в Dockerfile), expose an API или endpoint, то есть сделать доступным снаружи. В безопасности exposure — нежелательная открытость: в OWASP Top 10 была категория «Sensitive Data Exposure», а секрет, случайно попавший в публичный репозиторий, называют credential exposure. Дальний родственник — exponent (показатель степени), от того же латинского exponere."
+  }
+}
