@@ -1,0 +1,109 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "besides",
+  "key": "besides",
+  "created": "2026-11-27T22:02:53.4748717+02:00",
+  "updated": "2026-11-27T22:02:53.4748717+02:00",
+  "brief": true,
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 1896,
+    "cache_read": 4222,
+    "output": 1726,
+    "cost_usd": 0.050540400000000006
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 1896,
+    "cache_read": 4222,
+    "output": 1726,
+    "cost_usd": 0.050540400000000006
+  },
+  "entry": {
+    "word": "besides",
+    "lang": "en",
+    "translation": "кроме; помимо; к тому же",
+    "parts_of_speech": [
+      "предлог",
+      "наречие"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/bɪˈsaɪdz/"
+      },
+      {
+        "variant": "US",
+        "ipa": "/bɪˈsaɪdz/"
+      }
+    ],
+    "cefr": "B1",
+    "frequency": {
+      "label": "high",
+      "rank_approx": 2000,
+      "domains": [
+        "разговор",
+        "письменная речь",
+        "эссе и аргументация"
+      ],
+      "note": "Ранг примерный: слово частое и в устной, и в письменной речи"
+    },
+    "meanings": [
+      {
+        "part_of_speech": "предлог",
+        "cefr": "B1",
+        "translation": "кроме, помимо",
+        "explanation": "Добавляет что-то к уже названному: «и это тоже, и ещё вот это». Не исключает, а включает.",
+        "examples": [
+          {
+            "text": "Besides Python, she also knows Go and Rust.",
+            "translation": "Кроме Python, она знает ещё Go и Rust."
+          },
+          {
+            "text": "What do you do besides photography?",
+            "translation": "Чем ты занимаешься помимо фотографии?"
+          }
+        ]
+      },
+      {
+        "part_of_speech": "наречие",
+        "cefr": "B1",
+        "translation": "к тому же, кроме того, да и вообще",
+        "explanation": "Вводит дополнительный довод, часто самый важный. Обычно стоит в начале предложения.",
+        "examples": [
+          {
+            "text": "I don't want to go out. Besides, it's raining.",
+            "translation": "Не хочу никуда идти. К тому же идёт дождь."
+          },
+          {
+            "text": "It's too expensive. Besides, we don't really need it.",
+            "translation": "Это слишком дорого. Да и не нужно нам это особо."
+          }
+        ]
+      }
+    ],
+    "other_meanings": [
+      {
+        "part_of_speech": "предлог",
+        "cefr": "B1",
+        "translation": "кроме (за исключением)",
+        "note": "после отрицаний и в вопросах, ≈ except: Nobody besides me came — Никто, кроме меня, не пришёл"
+      },
+      {
+        "part_of_speech": "наречие",
+        "cefr": "B2",
+        "translation": "ещё, вдобавок",
+        "note": "в конце фразы, книжное: There were three cats and a dog besides"
+      }
+    ],
+    "grammar": [
+      "Как предлог: besides + существительное, местоимение или -ing: Besides working full-time, he studies at night.",
+      "Как наречие: Besides в начале предложения обычно отделяется запятой: Besides, it's late.",
+      "В утвердительных фразах besides значит «включая ещё и» (= in addition to), а except значит «исключая». После no, nobody, nothing и в вопросах они почти совпадают: Who besides/except you knows?",
+      "Besides с -s — это «кроме». Beside без -s — «рядом с»: sit beside me — сядь рядом со мной."
+    ],
+    "simple_examples": null
+  }
+}

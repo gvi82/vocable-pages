@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-27T19:41:26Z",
+ "generated": "2026-11-27T20:02:53Z",
  "languages": [
   {
    "code": "en",
@@ -13,6 +13,18 @@
   }
  ],
  "words": [
+  {
+   "lang": "en",
+   "slug": "besides",
+   "word": "besides",
+   "translation": "кроме; помимо; к тому же",
+   "cefr": "B1",
+   "created": "2026-11-27T20:02:53Z",
+   "updated": "2026-11-27T20:02:53Z",
+   "image": false,
+   "brief": true,
+   "ru": []
+  },
   {
    "lang": "en",
    "slug": "excite",

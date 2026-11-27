@@ -111,6 +111,7 @@ section {
 .cefr-A1, .cefr-A2 { background: var(--c-a-bg); color: var(--c-a-fg); }
 .cefr-B1, .cefr-B2 { background: var(--c-b-bg); color: var(--c-b-fg); }
 .cefr-C1, .cefr-C2 { background: var(--c-c-bg); color: var(--c-c-fg); }
+.badge.brief { background: transparent; color: var(--muted); box-shadow: inset 0 0 0 1px var(--border); font-weight: 500; }
 
 .foot { margin-top: 2.5em; color: var(--muted); font-size: 0.9rem; }
 .neighbors { display: flex; justify-content: space-between; gap: 12px; margin-top: 12px; }

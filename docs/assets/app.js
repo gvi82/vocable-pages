@@ -44,6 +44,12 @@
       a.appendChild(document.createTextNode(' '));
       a.appendChild(el('span', 'badge cefr-' + w.cefr, w.cefr));
     }
+    if (w.brief) {
+      a.appendChild(document.createTextNode(' '));
+      var brief = el('span', 'badge brief', 'кратко');
+      brief.title = 'Краткий разбор';
+      a.appendChild(brief);
+    }
     if (w.image) {
       a.appendChild(document.createTextNode(' '));
       var pic = el('span', 'pic', '🖼');
