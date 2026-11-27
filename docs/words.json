@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-27T20:03:34Z",
+ "generated": "2026-11-27T20:24:59Z",
  "languages": [
   {
    "code": "en",
@@ -102,6 +102,18 @@
    "created": "2026-11-27T19:30:09Z",
    "updated": "2026-11-27T19:30:09Z",
    "image": false,
+   "ru": []
+  },
+  {
+   "lang": "en",
+   "slug": "retrieval",
+   "word": "retrieval",
+   "translation": "извлечение; получение; возвращение",
+   "cefr": "C1",
+   "created": "2026-11-27T20:24:59Z",
+   "updated": "2026-11-27T20:24:59Z",
+   "image": false,
+   "brief": true,
    "ru": []
   },
   {

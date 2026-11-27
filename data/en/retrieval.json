@@ -1,0 +1,114 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "retrieval",
+  "key": "retrieval",
+  "created": "2026-11-27T22:24:59.4881635+02:00",
+  "updated": "2026-11-27T22:24:59.4881635+02:00",
+  "brief": true,
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 1898,
+    "cache_read": 4222,
+    "output": 1436,
+    "cost_usd": 0.0447564
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 1898,
+    "cache_read": 4222,
+    "output": 1436,
+    "cost_usd": 0.0447564
+  },
+  "entry": {
+    "word": "retrieval",
+    "lang": "en",
+    "translation": "извлечение; получение; возвращение",
+    "parts_of_speech": [
+      "существительное"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/rɪˈtriːvl/"
+      },
+      {
+        "variant": "US",
+        "ipa": "/rɪˈtriːvl/"
+      }
+    ],
+    "cefr": "C1",
+    "frequency": {
+      "label": "medium",
+      "domains": [
+        "IT",
+        "наука",
+        "психология",
+        "новости"
+      ],
+      "note": "Особенно частотно в IT и академических текстах: information retrieval, data retrieval, RAG (retrieval-augmented generation)."
+    },
+    "meanings": [
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C1",
+        "translation": "извлечение, получение, выборка (данных, информации)",
+        "explanation": "Поиск и получение нужных данных из базы, хранилища, архива или системы. Основное значение в IT. Отсюда и RAG (retrieval-augmented generation): модель сначала находит документы, потом генерирует ответ.",
+        "examples": [
+          {
+            "text": "The new index made data retrieval much faster.",
+            "translation": "Новый индекс сильно ускорил извлечение данных."
+          },
+          {
+            "text": "She works on information retrieval at Google.",
+            "translation": "Она занимается информационным поиском в Google."
+          }
+        ]
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C1",
+        "translation": "возвращение, доставание, извлечение (предмета)",
+        "explanation": "Когда что-то забирают, достают или возвращают оттуда, где оно было потеряно, оставлено или упало.",
+        "examples": [
+          {
+            "text": "Luggage retrieval is on the ground floor.",
+            "translation": "Выдача багажа на первом этаже."
+          },
+          {
+            "text": "The retrieval of the wreck took two weeks.",
+            "translation": "Подъём обломков занял 2 недели."
+          }
+        ]
+      }
+    ],
+    "other_meanings": [
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C1",
+        "translation": "вспоминание, извлечение из памяти",
+        "note": "психология: memory retrieval"
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C2",
+        "translation": "спасение, исправление (ситуации)",
+        "note": "книжное; beyond retrieval — безвозвратно, непоправимо"
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C2",
+        "translation": "подача дичи (собакой)",
+        "note": "охота, дрессировка собак; ср. retriever"
+      }
+    ],
+    "grammar": [
+      "Обычно неисчисляемое: data retrieval, без артикля a.",
+      "Объект — с предлогом of, источник — с from: the retrieval of files from the server.",
+      "Часто стоит перед другим существительным как определение: retrieval system, retrieval time, retrieval rate.",
+      "Образовано от глагола retrieve (извлекать, доставать) с суффиксом -al, как arrive → arrival."
+    ],
+    "simple_examples": null
+  }
+}
