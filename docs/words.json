@@ -1,0 +1,54 @@
+{
+ "generated": "2026-11-27T09:34:37Z",
+ "languages": [
+  {
+   "code": "en",
+   "name": "английский",
+   "flag": "🇬🇧"
+  },
+  {
+   "code": "lt",
+   "name": "литовский",
+   "flag": "🇱🇹"
+  }
+ ],
+ "words": [
+  {
+   "lang": "en",
+   "slug": "exposure",
+   "word": "exposure",
+   "translation": "воздействие; экспозиция (в фото); разоблачение",
+   "cefr": "B2",
+   "created": "2026-11-26T22:13:16Z",
+   "updated": "2026-11-26T22:13:16Z",
+   "image": false,
+   "ru": []
+  },
+  {
+   "lang": "en",
+   "slug": "memory",
+   "word": "memory",
+   "translation": "память; воспоминание",
+   "cefr": "B1",
+   "created": "2026-11-26T22:30:13Z",
+   "updated": "2026-11-26T22:30:13Z",
+   "image": false,
+   "ru": [
+    "воспоминания"
+   ]
+  },
+  {
+   "lang": "lt",
+   "slug": "turbut",
+   "word": "turbūt",
+   "translation": "наверное; вероятно; должно быть",
+   "cefr": "A2",
+   "created": "2026-11-26T22:33:06Z",
+   "updated": "2026-11-26T22:33:06Z",
+   "image": false,
+   "ru": [
+    "наверное"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,148 @@
+/* Стили сайта словаря. Цвета — переменные на :root, тёмная тема — по системной настройке. */
+:root {
+  --bg: #fbfaf7;
+  --surface: #f2efe8;
+  --text: #25231f;
+  --muted: #6d675c;
+  --border: #ddd8cc;
+  --accent: #2f6f9f;
+  --accent-soft: #e3eef6;
+  --simpler-bg: #eef5ea;
+  --c-a-bg: #dcefd9; --c-a-fg: #1f5a26;
+  --c-b-bg: #f7ecc6; --c-b-fg: #6b5200;
+  --c-c-bg: #ecdcf4; --c-c-fg: #5c2a7c;
+  --c-x-bg: #e8e5dd; --c-x-fg: #55504a;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #16181b;
+    --surface: #1f2226;
+    --text: #e6e3dc;
+    --muted: #9a9588;
+    --border: #33373d;
+    --accent: #7db6e0;
+    --accent-soft: #223240;
+    --simpler-bg: #1f2b21;
+    --c-a-bg: #1f3a25; --c-a-fg: #9fdca6;
+    --c-b-bg: #3d3414; --c-b-fg: #f0d36c;
+    --c-c-bg: #35224a; --c-c-fg: #d2adf0;
+    --c-x-bg: #2b2e33; --c-x-fg: #b5b0a4;
+  }
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+.wrap {
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: 16px 16px 48px;
+}
+
+a { color: var(--accent); }
+img { max-width: 100%; height: auto; }
+h1, h2, h3, p, li { overflow-wrap: anywhere; }
+
+h1 { font-size: 2rem; line-height: 1.2; margin: 0.4em 0 0.2em; }
+h2 { font-size: 1.15rem; margin: 0 0 0.5em; }
+h3 { font-size: 1rem; margin: 1em 0 0.4em; color: var(--muted); font-style: italic; font-weight: 500; }
+p { margin: 0.4em 0; }
+ul, ol { margin: 0.4em 0; padding-left: 1.4em; }
+li { margin: 0.3em 0; }
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 0.95rem;
+  padding: 4px 0 8px;
+}
+.top .lang { color: var(--muted); }
+
+.hero {
+  display: block;
+  margin: 8px 0 12px;
+  border-radius: 10px;
+}
+
+.head .pos { font-size: 1rem; font-weight: 400; font-style: italic; color: var(--muted); }
+.translation { font-size: 1.35rem; margin: 0.2em 0 0.6em; }
+.pron { list-style: none; padding: 0; color: var(--muted); font-size: 0.95rem; }
+.pron li { margin: 0.15em 0; }
+
+section {
+  margin: 1.6em 0;
+  padding-top: 1em;
+  border-top: 1px solid var(--border);
+}
+
+.note, .meta { color: var(--muted); font-size: 0.92em; }
+.meta { font-style: italic; }
+.m-head { margin-bottom: 0.1em; }
+.ex { margin: 0.2em 0; padding-left: 0.8em; border-left: 3px solid var(--border); }
+.simpler {
+  margin: 0.4em 0;
+  padding: 0.35em 0.7em;
+  background: var(--simpler-bg);
+  border-radius: 8px;
+  font-size: 0.95em;
+}
+
+.badge {
+  display: inline-block;
+  padding: 0 0.5em;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  line-height: 1.6;
+  background: var(--c-x-bg);
+  color: var(--c-x-fg);
+}
+.cefr-A1, .cefr-A2 { background: var(--c-a-bg); color: var(--c-a-fg); }
+.cefr-B1, .cefr-B2 { background: var(--c-b-bg); color: var(--c-b-fg); }
+.cefr-C1, .cefr-C2 { background: var(--c-c-bg); color: var(--c-c-fg); }
+
+.foot { margin-top: 2.5em; color: var(--muted); font-size: 0.9rem; }
+.neighbors { display: flex; justify-content: space-between; gap: 12px; margin-top: 12px; }
+.neighbors a { max-width: 48%; }
+.neighbors .next { margin-left: auto; text-align: right; }
+
+/* Главная */
+.words { list-style: none; padding: 0; }
+.words li { margin: 0; border-bottom: 1px solid var(--border); }
+.word-link {
+  display: block;
+  padding: 10px 2px;
+  color: var(--text);
+  text-decoration: none;
+}
+.word-link:hover, .word-link:focus-visible { background: var(--accent-soft); }
+.word-link strong { color: var(--accent); }
+.word-link .tr { color: var(--muted); }
+
+.lang-group { border-top: 0; padding-top: 0; }
+.tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 12px; }
+.tabs button, .controls select, .controls input {
+  font: inherit;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 6px 12px;
+}
+.tabs button[aria-pressed="true"] { background: var(--accent); color: var(--bg); border-color: var(--accent); }
+.controls { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
+.controls input { flex: 1 1 12rem; min-width: 0; }
+.count { color: var(--muted); font-size: 0.9rem; margin: 4px 0; }
+.letter { margin: 1.2em 0 0.2em; color: var(--muted); font-size: 1rem; border-bottom: 0; }
+.empty { color: var(--muted); }
