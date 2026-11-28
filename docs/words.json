@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T17:43:29Z",
+ "generated": "2026-11-28T17:47:58Z",
  "languages": [
   {
    "code": "en",
@@ -217,6 +217,18 @@
    "created": "2026-11-28T17:21:52Z",
    "updated": "2026-11-28T17:21:52Z",
    "image": false,
+   "ru": []
+  },
+  {
+   "lang": "en",
+   "slug": "tempt",
+   "word": "tempt",
+   "translation": "соблазнять; искушать; заманивать",
+   "cefr": "B2",
+   "created": "2026-11-28T17:47:58Z",
+   "updated": "2026-11-28T17:47:58Z",
+   "image": false,
+   "brief": true,
    "ru": []
   },
   {

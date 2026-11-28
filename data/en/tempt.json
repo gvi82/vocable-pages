@@ -1,0 +1,178 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "tempt",
+  "key": "tempt",
+  "created": "2026-11-28T19:47:58.6693417+02:00",
+  "updated": "2026-11-28T19:47:58.6693417+02:00",
+  "brief": true,
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 1897,
+    "cache_read": 4336,
+    "output": 2230,
+    "cost_usd": 0.0606512
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 1897,
+    "cache_read": 4336,
+    "output": 2230,
+    "cost_usd": 0.0606512
+  },
+  "entry": {
+    "word": "tempt",
+    "lang": "en",
+    "translation": "соблазнять; искушать; заманивать",
+    "parts_of_speech": [
+      "глагол"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/tempt/",
+        "note": "в быстрой речи p почти не слышно: /temt/"
+      },
+      {
+        "variant": "US",
+        "ipa": "/tempt/",
+        "note": "в быстрой речи p почти не слышно: /temt/"
+      }
+    ],
+    "cefr": "B2",
+    "frequency": {
+      "label": "medium",
+      "rank_approx": 7000,
+      "domains": [
+        "разговор",
+        "художественная литература",
+        "реклама и маркетинг",
+        "новости"
+      ],
+      "note": "Чаще всего встречается в форме be tempted (to do something) и в прилагательном tempting."
+    },
+    "forms": {
+      "title": "Формы глагола",
+      "items": [
+        {
+          "label": "Infinitive",
+          "value": "tempt"
+        },
+        {
+          "label": "Past Simple",
+          "value": "tempted"
+        },
+        {
+          "label": "Past Participle",
+          "value": "tempted"
+        },
+        {
+          "label": "-ing форма",
+          "value": "tempting"
+        }
+      ],
+      "type": "правильный",
+      "notes": [
+        "Окончания просто добавляются: tempted, tempting, без удвоения согласной."
+      ]
+    },
+    "meanings": [
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B2",
+        "translation": "соблазнять, уговаривать, искушать",
+        "explanation": "Так говорят, когда кто-то или что-то вызывает у человека желание сделать что-то, часто то, чего делать не стоит или не планировалось.",
+        "examples": [
+          {
+            "text": "Can I tempt you to have another piece of cake?",
+            "translation": "Можно соблазнить тебя ещё одним кусочком торта?"
+          },
+          {
+            "text": "The smell of fresh bread tempted me into the shop.",
+            "translation": "Запах свежего хлеба заманил меня в магазин."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "persuade",
+            "cefr": "B1",
+            "note": "нейтральнее: просто «убедить», без оттенка соблазна",
+            "example": {
+              "text": "Can I persuade you to have another piece of cake?",
+              "translation": "Можно уговорить тебя съесть ещё кусочек торта?"
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B1",
+        "translation": "испытывать соблазн, хотеться (be tempted to do)",
+        "explanation": "Конструкция be tempted to do something значит «очень хочется сделать, подмывает», хотя человек может и сдержаться. Очень частая в разговоре.",
+        "examples": [
+          {
+            "text": "I was tempted to quit my job last year.",
+            "translation": "В прошлом году мне очень хотелось уволиться."
+          },
+          {
+            "text": "I'm tempted to just delete the whole thing and start again.",
+            "translation": "Меня так и подмывает всё удалить и начать заново."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "want to",
+            "cefr": "A1",
+            "note": "просто «хотеть», без оттенка сомнения",
+            "example": {
+              "text": "I really wanted to quit my job last year.",
+              "translation": "В прошлом году я очень хотел уволиться."
+            }
+          },
+          {
+            "word": "feel like (doing)",
+            "cefr": "A2",
+            "note": "разговорное «хочется»",
+            "example": {
+              "text": "I felt like quitting my job last year.",
+              "translation": "В прошлом году мне хотелось уволиться."
+            }
+          }
+        ]
+      }
+    ],
+    "other_meanings": [
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B2",
+        "translation": "привлекать, заманивать (клиентов, покупателей)",
+        "note": "tempt customers with low prices; маркетинг, реклама"
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "переманивать (tempt somebody away / back)",
+        "note": "о работниках, клиентах: tempt staff away from a rival"
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "искушать судьбу (tempt fate)",
+        "note": "устойчивое выражение: рисковать, слишком рано радуясь успеху"
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C2",
+        "translation": "искушать, вводить во грех",
+        "note": "религиозное, книжное: о дьяволе, Библии"
+      }
+    ],
+    "grammar": [
+      "Переходный глагол: tempt somebody to do something или tempt somebody into doing something (into + -ing).",
+      "Самая частая конструкция — пассивная: be tempted to do something (хочется сделать) и be tempted by something (соблазниться чем-то).",
+      "Прилагательное tempting — «заманчивый»; частый оборот: It's tempting to do something — «так и хочется…»."
+    ],
+    "simple_examples": null
+  }
+}
