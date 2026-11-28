@@ -1,0 +1,187 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "impose",
+  "key": "impose",
+  "created": "2026-11-28T19:52:59.6086679+02:00",
+  "updated": "2026-11-28T19:52:59.6086679+02:00",
+  "brief": true,
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 1895,
+    "cache_read": 4336,
+    "output": 2743,
+    "cost_usd": 0.0708952
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 1895,
+    "cache_read": 4336,
+    "output": 2743,
+    "cost_usd": 0.0708952
+  },
+  "entry": {
+    "word": "impose",
+    "lang": "en",
+    "translation": "вводить (налог, запрет); навязывать; обременять",
+    "parts_of_speech": [
+      "глагол"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/ɪmˈpəʊz/"
+      },
+      {
+        "variant": "US",
+        "ipa": "/ɪmˈpoʊz/"
+      }
+    ],
+    "cefr": "B2",
+    "frequency": {
+      "label": "medium",
+      "rank_approx": 3500,
+      "domains": [
+        "новости",
+        "политика",
+        "право",
+        "экономика",
+        "официальные документы"
+      ],
+      "note": "Чаще всего встречается в сочетаниях impose a tax / sanctions / a ban / restrictions. В бытовой речи редок, разве что в вежливом «I don't want to impose»."
+    },
+    "forms": {
+      "title": "Формы глагола",
+      "items": [
+        {
+          "label": "Infinitive",
+          "value": "impose"
+        },
+        {
+          "label": "Past Simple",
+          "value": "imposed"
+        },
+        {
+          "label": "Past Participle",
+          "value": "imposed"
+        },
+        {
+          "label": "-ing форма",
+          "value": "imposing"
+        }
+      ],
+      "type": "правильный",
+      "notes": [
+        "Конечная e выпадает перед -ing и -ed: imposing, imposed."
+      ]
+    },
+    "meanings": [
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B2",
+        "translation": "вводить, налагать (налог, штраф, запрет, ограничение)",
+        "explanation": "Так говорят, когда власть или организация официально вводит правило, налог, наказание или ограничение. В IT это слово тоже встречается: impose a limit / constraints означает «наложить лимит, ограничения».",
+        "examples": [
+          {
+            "text": "The government imposed a new tax on sugary drinks.",
+            "translation": "Правительство ввело новый налог на сладкие напитки."
+          },
+          {
+            "text": "The API imposes a limit of 100 requests per minute.",
+            "translation": "API ограничивает число запросов: 100 в минуту."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "put",
+            "cefr": "A1",
+            "note": "в сочетании put a tax / a limit on",
+            "example": {
+              "text": "The government put a new tax on sugary drinks.",
+              "translation": "Правительство ввело новый налог на сладкие напитки."
+            }
+          },
+          {
+            "word": "introduce",
+            "cefr": "B1",
+            "note": "нейтральнее, без оттенка давления",
+            "example": {
+              "text": "The EU introduced new sanctions against the country.",
+              "translation": "ЕС ввёл новые санкции против этой страны."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "навязывать (мнение, волю, правила)",
+        "explanation": "Когда кто-то заставляет других принять свои взгляды, вкусы или порядки, хотя те этого не хотят. Слово несёт неодобрение.",
+        "examples": [
+          {
+            "text": "Don't impose your opinions on other people.",
+            "translation": "Не навязывай своё мнение другим людям."
+          },
+          {
+            "text": "Parents shouldn't impose their dreams on their kids.",
+            "translation": "Родители не должны навязывать детям свои мечты."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "push",
+            "cefr": "A2",
+            "note": "разговорнее: push something on somebody",
+            "example": {
+              "text": "Don't push your opinions on other people.",
+              "translation": "Не навязывай своё мнение другим людям."
+            }
+          },
+          {
+            "word": "force",
+            "cefr": "B1",
+            "note": "подчёркивает принуждение: force something on somebody",
+            "example": {
+              "text": "Parents shouldn't force their dreams on their kids.",
+              "translation": "Родители не должны навязывать детям свои мечты."
+            }
+          }
+        ]
+      }
+    ],
+    "other_meanings": [
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "возлагать (бремя, нагрузку, расходы)",
+        "note": "impose a burden / a strain / costs on somebody"
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "обременять, злоупотреблять (гостеприимством, добротой)",
+        "note": "impose on somebody; вежливое «I don't want to impose»"
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C2",
+        "translation": "заставить считаться с собой, утвердиться",
+        "note": "impose oneself / impose itself, книжное"
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C2",
+        "translation": "делать спуск полос",
+        "note": "полиграфия, вёрстка; отсюда термин imposition"
+      }
+    ],
+    "grammar": [
+      "Предлог on (или книжное upon), а не to: impose something on somebody/something. Например, impose sanctions on Russia, impose a ban on smoking.",
+      "Часто употребляется в пассиве: A fine was imposed on the company. Restrictions have been imposed.",
+      "В значении «обременять» глагол непереходный и обходится без дополнения: I hope I'm not imposing. I don't want to impose on you.",
+      "Прилагательное imposing означает «внушительный, величественный» (an imposing building), а не «навязчивый»."
+    ],
+    "simple_examples": null
+  }
+}
