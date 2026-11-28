@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T20:28:01Z",
+ "generated": "2026-11-28T21:10:04Z",
  "languages": [
   {
    "code": "en",
@@ -13,6 +13,17 @@
   }
  ],
  "words": [
+  {
+   "lang": "en",
+   "slug": "beside",
+   "word": "beside",
+   "translation": "рядом с; возле; по сравнению с",
+   "cefr": "A2",
+   "created": "2026-11-28T21:10:04Z",
+   "updated": "2026-11-28T21:10:04Z",
+   "image": false,
+   "ru": []
+  },
   {
    "lang": "en",
    "slug": "besides",

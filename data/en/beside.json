@@ -1,0 +1,174 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "beside",
+  "key": "beside",
+  "created": "2026-11-28T23:10:04.3989764+02:00",
+  "updated": "2026-11-28T23:10:04.3989764+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 1895,
+    "cache_read": 3217,
+    "output": 2949,
+    "cost_usd": 0.07479140000000001
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 1895,
+    "cache_read": 3217,
+    "output": 2949,
+    "cost_usd": 0.07479140000000001
+  },
+  "entry": {
+    "word": "beside",
+    "lang": "en",
+    "translation": "рядом с; возле; по сравнению с",
+    "parts_of_speech": [
+      "предлог"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/bɪˈsaɪd/"
+      },
+      {
+        "variant": "US",
+        "ipa": "/bɪˈsaɪd/"
+      }
+    ],
+    "cefr": "A2",
+    "frequency": {
+      "label": "high",
+      "rank_approx": 2500,
+      "domains": [
+        "художественная литература",
+        "разговор",
+        "описания места"
+      ],
+      "note": "Особенно часто встречается в книгах, когда описывают, кто где стоит или сидит"
+    },
+    "meanings": [
+      {
+        "part_of_speech": "предлог",
+        "cefr": "A2",
+        "translation": "рядом с, возле, около",
+        "explanation": "Так говорят, когда кто-то или что-то находится сбоку, совсем близко. По смыслу это почти то же, что next to.",
+        "examples": [
+          {
+            "text": "Come and sit beside me.",
+            "translation": "Иди сядь рядом со мной."
+          },
+          {
+            "text": "There is a small café beside the river.",
+            "translation": "Возле реки есть маленькое кафе."
+          }
+        ]
+      },
+      {
+        "part_of_speech": "предлог",
+        "cefr": "C1",
+        "translation": "по сравнению с",
+        "explanation": "Так говорят, когда что-то сравнивают и одно на фоне другого кажется меньше, хуже или незначительнее.",
+        "style": "немного книжное",
+        "examples": [
+          {
+            "text": "Beside her sister, she looks very small.",
+            "translation": "По сравнению с сестрой она выглядит совсем маленькой."
+          },
+          {
+            "text": "My problems seem nothing beside yours.",
+            "translation": "Мои проблемы — ерунда по сравнению с твоими."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "compared to / compared with",
+            "cefr": "B1",
+            "note": "нейтрально, подходит для любого стиля",
+            "example": {
+              "text": "Compared to her sister, she looks very small.",
+              "translation": "По сравнению с сестрой она выглядит совсем маленькой."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "предлог",
+        "cefr": "C1",
+        "translation": "вне себя (от чего-либо) — в выражении beside oneself",
+        "explanation": "Так говорят о человеке, который не может справиться с сильной эмоцией: злостью, горем, радостью. Чаще всего с with: beside oneself with anger / worry / joy.",
+        "style": "эмоциональное",
+        "examples": [
+          {
+            "text": "She was beside herself with worry.",
+            "translation": "Она была вне себя от беспокойства."
+          },
+          {
+            "text": "He was beside himself with joy.",
+            "translation": "Он был вне себя от радости."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "very worried / very angry / very happy",
+            "cefr": "A2",
+            "note": "проще, но без оттенка «потерял контроль над собой»",
+            "example": {
+              "text": "She was very worried.",
+              "translation": "Она очень волновалась."
+            }
+          }
+        ]
+      }
+    ],
+    "grammar": [
+      "beside — предлог: после него ставится существительное или местоимение в объектном падеже: beside me, beside him (не beside I).",
+      "Не путай с besides (с -s на конце): besides — «кроме того, помимо». Сравни: Sit beside me. — Сядь рядом со мной. / Besides me, nobody came. — Кроме меня, никто не пришёл.",
+      "Без of: правильно beside the door, а не beside of the door (в отличие от in front of).",
+      "В выражении beside oneself возвратное местоимение меняется по лицу: beside myself, beside herself, beside themselves."
+    ],
+    "collocations": [
+      {
+        "text": "sit / stand beside somebody",
+        "translation": "сидеть / стоять рядом с кем-то",
+        "note": "самое частое употребление"
+      },
+      {
+        "text": "right beside",
+        "translation": "прямо рядом, вплотную",
+        "note": "right усиливает: right beside the door"
+      },
+      {
+        "text": "beside the point",
+        "translation": "не относится к делу, не по существу",
+        "note": "That's beside the point. — Это сейчас неважно / не об этом речь."
+      },
+      {
+        "text": "beside oneself with anger / worry / joy",
+        "translation": "вне себя от злости / беспокойства / радости"
+      },
+      {
+        "text": "beside the road / river / sea",
+        "translation": "у дороги / у реки / у моря"
+      },
+      {
+        "text": "stand beside somebody",
+        "translation": "поддерживать кого-то, быть на его стороне",
+        "note": "переносно: I'll stand beside you no matter what."
+      }
+    ],
+    "etymology": {
+      "source_language": "древнеанглийский",
+      "source_word": "be sīdan",
+      "literal": "«у бока», «при стороне» (be — «у, при», sīde — «бок, сторона»)",
+      "century": "сочетание есть в древнеанглийском, в одно слово слилось примерно в 13 век",
+      "explanation": "Буквально «by side» — «у бока». Отсюда же side-by-side («бок о бок»). Форма besides с -s появилась позже и ушла в значение «кроме того»."
+    },
+    "mnemonics": [
+      "би-САЙД ≈ «сайдинг»: сайдинг прибивают вплотную к стене, сбоку — он всегда beside the wall, «рядом со стеной».",
+      "«САЙД» ≈ «сайдкар» (коляска мотоцикла): пассажир в коляске едет beside the driver — рядом с водителем, бок о бок.",
+      "би-САЙД ≈ «бы сел»: «Ты бы сел рядом!» — Come and sit beside me."
+    ]
+  }
+}
