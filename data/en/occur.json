@@ -1,0 +1,248 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "occur",
+  "key": "occur",
+  "created": "2026-11-28T22:28:01.6542536+02:00",
+  "updated": "2026-11-28T22:28:01.6542536+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 1896,
+    "cache_read": 3262,
+    "output": 3638,
+    "cost_usd": 0.0885884
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 1896,
+    "cache_read": 3262,
+    "output": 3638,
+    "cost_usd": 0.0885884
+  },
+  "entry": {
+    "word": "occur",
+    "lang": "en",
+    "translation": "происходить; случаться; приходить в голову",
+    "parts_of_speech": [
+      "глагол"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/əˈkɜː/"
+      },
+      {
+        "variant": "US",
+        "ipa": "/əˈkɝː/"
+      }
+    ],
+    "cefr": "B1",
+    "frequency": {
+      "label": "high",
+      "rank_approx": 1500,
+      "domains": [
+        "научные и технические тексты",
+        "новости",
+        "документация",
+        "IT: сообщения об ошибках"
+      ],
+      "note": "В разговорной речи вместо occur обычно говорят happen."
+    },
+    "forms": {
+      "title": "Формы глагола",
+      "items": [
+        {
+          "label": "Infinitive",
+          "value": "occur"
+        },
+        {
+          "label": "Past Simple",
+          "value": "occurred"
+        },
+        {
+          "label": "Past Participle",
+          "value": "occurred"
+        },
+        {
+          "label": "-ing форма",
+          "value": "occurring"
+        },
+        {
+          "label": "3-е лицо ед. ч.",
+          "value": "occurs"
+        }
+      ],
+      "type": "правильный",
+      "notes": [
+        "Перед -ed и -ing r удваивается, потому что ударение на последнем слоге: occurred, occurring.",
+        "В форме occurs удвоения нет.",
+        "В существительном occurrence («случай, явление») тоже двойные rr. Это частая ошибка в написании."
+      ]
+    },
+    "meanings": [
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B1",
+        "translation": "происходить, случаться",
+        "explanation": "Так говорят о событиях, особенно незапланированных: ошибках, авариях, проблемах, явлениях. Слово формальнее, чем happen, и типично для документации, новостей и логов.",
+        "style": "нейтральное, ближе к формальному",
+        "examples": [
+          {
+            "text": "An error occurred while saving the file.",
+            "translation": "При сохранении файла произошла ошибка."
+          },
+          {
+            "text": "The accident occurred at 6 a.m.",
+            "translation": "Авария произошла в 6 утра."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "happen",
+            "cefr": "A2",
+            "note": "самый частый и нейтральный вариант",
+            "example": {
+              "text": "The accident happened at 6 a.m.",
+              "translation": "Авария произошла в 6 утра."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B2",
+        "translation": "приходить в голову (кому-то)",
+        "explanation": "Конструкция occur to somebody: мысль или идея внезапно появилась у человека. Часто с it: it occurred to me that..., it never occurred to me to...",
+        "examples": [
+          {
+            "text": "It never occurred to me to check the logs.",
+            "translation": "Мне даже в голову не пришло проверить логи."
+          },
+          {
+            "text": "A good idea occurred to her.",
+            "translation": "Ей пришла в голову хорошая идея."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "think of",
+            "cefr": "A2",
+            "note": "меняется конструкция: подлежащим становится человек",
+            "example": {
+              "text": "I never thought of checking the logs.",
+              "translation": "Мне даже в голову не пришло проверить логи."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "встречаться, иметься, существовать (где-то)",
+        "explanation": "Так говорят о том, где что-то есть или встречается: в природе, в тексте, в данных. Это научный и технический стиль.",
+        "style": "формальное, научное",
+        "examples": [
+          {
+            "text": "This word occurs three times in the text.",
+            "translation": "Это слово встречается в тексте 3 раза."
+          },
+          {
+            "text": "These minerals occur naturally in water.",
+            "translation": "Эти минералы естественным образом содержатся в воде."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "be found",
+            "cefr": "A2",
+            "note": "«находиться, встречаться»",
+            "example": {
+              "text": "These minerals are found naturally in water.",
+              "translation": "Эти минералы естественным образом содержатся в воде."
+            }
+          },
+          {
+            "word": "appear",
+            "cefr": "A2",
+            "note": "про слова и элементы в тексте или данных",
+            "example": {
+              "text": "This word appears three times in the text.",
+              "translation": "Это слово встречается в тексте 3 раза."
+            }
+          }
+        ]
+      }
+    ],
+    "grammar": [
+      "Глагол непереходный: прямого дополнения нет, пассива нет. Нельзя сказать «was occurred»: правильно «An error occurred».",
+      "Мысль приходит в голову с предлогом to: occur to somebody («It occurred to me that...»).",
+      "Частые конструкции: it occurred to me that + предложение; it never occurred to me to + инфинитив.",
+      "Обычно не используется для запланированных событий: о встречах и мероприятиях говорят take place.",
+      "В значении «происходить» редко ставится в Continuous о единичном событии, но в Present Continuous о повторяющемся процессе возможно: «The problem is occurring more often»."
+    ],
+    "collocations": [
+      {
+        "text": "an error occurred",
+        "translation": "произошла ошибка",
+        "note": "стандартная фраза в сообщениях программ"
+      },
+      {
+        "text": "it occurred to me that...",
+        "translation": "мне пришло в голову, что...; я вдруг понял, что..."
+      },
+      {
+        "text": "it never occurred to me",
+        "translation": "мне и в голову не приходило"
+      },
+      {
+        "text": "occur naturally",
+        "translation": "встречаться в природе; возникать естественным путём"
+      },
+      {
+        "text": "occur frequently / rarely",
+        "translation": "происходить часто / редко"
+      },
+      {
+        "text": "problems occur",
+        "translation": "возникают проблемы"
+      }
+    ],
+    "confusables": [
+      {
+        "words": [
+          "occur",
+          "happen",
+          "take place"
+        ],
+        "explanation": "Happen — самое частое и разговорное слово: «What happened?». Occur — то же, но формальнее: в документации, новостях, логах. Take place — о запланированных событиях: «The meeting will take place on Monday». О незапланированной ошибке не говорят «takes place»."
+      },
+      {
+        "words": [
+          "occur to",
+          "think of"
+        ],
+        "explanation": "В «It occurred to me» подлежащее — мысль («мне пришло в голову»). В «I thought of it» подлежащее — человек («я подумал об этом»). Смысл близкий, конструкции зеркальные."
+      },
+      {
+        "words": [
+          "occur",
+          "occupy"
+        ],
+        "explanation": "Похожи на вид, но не связаны: occupy значит «занимать (место, время)». Occur значит «происходить»."
+      }
+    ],
+    "etymology": {
+      "source_language": "латинский",
+      "source_word": "occurrere",
+      "literal": "бежать навстречу, встречать",
+      "century": "примерно 16 век",
+      "explanation": "Состоит из ob- («навстречу») и currere («бежать»). Событие как бы «выбегает навстречу» человеку. От того же currere происходят current, course и знакомый программисту cursor, буквально «бегун»."
+    },
+    "mnemonics": [
+      "«А кур?!» — фермер утром видит пустой курятник и кричит: «А кур?! Что тут occurred?» Звучит почти одинаково: «э-КЁР».",
+      "Occur и cursor — родственники, оба от латинского «бежать». Представь, как ошибка «выбегает навстречу» курсору: An error occurred.",
+      "«Аккуратно!» — начало слова созвучно с /əˈkɜː/. «Аккуратно, а то ошибка occur-нёт»."
+    ]
+  }
+}

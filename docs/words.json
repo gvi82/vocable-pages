@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T17:52:59Z",
+ "generated": "2026-11-28T20:28:01Z",
  "languages": [
   {
    "code": "en",
@@ -160,6 +160,17 @@
    "cefr": "C1",
    "created": "2026-11-28T13:46:52Z",
    "updated": "2026-11-28T13:46:52Z",
+   "image": false,
+   "ru": []
+  },
+  {
+   "lang": "en",
+   "slug": "occur",
+   "word": "occur",
+   "translation": "происходить; случаться; приходить в голову",
+   "cefr": "B1",
+   "created": "2026-11-28T20:28:01Z",
+   "updated": "2026-11-28T20:28:01Z",
    "image": false,
    "ru": []
   },
