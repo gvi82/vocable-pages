@@ -1,0 +1,344 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "sympathy",
+  "key": "sympathy",
+  "created": "2026-11-28T19:21:52.3441079+02:00",
+  "updated": "2026-11-28T19:21:52.3441079+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 5576,
+    "output": 4851,
+    "cost_usd": 0.141636
+  },
+  "usage_total": {
+    "input": 4,
+    "cache_write": 11810,
+    "output": 6973,
+    "cost_usd": 0.23395600000000003
+  },
+  "entry": {
+    "word": "sympathy",
+    "lang": "en",
+    "translation": "сочувствие; соболезнование; поддержка",
+    "parts_of_speech": [
+      "существительное"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/ˈsɪmpəθi/"
+      },
+      {
+        "variant": "US",
+        "ipa": "/ˈsɪmpəθi/"
+      }
+    ],
+    "cefr": "B2",
+    "frequency": {
+      "label": "medium",
+      "rank_approx": 4500,
+      "domains": [
+        "разговор",
+        "новости",
+        "художественная литература",
+        "политика"
+      ]
+    },
+    "meanings": [
+      {
+        "part_of_speech": "существительное",
+        "cefr": "B2",
+        "translation": "сочувствие, жалость",
+        "explanation": "Когда тебе жаль человека, у которого беда или проблема, и ты это показываешь.",
+        "examples": [
+          {
+            "text": "I have a lot of sympathy for her.",
+            "translation": "Я ей очень сочувствую."
+          },
+          {
+            "text": "He doesn't want your sympathy.",
+            "translation": "Ему не нужно твоё сочувствие."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "feel sorry for",
+            "cefr": "A2",
+            "note": "самый обычный разговорный способ",
+            "example": {
+              "text": "I feel really sorry for her.",
+              "translation": "Мне её очень жаль."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "B2",
+        "translation": "соболезнование",
+        "explanation": "Слова сочувствия, когда у человека кто-то умер. Часто во множественном числе: our sympathies.",
+        "style": "вежливое, слегка формальное",
+        "examples": [
+          {
+            "text": "Please accept my deepest sympathy.",
+            "translation": "Примите мои глубочайшие соболезнования."
+          },
+          {
+            "text": "We sent a sympathy card to the family.",
+            "translation": "Мы отправили семье открытку с соболезнованиями."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "sorry",
+            "cefr": "A1",
+            "note": "в устной речи: I'm sorry for your loss",
+            "example": {
+              "text": "I'm so sorry for your loss.",
+              "translation": "Мне очень жаль, что вы потеряли близкого."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C1",
+        "translation": "поддержка, одобрение (идеи, требований)",
+        "explanation": "Согласие с чьими-то взглядами или целями и готовность их поддержать. Обычно sympathy with/for something.",
+        "examples": [
+          {
+            "text": "I have some sympathy with their demands.",
+            "translation": "Я отчасти поддерживаю их требования."
+          },
+          {
+            "text": "Workers went on strike in sympathy.",
+            "translation": "Рабочие объявили забастовку солидарности."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "support",
+            "cefr": "B1",
+            "note": "прямее и проще",
+            "example": {
+              "text": "I have some support for their demands.",
+              "translation": "Я отчасти поддерживаю их требования."
+            }
+          },
+          {
+            "word": "agree with",
+            "cefr": "A2",
+            "note": "когда речь о согласии со взглядами",
+            "example": {
+              "text": "I partly agree with their demands.",
+              "translation": "Я отчасти согласен с их требованиями."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "существительное (обычно мн. ч. sympathies)",
+        "cefr": "C1",
+        "translation": "симпатии, взгляды (на чьей ты стороне)",
+        "explanation": "Чью сторону человек поддерживает, особенно в политике или конфликте. Только здесь sympathy близко к русскому «симпатии».",
+        "examples": [
+          {
+            "text": "His political sympathies are on the left.",
+            "translation": "Его политические симпатии на стороне левых."
+          },
+          {
+            "text": "Where do your sympathies lie?",
+            "translation": "На чьей ты стороне?"
+          }
+        ],
+        "simpler": [
+          {
+            "word": "views",
+            "cefr": "B1",
+            "note": "нейтральнее, просто «взгляды»",
+            "example": {
+              "text": "His political views are left-wing.",
+              "translation": "У него левые политические взгляды."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C1",
+        "translation": "взаимопонимание, родство душ",
+        "explanation": "Когда у людей похожие чувства и вкусы и они хорошо понимают друг друга.",
+        "style": "книжное",
+        "examples": [
+          {
+            "text": "There was a deep sympathy between the two artists.",
+            "translation": "Между двумя художниками было глубокое взаимопонимание."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "understanding",
+            "cefr": "B1",
+            "note": "проще и чаще",
+            "example": {
+              "text": "There was a deep understanding between the two artists.",
+              "translation": "Между двумя художниками было глубокое взаимопонимание."
+            }
+          }
+        ]
+      }
+    ],
+    "grammar": [
+      "Обычно неисчисляемое: much sympathy, a lot of sympathy, no sympathy (не a sympathy).",
+      "Мн. ч. sympathies — в значении «соболезнования» (our sympathies) и «взгляды, симпатии» (political sympathies).",
+      "sympathy for someone — сочувствие кому-то: sympathy for the victims.",
+      "sympathy with something — согласие, поддержка взглядов: sympathy with their views.",
+      "in sympathy with — в поддержку, из солидарности: They protested in sympathy with the strikers."
+    ],
+    "collocations": [
+      {
+        "text": "express sympathy",
+        "translation": "выразить сочувствие / соболезнования"
+      },
+      {
+        "text": "deepest sympathy",
+        "translation": "глубочайшие соболезнования",
+        "note": "формула в письмах и открытках"
+      },
+      {
+        "text": "have no sympathy for",
+        "translation": "совсем не сочувствовать",
+        "note": "часто: I have no sympathy for people who…"
+      },
+      {
+        "text": "win / gain sympathy",
+        "translation": "вызвать сочувствие, завоевать симпатии"
+      },
+      {
+        "text": "sympathy card",
+        "translation": "открытка с соболезнованиями"
+      },
+      {
+        "text": "sympathy vote",
+        "translation": "голоса из сочувствия",
+        "note": "на выборах, после беды у кандидата"
+      },
+      {
+        "text": "sympathy strike",
+        "translation": "забастовка солидарности"
+      }
+    ],
+    "confusables": [
+      {
+        "words": [
+          "sympathy",
+          "empathy"
+        ],
+        "explanation": "sympathy — мне тебя жаль, я сочувствую со стороны. empathy — я ставлю себя на твоё место и чувствую то же, что ты (эмпатия)."
+      },
+      {
+        "words": [
+          "sympathy",
+          "pity"
+        ],
+        "explanation": "pity — жалость, часто сверху вниз, может звучать унизительно. sympathy теплее и уважительнее."
+      },
+      {
+        "words": [
+          "sympathy",
+          "compassion"
+        ],
+        "explanation": "compassion — глубокое сострадание и желание помочь, сильнее и книжнее, чем sympathy."
+      },
+      {
+        "words": [
+          "sympathy",
+          "liking"
+        ],
+        "explanation": "Если человек тебе просто нравится, это не sympathy, а I like him / I'm attracted to him / he's nice."
+      }
+    ],
+    "false_friends": [
+      {
+        "word": "sympathy",
+        "looks_like": "симпатия",
+        "explanation": "Обычно значит «сочувствие» или «соболезнование», а не «он мне нравится». I have sympathy for him = мне его жаль. Только в значении «политические симпатии» (sympathies) смысл совпадает."
+      },
+      {
+        "word": "sympathetic",
+        "looks_like": "симпатичный",
+        "explanation": "sympathetic — сочувствующий, отзывчивый. Симпатичный = nice, cute, good-looking."
+      }
+    ],
+    "etymology": {
+      "source_language": "греческий (через латынь)",
+      "source_word": "sympatheia",
+      "literal": "со-страдание, со-чувствие (syn «вместе» + pathos «чувство, страдание»)",
+      "century": "примерно 16 век",
+      "explanation": "Греческое sympatheia перешло в латынь как sympathia, оттуда (возможно, через французское sympathie) в английский. Корень path- — тот же, что в pathos, apathy, empathy."
+    },
+    "related": {
+      "harder": [
+        {
+          "word": "sympathetic",
+          "cefr": "B2",
+          "translation": "сочувствующий, отзывчивый"
+        },
+        {
+          "word": "sympathize",
+          "cefr": "C1",
+          "translation": "сочувствовать; поддерживать"
+        },
+        {
+          "word": "unsympathetic",
+          "cefr": "C1",
+          "translation": "равнодушный, несочувствующий"
+        },
+        {
+          "word": "sympathizer",
+          "cefr": "C2",
+          "translation": "сторонник, сочувствующий"
+        }
+      ],
+      "distant": [
+        {
+          "word": "empathy",
+          "translation": "эмпатия"
+        },
+        {
+          "word": "apathy",
+          "translation": "апатия, безразличие"
+        },
+        {
+          "word": "pathetic",
+          "translation": "жалкий"
+        },
+        {
+          "word": "telepathy",
+          "translation": "телепатия"
+        }
+      ]
+    },
+    "mnemonics": [
+      "«СИМ-ПАФОС»: окончание -pathy звучит как «пафос», и это одно и то же греческое «чувство». С пафосом выражают соболезнования: «Примите мою глубочайшую sympathy!»",
+      "«СИМ-ПАТИ»: у тебя на пати (party) украли сим-карту, и все гости по очереди подходят выразить тебе sympathy — сочувствие.",
+      "Ловушка «симпатия»: представь симпатичного парня, который упал в лужу. Ты ему не симпатизируешь, ты ему сочувствуешь — это и есть sympathy."
+    ],
+    "simple_examples": [
+      {
+        "text": "I have no sympathy for lazy people.",
+        "translation": "Я не сочувствую лентяям."
+      },
+      {
+        "text": "She showed a lot of sympathy.",
+        "translation": "Она проявила большое сочувствие."
+      },
+      {
+        "text": "You have my sympathy.",
+        "translation": "Сочувствую тебе."
+      }
+    ]
+  }
+}

@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T13:46:52Z",
+ "generated": "2026-11-28T17:21:52Z",
  "languages": [
   {
    "code": "en",
@@ -170,6 +170,17 @@
    "cefr": "B1",
    "created": "2026-11-27T11:32:39Z",
    "updated": "2026-11-27T11:32:39Z",
+   "image": false,
+   "ru": []
+  },
+  {
+   "lang": "en",
+   "slug": "sympathy",
+   "word": "sympathy",
+   "translation": "сочувствие; соболезнование; поддержка",
+   "cefr": "B2",
+   "created": "2026-11-28T17:21:52Z",
+   "updated": "2026-11-28T17:21:52Z",
    "image": false,
    "ru": []
   },
