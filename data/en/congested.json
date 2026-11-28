@@ -1,0 +1,151 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "congested",
+  "key": "congested",
+  "created": "2026-11-28T19:28:12.2417501+02:00",
+  "updated": "2026-11-28T19:28:12.2417501+02:00",
+  "brief": true,
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 1896,
+    "cache_read": 4336,
+    "output": 2624,
+    "cost_usd": 0.06852319999999999
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 1896,
+    "cache_read": 4336,
+    "output": 2624,
+    "cost_usd": 0.06852319999999999
+  },
+  "entry": {
+    "word": "congested",
+    "lang": "en",
+    "translation": "перегруженный; забитый (о дороге); заложенный (о носе)",
+    "parts_of_speech": [
+      "прилагательное"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/kənˈdʒestɪd/"
+      },
+      {
+        "variant": "US",
+        "ipa": "/kənˈdʒestɪd/"
+      }
+    ],
+    "cefr": "C1",
+    "frequency": {
+      "label": "low",
+      "rank_approx": 13000,
+      "domains": [
+        "новости",
+        "транспорт",
+        "городская среда",
+        "медицина",
+        "IT (сети)"
+      ],
+      "note": "Чаще всего встречается в новостях о пробках и в описаниях больших городов. В быту чаще говорят busy или crowded."
+    },
+    "meanings": [
+      {
+        "part_of_speech": "прилагательное",
+        "cefr": "C1",
+        "translation": "перегруженный, забитый (транспортом, людьми)",
+        "explanation": "Так говорят о дорогах, улицах, городах, портах, где слишком много машин или людей и движение замедляется.",
+        "examples": [
+          {
+            "text": "The roads are always congested during rush hour.",
+            "translation": "В час пик дороги всегда забиты."
+          },
+          {
+            "text": "London is one of the most congested cities in Europe.",
+            "translation": "Лондон — один из самых перегруженных городов Европы."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "busy",
+            "cefr": "A1",
+            "note": "самое частое бытовое слово для оживлённой дороги",
+            "example": {
+              "text": "The roads are always busy during rush hour.",
+              "translation": "В час пик дороги всегда забиты."
+            }
+          },
+          {
+            "word": "crowded",
+            "cefr": "A2",
+            "note": "больше про людей, чем про машины",
+            "example": {
+              "text": "London is one of the most crowded cities in Europe.",
+              "translation": "Лондон — один из самых переполненных городов Европы."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "прилагательное",
+        "cefr": "C1",
+        "translation": "перегруженный (о сети, канале связи)",
+        "explanation": "В сетях: трафика больше, чем канал успевает передать, поэтому растут задержки и теряются пакеты.",
+        "style": "техническое",
+        "examples": [
+          {
+            "text": "The network gets congested in the evening.",
+            "translation": "Вечером сеть перегружается."
+          },
+          {
+            "text": "Switch your router to a less congested Wi-Fi channel.",
+            "translation": "Переключи роутер на менее загруженный канал Wi-Fi."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "slow",
+            "cefr": "A1",
+            "note": "называет не причину, а следствие: сеть просто медленная",
+            "example": {
+              "text": "The network gets slow in the evening.",
+              "translation": "Вечером сеть начинает тормозить."
+            }
+          },
+          {
+            "word": "busy",
+            "cefr": "A1",
+            "note": "«занятый, загруженный»",
+            "example": {
+              "text": "Switch your router to a less busy Wi-Fi channel.",
+              "translation": "Переключи роутер на менее загруженный канал Wi-Fi."
+            }
+          }
+        ]
+      }
+    ],
+    "other_meanings": [
+      {
+        "part_of_speech": "прилагательное",
+        "cefr": "C1",
+        "translation": "заложенный (нос), забитый (грудь)",
+        "note": "при простуде: a congested nose"
+      },
+      {
+        "part_of_speech": "прилагательное",
+        "cefr": "C2",
+        "translation": "переполненный кровью, с застоем (об органе, сосудах)",
+        "note": "медицинский термин"
+      }
+    ],
+    "grammar": [
+      "Обычный предлог — with: congested with traffic / with tourists (забитый машинами / туристами).",
+      "Степени сравнения: more congested, the most congested.",
+      "Образовано от глагола congest («перегружать»). Сам глагол редкий и встречается почти только в пассиве. Существительное congestion (пробки, перегрузка, заложенность) встречается часто: traffic congestion, network congestion.",
+      "Употребляется и перед существительным (a congested road), и после глагола-связки (the road is congested)."
+    ],
+    "simple_examples": null
+  }
+}

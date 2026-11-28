@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T17:21:52Z",
+ "generated": "2026-11-28T17:28:12Z",
  "languages": [
   {
    "code": "en",
@@ -21,6 +21,18 @@
    "cefr": "B1",
    "created": "2026-11-27T20:02:53Z",
    "updated": "2026-11-27T20:02:53Z",
+   "image": false,
+   "brief": true,
+   "ru": []
+  },
+  {
+   "lang": "en",
+   "slug": "congested",
+   "word": "congested",
+   "translation": "перегруженный; забитый (о дороге); заложенный (о носе)",
+   "cefr": "C1",
+   "created": "2026-11-28T17:28:12Z",
+   "updated": "2026-11-28T17:28:12Z",
    "image": false,
    "brief": true,
    "ru": []
