@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T21:29:08Z",
+ "generated": "2026-11-28T21:32:05Z",
  "languages": [
   {
    "code": "en",
@@ -46,6 +46,17 @@
    "updated": "2026-11-28T17:28:12Z",
    "image": false,
    "brief": true,
+   "ru": []
+  },
+  {
+   "lang": "en",
+   "slug": "contempt",
+   "word": "contempt",
+   "translation": "презрение; пренебрежение; неуважение",
+   "cefr": "C1",
+   "created": "2026-11-28T21:32:05Z",
+   "updated": "2026-11-28T21:32:05Z",
+   "image": false,
    "ru": []
   },
   {

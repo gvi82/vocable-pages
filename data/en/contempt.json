@@ -1,0 +1,182 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "contempt",
+  "key": "contempt",
+  "created": "2026-11-28T23:32:05.3367745+02:00",
+  "updated": "2026-11-28T23:32:05.3367745+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 1897,
+    "cache_read": 3217,
+    "output": 2581,
+    "cost_usd": 0.0674474
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 1897,
+    "cache_read": 3217,
+    "output": 2581,
+    "cost_usd": 0.0674474
+  },
+  "entry": {
+    "word": "contempt",
+    "lang": "en",
+    "translation": "презрение; пренебрежение; неуважение",
+    "parts_of_speech": [
+      "существительное"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/kənˈtempt/"
+      },
+      {
+        "variant": "US",
+        "ipa": "/kənˈtempt/"
+      }
+    ],
+    "cefr": "C1",
+    "frequency": {
+      "label": "medium",
+      "domains": [
+        "литература",
+        "новости",
+        "политика",
+        "право",
+        "разговор (эмоциональный)"
+      ],
+      "note": "Чаще встречается в письменной речи, чем в повседневной."
+    },
+    "meanings": [
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C1",
+        "translation": "презрение",
+        "explanation": "Сильное чувство, что кто-то или что-то ничего не стоит и не заслуживает уважения. Обычно говорят про взгляд, тон или отношение к человеку.",
+        "examples": [
+          {
+            "text": "She looked at him with contempt.",
+            "translation": "Она посмотрела на него с презрением."
+          },
+          {
+            "text": "I have nothing but contempt for liars.",
+            "translation": "К лжецам я испытываю только презрение."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "no respect",
+            "cefr": "A2",
+            "note": "мягче, без оттенка брезгливости",
+            "example": {
+              "text": "I have no respect for liars.",
+              "translation": "Я не уважаю лжецов."
+            }
+          },
+          {
+            "word": "hate",
+            "cefr": "A2",
+            "note": "скорее ненависть, чем презрение, но в разговоре часто так и говорят",
+            "example": {
+              "text": "She looked at him with hate.",
+              "translation": "Она посмотрела на него с ненавистью."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C1",
+        "translation": "пренебрежение (к правилам, опасности и т. п.)",
+        "explanation": "Когда человек открыто не считается с правилами, законами, чужим мнением или опасностью, словно их нет.",
+        "examples": [
+          {
+            "text": "The company showed complete contempt for safety rules.",
+            "translation": "Компания проявила полное пренебрежение к правилам безопасности."
+          },
+          {
+            "text": "He drove fast, with contempt for danger.",
+            "translation": "Он гнал быстро, пренебрегая опасностью."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "ignore",
+            "cefr": "A2",
+            "note": "глагол, поэтому меняется конструкция",
+            "example": {
+              "text": "The company completely ignored safety rules.",
+              "translation": "Компания полностью игнорировала правила безопасности."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C2",
+        "translation": "неуважение к суду",
+        "explanation": "Юридический термин, обычно в выражении contempt of court: неподчинение решению суда или неуважительное поведение в суде. За это могут оштрафовать или арестовать.",
+        "style": "юридическое",
+        "examples": [
+          {
+            "text": "The journalist was found in contempt of court.",
+            "translation": "Журналиста признали виновным в неуважении к суду."
+          }
+        ]
+      }
+    ],
+    "grammar": [
+      "Неисчисляемое: contempt без артикля a и без множественного числа (a deep contempt встречается только с прилагательным, и то редко).",
+      "Предлог for: contempt for somebody/something (презрение к кому-то или чему-то).",
+      "Конструкции: with contempt (с презрением); hold somebody in contempt (презирать кого-то); treat somebody with contempt (обращаться с кем-то презрительно).",
+      "Не путай прилагательные: contemptuous — презрительный (о том, кто презирает: a contemptuous smile); contemptible — презренный, достойный презрения (a contemptible act)."
+    ],
+    "collocations": [
+      {
+        "text": "with contempt",
+        "translation": "с презрением"
+      },
+      {
+        "text": "hold somebody in contempt",
+        "translation": "презирать кого-то",
+        "note": "книжное"
+      },
+      {
+        "text": "treat somebody with contempt",
+        "translation": "обращаться с кем-то пренебрежительно"
+      },
+      {
+        "text": "beneath contempt",
+        "translation": "ниже всякого презрения, хуже некуда"
+      },
+      {
+        "text": "familiarity breeds contempt",
+        "translation": "близкое знакомство порождает пренебрежение",
+        "note": "пословица: чем лучше знаешь, тем меньше уважаешь"
+      },
+      {
+        "text": "contempt of court",
+        "translation": "неуважение к суду",
+        "note": "юридическое"
+      },
+      {
+        "text": "utter / deep contempt",
+        "translation": "полное / глубокое презрение"
+      }
+    ],
+    "etymology": {
+      "source_language": "латынь (через старофранцузский)",
+      "source_word": "contemptus (от contemnere)",
+      "literal": "пренебрежение; contemnere — «ни во что не ставить, презирать» (con- усиление + temnere «пренебрегать»)",
+      "century": "примерно конец 14 века",
+      "explanation": "Латинское contemptus перешло в старофранцузский, оттуда попало в английский. Родственный глагол contemn («презирать») сейчас почти не используется."
+    },
+    "mnemonics": [
+      "«Контемпт» звучит почти как «контент»: блогер с ПРЕЗРЕНИЕМ листает чужой бездарный контент и брезгливо морщится.",
+      "«КОН-ТЕМП»: всадник на быстром КОНЕ задаёт бешеный ТЕМП и с ПРЕЗРЕНИЕМ смотрит сверху вниз на тех, кто идёт пешком.",
+      "«Кон-тЁМный взгляд»: тёмный, холодный взгляд сверху вниз, полный презрения."
+    ]
+  }
+}
