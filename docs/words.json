@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T21:20:51Z",
+ "generated": "2026-11-28T21:29:08Z",
  "languages": [
   {
    "code": "en",
@@ -46,6 +46,17 @@
    "updated": "2026-11-28T17:28:12Z",
    "image": false,
    "brief": true,
+   "ru": []
+  },
+  {
+   "lang": "en",
+   "slug": "correspond",
+   "word": "correspond",
+   "translation": "соответствовать; совпадать; переписываться",
+   "cefr": "B2",
+   "created": "2026-11-28T21:29:08Z",
+   "updated": "2026-11-28T21:29:08Z",
+   "image": false,
    "ru": []
   },
   {

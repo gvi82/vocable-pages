@@ -1,0 +1,229 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "correspond",
+  "key": "correspond",
+  "created": "2026-11-28T23:29:08.1930317+02:00",
+  "updated": "2026-11-28T23:29:08.1930317+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 1897,
+    "cache_read": 3217,
+    "output": 4283,
+    "cost_usd": 0.1014874
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 1897,
+    "cache_read": 3217,
+    "output": 4283,
+    "cost_usd": 0.1014874
+  },
+  "entry": {
+    "word": "correspond",
+    "lang": "en",
+    "translation": "соответствовать; совпадать; переписываться",
+    "parts_of_speech": [
+      "глагол"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/ˌkɒrɪˈspɒnd/",
+        "note": "главное ударение на последнем слоге: cor-re-SPOND"
+      },
+      {
+        "variant": "US",
+        "ipa": "/ˌkɔːrəˈspɑːnd/",
+        "note": "главное ударение на последнем слоге"
+      }
+    ],
+    "cefr": "B2",
+    "frequency": {
+      "label": "medium",
+      "rank_approx": 5000,
+      "domains": [
+        "научные и технические тексты",
+        "IT-документация",
+        "деловая переписка",
+        "новости"
+      ],
+      "note": "В письменной речи встречается заметно чаще, чем в разговорной. Прилагательное corresponding (соответствующий) тоже очень частое."
+    },
+    "forms": {
+      "title": "Формы глагола",
+      "items": [
+        {
+          "label": "Infinitive",
+          "value": "correspond"
+        },
+        {
+          "label": "Past Simple",
+          "value": "corresponded"
+        },
+        {
+          "label": "Past Participle",
+          "value": "corresponded"
+        },
+        {
+          "label": "-ing форма",
+          "value": "corresponding"
+        }
+      ],
+      "type": "правильный",
+      "notes": [
+        "Удвоения нет: слово кончается на две согласные (-nd), поэтому просто добавляется -ed / -ing."
+      ]
+    },
+    "meanings": [
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B2",
+        "translation": "соответствовать, совпадать, согласовываться",
+        "explanation": "Так говорят, когда 2 вещи согласуются или сходятся: слова и факты, данные и ожидания, описание и реальность. Часто употребляется в отрицании: не совпадает с тем, что было заявлено.",
+        "examples": [
+          {
+            "text": "His story doesn't correspond with the facts.",
+            "translation": "Его рассказ не соответствует фактам."
+          },
+          {
+            "text": "The test results correspond to our expectations.",
+            "translation": "Результаты тестов соответствуют нашим ожиданиям."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "match",
+            "cefr": "A2",
+            "note": "самый частый простой вариант; ставится без предлога",
+            "example": {
+              "text": "His story doesn't match the facts.",
+              "translation": "Его рассказ не совпадает с фактами."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B2",
+        "translation": "соответствовать, отвечать чему-то (быть аналогом, обозначать)",
+        "explanation": "Один элемент сопоставлен другому: строка соответствует записи, кнопка соответствует команде, должность в одной стране соответствует должности в другой. Очень частое значение в IT-документации и в описании данных.",
+        "examples": [
+          {
+            "text": "Each row corresponds to one user in the database.",
+            "translation": "Каждая строка соответствует одному пользователю в базе данных."
+          },
+          {
+            "text": "This status code corresponds to a server error.",
+            "translation": "Этот код статуса соответствует ошибке сервера."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "be for",
+            "cefr": "A2",
+            "note": "разговорно: «это для…»",
+            "example": {
+              "text": "Each row is for one user in the database.",
+              "translation": "Каждая строка — для одного пользователя в базе данных."
+            }
+          },
+          {
+            "word": "mean",
+            "cefr": "A1",
+            "note": "если речь о значении кода или символа",
+            "example": {
+              "text": "This status code means a server error.",
+              "translation": "Этот код статуса означает ошибку сервера."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "переписываться, вести переписку",
+        "explanation": "Регулярно обмениваться письмами или сообщениями с кем-то. Звучит несколько формально или книжно; в повседневной речи обычно говорят write to each other.",
+        "style": "формальное, книжное",
+        "examples": [
+          {
+            "text": "We corresponded for years before we met.",
+            "translation": "Мы переписывались много лет, прежде чем встретились."
+          },
+          {
+            "text": "She corresponds with a developer in Japan.",
+            "translation": "Она переписывается с разработчиком из Японии."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "write to each other",
+            "cefr": "A2",
+            "note": "нейтрально и разговорно",
+            "example": {
+              "text": "We wrote to each other for years before we met.",
+              "translation": "Мы писали друг другу много лет, прежде чем встретились."
+            }
+          }
+        ]
+      }
+    ],
+    "grammar": [
+      "Глагол непереходный: прямого дополнения нет, нужен предлог.",
+      "correspond to something — «соответствовать чему-то». В значении «быть аналогом» чаще всего употребляется именно to.",
+      "correspond with something — «совпадать, согласовываться с чем-то». В значении «совпадать» допустимы и to, и with.",
+      "correspond with somebody — «переписываться с кем-то». Только with, а не to.",
+      "В значениях 1 и 2 глагол описывает состояние, поэтому Continuous обычно не используется: не «is corresponding to», а «corresponds to».",
+      "Однокоренные слова: corresponding (соответствующий), correspondence (соответствие; переписка), correspondent (корреспондент, журналист; также тот, кто ведёт переписку)."
+    ],
+    "collocations": [
+      {
+        "text": "correspond closely to",
+        "translation": "точно соответствовать, близко соответствовать"
+      },
+      {
+        "text": "roughly correspond to",
+        "translation": "приблизительно соответствовать"
+      },
+      {
+        "text": "the corresponding value",
+        "translation": "соответствующее значение",
+        "note": "очень частое сочетание в IT и математике"
+      },
+      {
+        "text": "one-to-one correspondence",
+        "translation": "взаимно однозначное соответствие",
+        "note": "математика, базы данных"
+      },
+      {
+        "text": "correspond regularly with someone",
+        "translation": "регулярно переписываться с кем-то"
+      },
+      {
+        "text": "business correspondence",
+        "translation": "деловая переписка",
+        "note": "сочетание с существительным correspondence"
+      }
+    ],
+    "false_friends": [
+      {
+        "word": "correspond",
+        "looks_like": "корреспондент",
+        "explanation": "Глагол не значит «работать корреспондентом». Его основное значение — «соответствовать», реже — «переписываться». Журналист по-английски — correspondent, и это отдельное слово."
+      }
+    ],
+    "etymology": {
+      "source_language": "средневековая латынь (через французский)",
+      "source_word": "correspondere",
+      "literal": "«отвечать друг другу» (com- «вместе» + respondere «отвечать»)",
+      "century": "примерно 15 век",
+      "explanation": "Слово пришло из французского correspondre. Сначала оно означало «соответствовать, гармонировать»: вещи как бы «отвечают» друг другу. Значение «переписываться» (обмениваться ответными письмами) появилось позже, примерно в 17 веке. Корень тот же, что в respond и response."
+    },
+    "mnemonics": [
+      "co + respond = «отвечать вместе». Как HTTP request и response: ответ должен соответствовать запросу, иначе клиент упадёт.",
+      "«кори-СПОНД» звучит как «корреспондент». Корреспондент переписывается с редакцией (correspond with), и редактор проверяет, чтобы его репортаж соответствовал фактам (correspond to the facts).",
+      "«Кореш понял»: вы с корешем так долго переписывались, что ваши мысли начали полностью соответствовать друг другу."
+    ]
+  }
+}
