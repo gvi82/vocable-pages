@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T21:10:04Z",
+ "generated": "2026-11-28T21:20:51Z",
  "languages": [
   {
    "code": "en",
@@ -125,6 +125,17 @@
    "updated": "2026-11-28T17:52:59Z",
    "image": false,
    "brief": true,
+   "ru": []
+  },
+  {
+   "lang": "en",
+   "slug": "liability",
+   "word": "liability",
+   "translation": "ответственность (юридическая); обязательства, долги; обуза",
+   "cefr": "C1",
+   "created": "2026-11-28T21:20:51Z",
+   "updated": "2026-11-28T21:20:51Z",
+   "image": false,
    "ru": []
   },
   {

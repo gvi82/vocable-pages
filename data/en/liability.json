@@ -1,0 +1,199 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "liability",
+  "key": "liability",
+  "created": "2026-11-28T23:20:51.6969537+02:00",
+  "updated": "2026-11-28T23:20:51.6969537+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 1896,
+    "cache_read": 3217,
+    "output": 3247,
+    "cost_usd": 0.0807594
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 1896,
+    "cache_read": 3217,
+    "output": 3247,
+    "cost_usd": 0.0807594
+  },
+  "entry": {
+    "word": "liability",
+    "lang": "en",
+    "translation": "ответственность (юридическая); обязательства, долги; обуза",
+    "parts_of_speech": [
+      "существительное"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/ˌlaɪəˈbɪləti/"
+      },
+      {
+        "variant": "US",
+        "ipa": "/ˌlaɪəˈbɪləti/",
+        "note": "в американском t обычно звучит мягко, почти как быстрое «д»: [ˌlaɪəˈbɪlədi]"
+      }
+    ],
+    "cefr": "C1",
+    "frequency": {
+      "label": "medium",
+      "rank_approx": 6000,
+      "domains": [
+        "право",
+        "финансы и бухгалтерия",
+        "бизнес",
+        "новости",
+        "лицензии и договоры в IT"
+      ],
+      "note": "в разговоре чаще всего встречается значение «обуза, помеха» (He's a liability)"
+    },
+    "meanings": [
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C1",
+        "translation": "ответственность (юридическая, материальная)",
+        "explanation": "Обязанность по закону отвечать за ущерб, долги или последствия чего-либо. Так говорят про договоры, страховки и суды. Знакомо по лицензиям ПО: в лицензии MIT есть фраза «IN NO EVENT SHALL THE AUTHORS BE LIABLE…», то есть авторы снимают с себя ответственность.",
+        "style": "формальное, юридическое",
+        "examples": [
+          {
+            "text": "The company denied liability for the accident.",
+            "translation": "Компания отрицала свою ответственность за аварию."
+          },
+          {
+            "text": "The license limits the author's liability.",
+            "translation": "Лицензия ограничивает ответственность автора."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "responsibility",
+            "cefr": "B1",
+            "note": "шире: любая ответственность, не только юридическая",
+            "example": {
+              "text": "The company denied responsibility for the accident.",
+              "translation": "Компания отрицала свою ответственность за аварию."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "существительное (обычно мн. ч. liabilities)",
+        "cefr": "C1",
+        "translation": "обязательства, долги, пассивы",
+        "explanation": "Бухгалтерский термин: всё, что компания или человек должны заплатить. Противоположность — assets (активы).",
+        "style": "финансовое, деловое",
+        "examples": [
+          {
+            "text": "The firm's liabilities are bigger than its assets.",
+            "translation": "Обязательства фирмы больше её активов."
+          },
+          {
+            "text": "We need to reduce our liabilities this year.",
+            "translation": "В этом году нам нужно сократить наши долги."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "debts",
+            "cefr": "B1",
+            "note": "проще и разговорнее, но менее точно как термин",
+            "example": {
+              "text": "The firm's debts are bigger than its assets.",
+              "translation": "Долги фирмы больше её активов."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "существительное (исчисляемое: a liability)",
+        "cefr": "C1",
+        "translation": "обуза, помеха, слабое место",
+        "explanation": "Человек или вещь, из-за которых возникают проблемы и которые скорее вредят, чем помогают. Частое разговорное значение. Программисты говорят так про старый код: legacy code can become a liability.",
+        "style": "нейтральное, часто разговорное",
+        "examples": [
+          {
+            "text": "This old server is becoming a liability.",
+            "translation": "Этот старый сервер становится обузой."
+          },
+          {
+            "text": "He's a liability to the team.",
+            "translation": "Он обуза для команды."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "a problem",
+            "cefr": "A2",
+            "note": "проще, но без оттенка «вредит общему делу»",
+            "example": {
+              "text": "This old server is becoming a problem.",
+              "translation": "Этот старый сервер становится проблемой."
+            }
+          }
+        ]
+      }
+    ],
+    "other_meanings": [
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C2",
+        "translation": "подверженность, склонность (к чему-либо)",
+        "note": "книжное: liability to disease / to error"
+      }
+    ],
+    "grammar": [
+      "Предлоги: liability for something (ответственность за что-то), a liability to somebody (обуза для кого-то).",
+      "В значении «юридическая ответственность» обычно неисчисляемое: accept liability, а не accept a liability.",
+      "В значении «долги, обязательства» обычно во множественном числе: liabilities.",
+      "В значении «обуза» исчисляемое, с артиклем: He is a liability.",
+      "Однокоренное прилагательное: liable — be liable for something (нести ответственность за что-то), be liable to do something (быть склонным что-то сделать)."
+    ],
+    "collocations": [
+      {
+        "text": "limited liability company (LLC)",
+        "translation": "общество с ограниченной ответственностью (ООО)"
+      },
+      {
+        "text": "accept / admit liability",
+        "translation": "признать ответственность"
+      },
+      {
+        "text": "deny liability",
+        "translation": "отрицать ответственность"
+      },
+      {
+        "text": "limitation of liability",
+        "translation": "ограничение ответственности",
+        "note": "стандартный раздел в лицензиях ПО и договорах"
+      },
+      {
+        "text": "liability insurance",
+        "translation": "страхование ответственности"
+      },
+      {
+        "text": "assets and liabilities",
+        "translation": "активы и пассивы"
+      },
+      {
+        "text": "become a liability",
+        "translation": "стать обузой, начать вредить"
+      }
+    ],
+    "etymology": {
+      "source_language": "англо-французский (через прилагательное liable)",
+      "source_word": "liable ← французское lier ← латинское ligare",
+      "literal": "«связанный», «привязанный (обязательством)»",
+      "century": "liable — примерно 15 век; liability — примерно конец 18 века",
+      "explanation": "Латинское ligare значит «связывать». От него же русское «лига» и английские ligament (связка), obligation (обязательство). Liability — это то, чем ты «привязан» к долгу или ответственности."
+    },
+    "mnemonics": [
+      "«ЛАЙ-а-БИЛеты»: твоя собака лает и кусает прохожего, и тебе выписывают билеты-штрафы. Отвечаешь за ущерб ты: это liability.",
+      "«ЛАЙ-я»: сосед жалуется, что твой пёс лаял всю ночь. Пёс, который приносит одни проблемы, — это a liability, обуза.",
+      "Через «лигу» (от того же латинского ligare, «связывать»): вступил в лигу и связан обязательствами, а значит, несёшь ответственность."
+    ]
+  }
+}
