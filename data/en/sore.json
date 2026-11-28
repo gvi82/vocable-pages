@@ -1,0 +1,137 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "sore",
+  "key": "sore",
+  "created": "2026-11-28T19:39:02.8335463+02:00",
+  "updated": "2026-11-28T19:39:02.8335463+02:00",
+  "brief": true,
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 1896,
+    "cache_read": 4336,
+    "output": 2183,
+    "cost_usd": 0.059703200000000005
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 1896,
+    "cache_read": 4336,
+    "output": 2183,
+    "cost_usd": 0.059703200000000005
+  },
+  "entry": {
+    "word": "sore",
+    "lang": "en",
+    "translation": "больной, болящий; болячка, язва",
+    "parts_of_speech": [
+      "прилагательное",
+      "существительное"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/sɔː/"
+      },
+      {
+        "variant": "US",
+        "ipa": "/sɔːr/"
+      }
+    ],
+    "cefr": "B1",
+    "frequency": {
+      "label": "medium",
+      "rank_approx": 6000,
+      "domains": [
+        "разговор",
+        "медицина и здоровье",
+        "спорт и фитнес"
+      ],
+      "note": "Чаще всего в сочетаниях sore throat (больное горло) и sore muscles (мышцы болят после тренировки)."
+    },
+    "meanings": [
+      {
+        "part_of_speech": "прилагательное",
+        "cefr": "B1",
+        "translation": "больной, болящий, ноющий",
+        "explanation": "Так говорят, когда часть тела болит от воспаления, травмы или нагрузки, обычно ноющей болью: горло при простуде, мышцы после спортзала, глаза от монитора.",
+        "examples": [
+          {
+            "text": "I have a sore throat and a headache.",
+            "translation": "У меня болит горло и голова."
+          },
+          {
+            "text": "My legs are sore after yesterday's run.",
+            "translation": "После вчерашней пробежки у меня болят ноги."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "hurt",
+            "cefr": "A2",
+            "note": "глагол: «болеть»; подходит для любой боли",
+            "example": {
+              "text": "My legs hurt after yesterday's run.",
+              "translation": "После вчерашней пробежки у меня болят ноги."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C1",
+        "translation": "болячка, ранка, язва",
+        "explanation": "Больное, воспалённое или натёртое место на коже или во рту, например язвочка, натёртость, пролежень.",
+        "examples": [
+          {
+            "text": "He has a sore on his lip.",
+            "translation": "У него болячка на губе."
+          },
+          {
+            "text": "New shoes gave me sores on my feet.",
+            "translation": "Новые туфли натёрли мне ноги."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "wound",
+            "cefr": "B2",
+            "note": "рана вообще; sore — скорее воспалённое или натёртое место",
+            "example": {
+              "text": "He has a small wound on his lip.",
+              "translation": "У него маленькая ранка на губе."
+            }
+          }
+        ]
+      }
+    ],
+    "other_meanings": [
+      {
+        "part_of_speech": "прилагательное",
+        "cefr": "C1",
+        "translation": "обиженный, сердитый",
+        "note": "разговорное, чаще американское: be sore at somebody; sore loser — тот, кто не умеет проигрывать"
+      },
+      {
+        "part_of_speech": "прилагательное",
+        "cefr": "C1",
+        "translation": "болезненный, щекотливый (о теме)",
+        "note": "в сочетаниях sore point, sore spot: больная тема"
+      },
+      {
+        "part_of_speech": "прилагательное",
+        "cefr": "C2",
+        "translation": "острый, крайний (о нужде)",
+        "note": "книжное: in sore need of help, остро нуждаться в помощи"
+      }
+    ],
+    "grammar": [
+      "Степени сравнения: sorer, sorest. Чаще говорят more sore или very sore.",
+      "Причину боли вводят предлогом from: sore from running, sore from typing.",
+      "Sore throat исчисляемое, нужен артикль: I have a sore throat (не «I have sore throat»).",
+      "В значении «обиженный» используется предлог at: Are you still sore at me? (разговорное, американское)."
+    ],
+    "simple_examples": null
+  }
+}
