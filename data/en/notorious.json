@@ -1,0 +1,250 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "notorious",
+  "key": "notorious",
+  "created": "2026-11-28T15:46:52.6059748+02:00",
+  "updated": "2026-11-28T15:46:52.6059748+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 1897,
+    "cache_read": 3678,
+    "output": 4264,
+    "cost_usd": 0.1011996
+  },
+  "usage_total": {
+    "input": 4,
+    "cache_write": 3794,
+    "cache_read": 8014,
+    "output": 6181,
+    "cost_usd": 0.1555908
+  },
+  "entry": {
+    "word": "notorious",
+    "lang": "en",
+    "translation": "печально известный; пресловутый; известный (чем-то плохим)",
+    "parts_of_speech": [
+      "прилагательное"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/nəʊˈtɔːriəs/"
+      },
+      {
+        "variant": "US",
+        "ipa": "/noʊˈtɔːriəs/"
+      }
+    ],
+    "cefr": "C1",
+    "frequency": {
+      "label": "medium",
+      "rank_approx": 8000,
+      "domains": [
+        "новости",
+        "криминальная хроника",
+        "публицистика",
+        "разговор"
+      ],
+      "note": "Особенно часто в сочетании notorious for и в наречии notoriously (notoriously difficult)."
+    },
+    "meanings": [
+      {
+        "part_of_speech": "прилагательное",
+        "cefr": "C1",
+        "translation": "печально известный, пресловутый, с дурной славой",
+        "explanation": "Широко известный чем-то плохим: преступлениями, опасностью, плохим качеством. Оценка всегда отрицательная.",
+        "examples": [
+          {
+            "text": "He was a notorious criminal in the 1990s.",
+            "translation": "В 1990-е он был печально известным преступником."
+          },
+          {
+            "text": "This road is notorious for accidents.",
+            "translation": "Эта дорога печально известна авариями."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "known for",
+            "cefr": "B1",
+            "note": "нейтрально, без оценки; плохой смысл передаёт контекст",
+            "example": {
+              "text": "This road is known for accidents.",
+              "translation": "Эта дорога известна авариями."
+            }
+          },
+          {
+            "word": "famous",
+            "cefr": "A2",
+            "note": "обычно в хорошем смысле, поэтому оттенок «дурной славы» теряется",
+            "example": {
+              "text": "He was a famous criminal in the 1990s.",
+              "translation": "В 1990-е он был известным преступником."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "прилагательное",
+        "cefr": "C1",
+        "translation": "известный (своей привычкой или слабостью)",
+        "explanation": "Шутливо или с лёгкой иронией о человеке или вещи, которые всем известны какой-то неприятной чертой: опозданиями, капризностью, ненадёжностью.",
+        "style": "разговорное, часто шутливое",
+        "examples": [
+          {
+            "text": "My brother is notorious for being late.",
+            "translation": "Мой брат знаменит своими опозданиями."
+          },
+          {
+            "text": "This old lens is notorious for soft corners.",
+            "translation": "Этот старый объектив известен мыльными углами."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "known for",
+            "cefr": "B1",
+            "note": "без иронии",
+            "example": {
+              "text": "My brother is known for being late.",
+              "translation": "Мой брат известен своими опозданиями."
+            }
+          }
+        ]
+      }
+    ],
+    "grammar": [
+      "Чем известен — с предлогом for: notorious for something / for doing something (notorious for lying).",
+      "В роли кого — с as: notorious as a liar.",
+      "Ставится и перед существительным (a notorious gang), и после глагола-связки (The area is notorious).",
+      "Степени сравнения только через more / most: more notorious, the most notorious.",
+      "Наречие notoriously очень частотно перед прилагательными: notoriously difficult, notoriously unreliable («как известно, очень…»)."
+    ],
+    "collocations": [
+      {
+        "text": "notorious for something",
+        "translation": "печально известный чем-либо"
+      },
+      {
+        "text": "a notorious criminal / gang",
+        "translation": "печально известный преступник / банда"
+      },
+      {
+        "text": "notoriously difficult / hard",
+        "translation": "заведомо трудный, известный своей сложностью",
+        "note": "Floating-point math is notoriously tricky. — Вычисления с плавающей точкой, как известно, коварны."
+      },
+      {
+        "text": "notoriously unreliable",
+        "translation": "известный своей ненадёжностью"
+      },
+      {
+        "text": "become notorious",
+        "translation": "приобрести дурную славу"
+      },
+      {
+        "text": "a notorious case",
+        "translation": "нашумевшее (скандальное) дело"
+      }
+    ],
+    "confusables": [
+      {
+        "words": [
+          "notorious",
+          "famous",
+          "well-known"
+        ],
+        "explanation": "famous — знаменитый, обычно в хорошем смысле; well-known — просто известный, нейтрально; notorious — известный именно с плохой стороны."
+      },
+      {
+        "words": [
+          "notorious",
+          "infamous"
+        ],
+        "explanation": "Почти синонимы, но infamous резче: «позорный, гнусный», о настоящем зле (an infamous dictator). В шутливом смысле о мелких слабостях обычно говорят notorious. Внимание: infamous — не «неизвестный», а «пользующийся дурной славой»."
+      },
+      {
+        "words": [
+          "notorious",
+          "noted",
+          "notable"
+        ],
+        "explanation": "noted и notable — «известный, выдающийся» с положительным или нейтральным оттенком (a noted scientist). notorious — с отрицательным."
+      }
+    ],
+    "false_friends": [
+      {
+        "word": "notorious",
+        "looks_like": "нотариус, нотариальный",
+        "explanation": "К нотариусу отношения не имеет. Нотариус по-английски notary. notorious значит «печально известный»."
+      }
+    ],
+    "etymology": {
+      "source_language": "средневековая латынь",
+      "source_word": "notorius",
+      "literal": "общеизвестный",
+      "century": "примерно 16 век",
+      "explanation": "От латинского notus «известный», причастия от noscere «знать, узнавать». Сначала слово значило просто «общеизвестный», без оценки. Отрицательный оттенок закрепился позже, примерно к 17 веку, потому что чаще всего так говорили о пороках и преступлениях."
+    },
+    "related": {
+      "simpler": [
+        {
+          "word": "notice",
+          "cefr": "A2",
+          "translation": "замечать; объявление"
+        }
+      ],
+      "harder": [
+        {
+          "word": "notoriously",
+          "cefr": "C1",
+          "translation": "как известно; печально известно"
+        },
+        {
+          "word": "notoriety",
+          "cefr": "C2",
+          "translation": "дурная слава, скандальная известность"
+        }
+      ],
+      "distant": [
+        {
+          "word": "notion",
+          "translation": "понятие, представление"
+        },
+        {
+          "word": "recognize",
+          "translation": "узнавать, признавать"
+        },
+        {
+          "word": "ignorant",
+          "translation": "невежественный, несведущий"
+        },
+        {
+          "word": "know",
+          "translation": "знать (родство через общий индоевропейский корень)"
+        }
+      ]
+    },
+    "mnemonics": [
+      "«Нотариус»: печально известный НОТАРИУС, который заверил все поддельные завещания в городе. Теперь он NOTORIOUS, и очередь к нему пустует.",
+      "Внутри слова слышится «ТОР». Бог Тор крушит всё молотом, и в Асгарде он печально известен: no-TOR-ious.",
+      "Программисту: в слове есть Tor, а сеть Tor печально известна своим даркнетом. no-TOR-ious = «печально известный, как Tor»."
+    ],
+    "simple_examples": [
+      {
+        "text": "This area is notorious for crime.",
+        "translation": "Этот район печально известен преступностью."
+      },
+      {
+        "text": "She is notorious for losing her keys.",
+        "translation": "Она знаменита тем, что вечно теряет ключи."
+      },
+      {
+        "text": "London is notorious for its rainy weather.",
+        "translation": "Лондон печально известен дождливой погодой."
+      }
+    ]
+  }
+}
