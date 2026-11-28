@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-27T22:25:23Z",
+ "generated": "2026-11-28T13:06:01Z",
  "languages": [
   {
    "code": "en",
@@ -21,6 +21,18 @@
    "cefr": "B1",
    "created": "2026-11-27T20:02:53Z",
    "updated": "2026-11-27T20:02:53Z",
+   "image": false,
+   "brief": true,
+   "ru": []
+  },
+  {
+   "lang": "en",
+   "slug": "detergent",
+   "word": "detergent",
+   "translation": "моющее средство; стиральный порошок; детергент",
+   "cefr": "B2",
+   "created": "2026-11-28T13:06:00Z",
+   "updated": "2026-11-28T13:06:00Z",
    "image": false,
    "brief": true,
    "ru": []

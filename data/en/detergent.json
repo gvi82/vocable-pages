@@ -1,0 +1,103 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "detergent",
+  "key": "detergent",
+  "created": "2026-11-28T15:06:00.4994371+02:00",
+  "updated": "2026-11-28T15:06:00.4994371+02:00",
+  "brief": true,
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 6119,
+    "output": 1611,
+    "cost_usd": 0.08118
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 6119,
+    "output": 1611,
+    "cost_usd": 0.08118
+  },
+  "entry": {
+    "word": "detergent",
+    "lang": "en",
+    "translation": "моющее средство; стиральный порошок; детергент",
+    "parts_of_speech": [
+      "существительное",
+      "прилагательное"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/dɪˈtɜːdʒənt/"
+      },
+      {
+        "variant": "US",
+        "ipa": "/dɪˈtɜːrdʒənt/"
+      }
+    ],
+    "cefr": "B2",
+    "frequency": {
+      "label": "medium",
+      "domains": [
+        "быт",
+        "реклама",
+        "магазины",
+        "химия",
+        "экология"
+      ],
+      "note": "В быту слово встречается часто, особенно в американском английском. В британской речи чаще говорят washing powder или washing-up liquid."
+    },
+    "meanings": [
+      {
+        "part_of_speech": "существительное",
+        "cefr": "B2",
+        "translation": "моющее средство; стиральный порошок или гель",
+        "explanation": "Средство для стирки или мытья посуды. Без уточнения в США обычно значит средство для стирки.",
+        "examples": [
+          {
+            "text": "We've run out of laundry detergent.",
+            "translation": "У нас закончился стиральный порошок."
+          },
+          {
+            "text": "Add a little detergent to the warm water.",
+            "translation": "Добавь немного моющего средства в тёплую воду."
+          }
+        ]
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C1",
+        "translation": "детергент; поверхностно-активное вещество (ПАВ)",
+        "explanation": "Химическое вещество, которое отделяет грязь и жир от поверхности. Так говорят в химии, биологии и о присадках к маслу и топливу.",
+        "style": "специальное, научное",
+        "examples": [
+          {
+            "text": "Synthetic detergents can harm fish in rivers.",
+            "translation": "Синтетические детергенты могут вредить рыбе в реках."
+          },
+          {
+            "text": "This motor oil contains detergents that keep the engine clean.",
+            "translation": "В этом моторном масле есть моющие присадки, которые сохраняют двигатель чистым."
+          }
+        ]
+      }
+    ],
+    "other_meanings": [
+      {
+        "part_of_speech": "прилагательное",
+        "cefr": "C2",
+        "translation": "моющий, очищающий",
+        "note": "редкое, техническое: detergent properties — моющие свойства"
+      }
+    ],
+    "grammar": [
+      "Обычно неисчисляемое: some detergent, a bottle of detergent. Нельзя сказать a detergent, если речь о самом средстве.",
+      "Во множественном числе (detergents) употребляется, когда говорят о видах или марках средств: Many detergents contain phosphates.",
+      "Назначение часто уточняют существительным перед ним: laundry detergent (для стирки), dish / dishwashing detergent (для посуды).",
+      "Глагола to detergent нет. «Стирать с порошком» — wash with detergent."
+    ],
+    "simple_examples": null
+  }
+}
