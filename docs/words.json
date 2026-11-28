@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T13:06:01Z",
+ "generated": "2026-11-28T13:13:54Z",
  "languages": [
   {
    "code": "en",
@@ -116,6 +116,17 @@
    "ru": [
     "воспоминания"
    ]
+  },
+  {
+   "lang": "en",
+   "slug": "mundane",
+   "word": "mundane",
+   "translation": "обыденный; скучный; будничный",
+   "cefr": "C1",
+   "created": "2026-11-28T13:13:54Z",
+   "updated": "2026-11-28T13:13:54Z",
+   "image": false,
+   "ru": []
   },
   {
    "lang": "en",

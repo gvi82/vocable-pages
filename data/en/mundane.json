@@ -1,0 +1,243 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "mundane",
+  "key": "mundane",
+  "created": "2026-11-28T15:13:54.363402+02:00",
+  "updated": "2026-11-28T15:13:54.363402+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 5575,
+    "output": 4085,
+    "cost_usd": 0.12630799999999998
+  },
+  "usage_total": {
+    "input": 4,
+    "cache_write": 7472,
+    "cache_read": 4222,
+    "output": 5676,
+    "cost_usd": 0.1741564
+  },
+  "entry": {
+    "word": "mundane",
+    "lang": "en",
+    "translation": "обыденный; скучный; будничный",
+    "parts_of_speech": [
+      "прилагательное"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/mʌnˈdeɪn/",
+        "note": "ударение на второй слог"
+      },
+      {
+        "variant": "US",
+        "ipa": "/mʌnˈdeɪn/",
+        "note": "ударение на второй слог"
+      }
+    ],
+    "cefr": "C1",
+    "frequency": {
+      "label": "low",
+      "rank_approx": 12000,
+      "domains": [
+        "публицистика",
+        "художественная литература",
+        "статьи и блоги",
+        "разговор образованных людей"
+      ],
+      "note": "Частотность ориентировочная: слово на границе medium и low. Чаще встречается в письменной речи, чем в устной."
+    },
+    "meanings": [
+      {
+        "part_of_speech": "прилагательное",
+        "cefr": "C1",
+        "translation": "обыденный, скучный, будничный, рутинный",
+        "explanation": "О чём-то обычном, повседневном и поэтому неинтересном: о делах, заботах, деталях. Оттенок «ничего особенного, рутина».",
+        "examples": [
+          {
+            "text": "I spent the day on mundane tasks like emails.",
+            "translation": "Я провёл день за рутинными делами вроде писем."
+          },
+          {
+            "text": "His job is pretty mundane.",
+            "translation": "У него довольно скучная работа."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "boring",
+            "cefr": "A1",
+            "note": "просто «скучный», без оттенка повседневности",
+            "example": {
+              "text": "His job is pretty boring.",
+              "translation": "У него довольно скучная работа."
+            }
+          },
+          {
+            "word": "ordinary",
+            "cefr": "A2",
+            "note": "«обычный», нейтральнее, без явного недовольства",
+            "example": {
+              "text": "I spent the day on ordinary tasks like emails.",
+              "translation": "Я провёл день за обычными делами вроде писем."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "прилагательное (в роли существительного: the mundane)",
+        "cefr": "C1",
+        "translation": "обыденность, повседневное, будничное",
+        "explanation": "С артиклем the — «всё обыденное, повседневное» как явление. Часто так говорят в искусстве и фотографии: «находить красоту в обыденном».",
+        "examples": [
+          {
+            "text": "Street photographers find beauty in the mundane.",
+            "translation": "Уличные фотографы находят красоту в обыденном."
+          },
+          {
+            "text": "The film mixes the mundane and the magical.",
+            "translation": "В фильме смешаны обыденное и волшебное."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "everyday things",
+            "cefr": "A2",
+            "note": "буквально «повседневные вещи»",
+            "example": {
+              "text": "Street photographers find beauty in everyday things.",
+              "translation": "Уличные фотографы находят красоту в повседневных вещах."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "прилагательное",
+        "cefr": "C2",
+        "translation": "земной, мирской (не духовный)",
+        "explanation": "Относящийся к материальному миру, а не к религии или духовному. Исходное значение слова, сейчас редкое.",
+        "style": "книжное",
+        "examples": [
+          {
+            "text": "Monks avoid mundane pleasures.",
+            "translation": "Монахи избегают мирских удовольствий."
+          }
+        ]
+      }
+    ],
+    "grammar": [
+      "Прилагательное; степени сравнения: more mundane, most mundane.",
+      "Стоит и перед существительным (a mundane task), и после глагола-связки (The work is mundane).",
+      "С артиклем the употребляется как существительное: the mundane — «обыденное», глагол с ним в единственном числе.",
+      "Существительное от него — mundanity («обыденность, заурядность»), наречие — mundanely."
+    ],
+    "collocations": [
+      {
+        "text": "mundane tasks / chores",
+        "translation": "рутинные дела / домашние обязанности"
+      },
+      {
+        "text": "mundane details",
+        "translation": "скучные подробности, бытовые детали"
+      },
+      {
+        "text": "mundane life / existence",
+        "translation": "серая, будничная жизнь"
+      },
+      {
+        "text": "mundane matters",
+        "translation": "житейские, бытовые вопросы"
+      },
+      {
+        "text": "beauty in the mundane",
+        "translation": "красота в обыденном",
+        "note": "частая фраза в фотографии и искусстве"
+      },
+      {
+        "text": "the mundane and the extraordinary",
+        "translation": "обыденное и необыкновенное"
+      },
+      {
+        "text": "utterly / rather mundane",
+        "translation": "совершенно / довольно заурядный"
+      }
+    ],
+    "confusables": [
+      {
+        "words": [
+          "mundane",
+          "boring"
+        ],
+        "explanation": "boring — просто «скучный», про что угодно (фильм, человек). Mundane — «скучный, потому что обыденный, повседневный»: про дела, быт, детали. Скучный фильм — boring film, но не mundane film."
+      },
+      {
+        "words": [
+          "mundane",
+          "ordinary",
+          "routine"
+        ],
+        "explanation": "ordinary — «обычный», нейтрально. routine — «регулярный, повторяющийся по плану» (a routine check). Mundane — «обыденный и поэтому неинтересный», с лёгким оттенком скуки."
+      },
+      {
+        "words": [
+          "mundane",
+          "banal"
+        ],
+        "explanation": "banal — «банальный», то есть избитый, неоригинальный (идея, фраза). Mundane — «бытовой, будничный». Банальная шутка — banal joke, рутинная работа — mundane work."
+      }
+    ],
+    "etymology": {
+      "source_language": "латынь (через старофранцузский)",
+      "source_word": "mundanus (от mundus)",
+      "literal": "мирской, относящийся к миру (mundus — «мир»)",
+      "century": "примерно 15 век",
+      "explanation": "Латинское mundanus через старофранцузское mondain пришло в английский со значением «земной, мирской» в противоположность духовному. Значение «обыденный, скучный» развилось позже: «земное» — значит повседневное и неинтересное."
+    },
+    "related": {
+      "harder": [
+        {
+          "word": "mundanity",
+          "cefr": "C2",
+          "translation": "обыденность, заурядность"
+        },
+        {
+          "word": "mundanely",
+          "cefr": "C2",
+          "translation": "обыденно, буднично"
+        }
+      ],
+      "distant": [
+        {
+          "word": "beau monde",
+          "translation": "высший свет (фр. «прекрасный мир»)"
+        },
+        {
+          "word": "demimonde",
+          "translation": "полусвет, богема сомнительной репутации"
+        }
+      ]
+    },
+    "mnemonics": [
+      "mundane звучит почти как Monday (понедельник) + «н»: что может быть обыденнее и скучнее понедельника? Представь бесконечный серый понедельник, где ты разбираешь письма.",
+      "«Ман-дейн» → «мужик (man) + день»: мужик, у которого каждый день одинаковый, как в «Дне сурка». Будни, рутина.",
+      "«Мун-дейн» → «мундир»: каждый день один и тот же серый мундир, одни и те же дела. Обыденность."
+    ],
+    "simple_examples": [
+      {
+        "text": "Washing dishes is a mundane job.",
+        "translation": "Мыть посуду — скучное, рутинное дело."
+      },
+      {
+        "text": "We talked about mundane things like the weather.",
+        "translation": "Мы говорили о будничных вещах вроде погоды."
+      },
+      {
+        "text": "My daily routine is quite mundane.",
+        "translation": "Мой распорядок дня довольно обыденный."
+      }
+    ]
+  }
+}
