@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T17:39:03Z",
+ "generated": "2026-11-28T17:43:29Z",
  "languages": [
   {
    "code": "en",
@@ -172,6 +172,17 @@
    "updated": "2026-11-27T20:24:59Z",
    "image": false,
    "brief": true,
+   "ru": []
+  },
+  {
+   "lang": "en",
+   "slug": "scar",
+   "word": "scar",
+   "translation": "шрам; рубец; оставлять шрам",
+   "cefr": "B2",
+   "created": "2026-11-28T17:43:29Z",
+   "updated": "2026-11-28T17:43:29Z",
+   "image": false,
    "ru": []
   },
   {

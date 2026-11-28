@@ -1,0 +1,366 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "scar",
+  "key": "scar",
+  "created": "2026-11-28T19:43:29.4392751+02:00",
+  "updated": "2026-11-28T19:43:29.4392751+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 1896,
+    "cache_read": 3678,
+    "output": 5147,
+    "cost_usd": 0.11885159999999999
+  },
+  "usage_total": {
+    "input": 4,
+    "cache_write": 3792,
+    "cache_read": 8014,
+    "output": 7545,
+    "cost_usd": 0.18285479999999998
+  },
+  "entry": {
+    "word": "scar",
+    "lang": "en",
+    "translation": "шрам; рубец; оставлять шрам",
+    "parts_of_speech": [
+      "существительное",
+      "глагол"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/skɑː/"
+      },
+      {
+        "variant": "US",
+        "ipa": "/skɑːr/"
+      }
+    ],
+    "cefr": "B2",
+    "frequency": {
+      "label": "medium",
+      "rank_approx": 7000,
+      "domains": [
+        "разговор",
+        "медицина",
+        "художественная литература",
+        "новости",
+        "психология"
+      ]
+    },
+    "forms": {
+      "title": "Формы глагола",
+      "items": [
+        {
+          "label": "Infinitive",
+          "value": "scar"
+        },
+        {
+          "label": "Past Simple",
+          "value": "scarred"
+        },
+        {
+          "label": "Past Participle",
+          "value": "scarred"
+        },
+        {
+          "label": "-ing форма",
+          "value": "scarring"
+        }
+      ],
+      "type": "правильный",
+      "notes": [
+        "Конечная r удваивается: scar → scarred, scarring (ударный слог, одна гласная + согласная)."
+      ]
+    },
+    "meanings": [
+      {
+        "part_of_speech": "существительное",
+        "cefr": "B2",
+        "translation": "шрам, рубец",
+        "explanation": "След на коже после зажившей раны, ожога или операции.",
+        "examples": [
+          {
+            "text": "He has a scar on his left cheek.",
+            "translation": "У него шрам на левой щеке."
+          },
+          {
+            "text": "The operation left a small scar.",
+            "translation": "После операции остался маленький шрам."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "mark",
+            "cefr": "B1",
+            "note": "любой след на коже, не обязательно от раны",
+            "example": {
+              "text": "He has a mark on his left cheek.",
+              "translation": "У него след на левой щеке."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "B2",
+        "translation": "душевная травма, глубокий след",
+        "explanation": "Тяжёлое переживание, которое не проходит бесследно. Часто во множественном числе: emotional scars, deep scars.",
+        "examples": [
+          {
+            "text": "The divorce left deep scars.",
+            "translation": "Развод оставил глубокие душевные раны."
+          },
+          {
+            "text": "She still carries the scars of her childhood.",
+            "translation": "Она до сих пор несёт травмы детства."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "pain",
+            "cefr": "A2",
+            "note": "просто боль, без идеи «следа на всю жизнь»",
+            "example": {
+              "text": "The divorce caused a lot of pain.",
+              "translation": "Развод причинил много боли."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B2",
+        "translation": "оставлять шрам",
+        "explanation": "Оставить рубец на коже. Часто в пассиве: be scarred.",
+        "examples": [
+          {
+            "text": "The burn scarred his arm.",
+            "translation": "Ожог оставил шрам у него на руке."
+          },
+          {
+            "text": "Her face was badly scarred in the accident.",
+            "translation": "В аварии её лицо было сильно изуродовано шрамами."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "mark",
+            "cefr": "B1",
+            "note": "оставить след, менее сильно",
+            "example": {
+              "text": "The burn marked his arm.",
+              "translation": "Ожог оставил след у него на руке."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "травмировать (психологически)",
+        "explanation": "Нанести душевную травму, которая остаётся надолго. Типично: be scarred for life.",
+        "examples": [
+          {
+            "text": "The war scarred him for life.",
+            "translation": "Война травмировала его на всю жизнь."
+          },
+          {
+            "text": "That horror film scarred me as a kid.",
+            "translation": "Этот фильм ужасов травмировал меня в детстве."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "hurt",
+            "cefr": "A2",
+            "note": "ранить, обидеть, без идеи «навсегда»",
+            "example": {
+              "text": "The war hurt him deeply.",
+              "translation": "Война глубоко ранила его."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C1",
+        "translation": "след разрушения, повреждение",
+        "explanation": "Заметный след повреждения на поверхности, здании, ландшафте или в истории страны.",
+        "style": "книжное, публицистика",
+        "examples": [
+          {
+            "text": "The city still bears the scars of war.",
+            "translation": "На городе до сих пор видны следы войны."
+          },
+          {
+            "text": "The quarry is a scar on the landscape.",
+            "translation": "Карьер уродует пейзаж."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "damage",
+            "cefr": "B1",
+            "note": "повреждения вообще",
+            "example": {
+              "text": "The city still shows the damage of war.",
+              "translation": "В городе до сих пор видны разрушения войны."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "уродовать, портить вид",
+        "explanation": "Испортить внешний вид места или поверхности (ландшафт, стену, мебель).",
+        "style": "книжное, публицистика",
+        "examples": [
+          {
+            "text": "Old mines scar the hills.",
+            "translation": "Старые шахты уродуют холмы."
+          },
+          {
+            "text": "The table was scarred with knife marks.",
+            "translation": "Стол был изрезан следами от ножа."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "spoil",
+            "cefr": "B1",
+            "note": "портить вообще",
+            "example": {
+              "text": "Old mines spoil the hills.",
+              "translation": "Старые шахты портят холмы."
+            }
+          }
+        ]
+      }
+    ],
+    "other_meanings": [
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C2",
+        "translation": "рубчик, след прикрепления",
+        "note": "ботаника: след на стебле от опавшего листа (leaf scar)"
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C2",
+        "translation": "утёс, скалистый обрыв",
+        "note": "география, север Англии; отдельное слово скандинавского происхождения"
+      }
+    ],
+    "grammar": [
+      "Существительное исчисляемое: a scar, two scars.",
+      "Предлоги: a scar on his face (шрам на лице), a scar across his cheek (через всю щёку), the scar from the operation (шрам от операции).",
+      "Глагол переходный, очень часто в пассиве: be scarred by something / be scarred for life.",
+      "Причастие scarred работает как прилагательное: a scarred face (лицо в шрамах), a scarred child (травмированный ребёнок)."
+    ],
+    "collocations": [
+      {
+        "text": "leave a scar",
+        "translation": "оставить шрам",
+        "note": "буквально и переносно"
+      },
+      {
+        "text": "scar tissue",
+        "translation": "рубцовая ткань",
+        "note": "медицина"
+      },
+      {
+        "text": "emotional / deep scars",
+        "translation": "душевные / глубокие раны"
+      },
+      {
+        "text": "scarred for life",
+        "translation": "травмирован на всю жизнь",
+        "note": "в разговоре часто с юмором: «I was scarred for life»"
+      },
+      {
+        "text": "bear the scars of something",
+        "translation": "нести на себе следы чего-либо",
+        "note": "книжное"
+      },
+      {
+        "text": "a scar on the landscape",
+        "translation": "уродливое пятно на пейзаже"
+      }
+    ],
+    "confusables": [
+      {
+        "words": [
+          "scar",
+          "scratch",
+          "wound",
+          "bruise"
+        ],
+        "explanation": "wound — открытая рана (сейчас); scratch — царапина; bruise — синяк; scar — то, что остаётся после заживления раны, навсегда или надолго."
+      },
+      {
+        "words": [
+          "scar",
+          "scab"
+        ],
+        "explanation": "scab — корочка (струп) на заживающей ранке, она отпадает; scar — шрам, который остаётся после."
+      },
+      {
+        "words": [
+          "scar",
+          "scare"
+        ],
+        "explanation": "Разное произношение и смысл: scar /skɑː/ — шрам; scare /skeə/ — пугать. scarred (со шрамами) ≠ scared (испуганный)."
+      }
+    ],
+    "etymology": {
+      "source_language": "старофранцузский ← позднелатинский ← греческий",
+      "source_word": "escare ← eschara ← ἐσχάρα (eskhara)",
+      "literal": "очаг, жаровня; затем струп от ожога",
+      "century": "примерно 14 век",
+      "explanation": "Греческое eskhara значило «очаг», потом «струп от ожога». Через латынь и французский слово пришло в английский уже как «шрам». От очага к ожогу, от ожога к шраму."
+    },
+    "related": {
+      "harder": [
+        {
+          "word": "scarred",
+          "cefr": "C1",
+          "translation": "покрытый шрамами; травмированный"
+        },
+        {
+          "word": "scarring",
+          "cefr": "C1",
+          "translation": "рубцевание, образование шрамов"
+        }
+      ],
+      "distant": [
+        {
+          "word": "eschar",
+          "translation": "струп (медицинский термин, тот же греческий корень)"
+        }
+      ]
+    },
+    "mnemonics": [
+      "Скар из «Короля Льва» — у злодея шрам через глаз, и имя у него буквально значит «шрам».",
+      "«Кар!» — ворона клюнула в щёку, и остался scar. Каждый раз, глядя на шрам, слышишь «скар-р-р».",
+      "«Скарб»: тащил весь свой скарб, зацепился за гвоздь, и на руке остался scar."
+    ],
+    "simple_examples": [
+      {
+        "text": "I have a scar on my knee.",
+        "translation": "У меня шрам на колене."
+      },
+      {
+        "text": "The cut left a small scar.",
+        "translation": "От пореза остался маленький шрам."
+      },
+      {
+        "text": "How did you get that scar?",
+        "translation": "Откуда у тебя этот шрам?"
+      }
+    ]
+  }
+}
