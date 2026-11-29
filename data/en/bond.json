@@ -1,0 +1,243 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "bond",
+  "key": "bond",
+  "created": "2026-11-29T16:14:46.3074646+02:00",
+  "updated": "2026-11-29T16:14:46.3074646+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 4823,
+    "cache_read": 3217,
+    "output": 2420,
+    "cost_usd": 0.0876354
+  },
+  "usage_total": {
+    "input": 4,
+    "cache_write": 9936,
+    "cache_read": 3217,
+    "output": 6280,
+    "cost_usd": 0.2057474
+  },
+  "entry": {
+    "word": "bond",
+    "lang": "en",
+    "translation": "связь, узы; облигация; сближаться",
+    "parts_of_speech": [
+      "существительное",
+      "глагол"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/bɒnd/"
+      },
+      {
+        "variant": "US",
+        "ipa": "/bɑːnd/"
+      }
+    ],
+    "cefr": "B2",
+    "frequency": {
+      "label": "high",
+      "rank_approx": 3000,
+      "domains": [
+        "разговор",
+        "новости",
+        "финансы",
+        "психология",
+        "химия"
+      ],
+      "note": "Частым слово делают в основном финансовые новости (облигации)"
+    },
+    "forms": {
+      "title": "Формы глагола",
+      "items": [
+        {
+          "label": "Infinitive",
+          "value": "bond"
+        },
+        {
+          "label": "Past Simple",
+          "value": "bonded"
+        },
+        {
+          "label": "Past Participle",
+          "value": "bonded"
+        },
+        {
+          "label": "-ing форма",
+          "value": "bonding"
+        }
+      ],
+      "type": "правильный"
+    },
+    "meanings": [
+      {
+        "part_of_speech": "существительное",
+        "cefr": "B2",
+        "translation": "связь, узы, близость",
+        "explanation": "Крепкая эмоциональная связь между людьми (семья, друзья, команда) или между людьми и животными.",
+        "examples": [
+          {
+            "text": "There is a strong bond between the two sisters.",
+            "translation": "Между двумя сёстрами крепкая связь."
+          },
+          {
+            "text": "The trip helped us build a bond.",
+            "translation": "Поездка помогла нам сблизиться."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "connection",
+            "cefr": "B1",
+            "note": "более общее, без оттенка глубокой привязанности",
+            "example": {
+              "text": "There is a strong connection between the two sisters.",
+              "translation": "Между двумя сёстрами сильная связь."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C1",
+        "translation": "облигация",
+        "explanation": "Ценная бумага: вы даёте деньги в долг государству или компании, а вам возвращают их с процентами.",
+        "style": "финансовое",
+        "examples": [
+          {
+            "text": "The government issued new bonds this year.",
+            "translation": "В этом году правительство выпустило новые облигации."
+          },
+          {
+            "text": "He keeps his savings in bonds.",
+            "translation": "Он держит сбережения в облигациях."
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "сближаться, сдружиться",
+        "explanation": "Стать близкими, почувствовать связь друг с другом, обычно после общего опыта. Чаще всего в конструкции bond with somebody.",
+        "examples": [
+          {
+            "text": "The team bonded during the trip.",
+            "translation": "Команда сдружилась во время поездки."
+          },
+          {
+            "text": "Mothers bond with their babies very quickly.",
+            "translation": "Матери очень быстро привязываются к своим малышам."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "become friends",
+            "cefr": "A2",
+            "note": "проще, но без оттенка глубокой связи",
+            "example": {
+              "text": "The team became friends during the trip.",
+              "translation": "Члены команды подружились во время поездки."
+            }
+          },
+          {
+            "word": "get close",
+            "cefr": "B1",
+            "note": "разговорное",
+            "example": {
+              "text": "They got close during the trip.",
+              "translation": "Они сблизились во время поездки."
+            }
+          }
+        ]
+      }
+    ],
+    "other_meanings": [
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C1",
+        "translation": "химическая связь",
+        "note": "химия: covalent bond — ковалентная связь"
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "склеивать, скреплять; склеиваться",
+        "note": "техника: bond A to B"
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C2",
+        "translation": "залог (денежный)",
+        "note": "юр., амер.: bail bond — залог за освобождение из-под стражи"
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C2",
+        "translation": "оковы, путы",
+        "note": "книжное, во мн. ч.: the bonds of slavery"
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C2",
+        "translation": "объединение сетевых интерфейсов (bonding)",
+        "note": "узкое IT: в Linux интерфейс bond0 объединяет несколько сетевых карт в одну"
+      }
+    ],
+    "grammar": [
+      "Существительное исчисляемое: a bond, bonds.",
+      "Связь между кем-то: a bond between A and B, а связь с кем-то: a bond with somebody.",
+      "Глагол «сближаться» непереходный, используется с with: bond with your colleagues.",
+      "В значении «склеивать» глагол переходный: bond metal to plastic.",
+      "Отглагольное bonding — тоже существительное: team bonding (сплочение команды), male bonding (мужская дружба)."
+    ],
+    "collocations": [
+      {
+        "text": "a strong / close bond",
+        "translation": "крепкая / тесная связь"
+      },
+      {
+        "text": "form / build / create a bond",
+        "translation": "установить связь, сблизиться"
+      },
+      {
+        "text": "break a bond",
+        "translation": "разорвать связь"
+      },
+      {
+        "text": "government bonds",
+        "translation": "государственные облигации"
+      },
+      {
+        "text": "the bond market",
+        "translation": "рынок облигаций"
+      },
+      {
+        "text": "team bonding",
+        "translation": "сплочение команды",
+        "note": "часто о тимбилдинге на работе"
+      },
+      {
+        "text": "My word is my bond.",
+        "translation": "Моё слово надёжнее любого договора.",
+        "note": "устойчивая фраза"
+      }
+    ],
+    "etymology": {
+      "source_language": "среднеанглийский (через древнескандинавский)",
+      "source_word": "band",
+      "literal": "то, чем связывают; верёвка, путы",
+      "century": "примерно 13 век",
+      "explanation": "Это вариант слова band, родственного глаголу bind (связывать). Сначала bond значило «путы». Потом появились значения «обязывающее соглашение», а затем «долговая расписка», откуда и «облигация». Значение «эмоциональная связь» тоже выросло из образа того, что связывает людей."
+    },
+    "mnemonics": [
+      "Bond — популярная в 90-х марка сигарет: вышли на курилку, покурили «Бонд» и наладили связь (bond). Ещё вчера были незнакомцами, а теперь сдружились (bond with each other).",
+      "bond звучит как «бант»: двух лучших друзей обвязали одним огромным бантом, и теперь их связь не разорвать.",
+      "«Бонд. Джеймс Бонд» связан клятвой с Её Величеством, а все свои гонорары хранит в облигациях (bonds).",
+      "«Бондарь» стягивает бочку обручами, то есть скрепляет (bond) доски намертво."
+    ]
+  }
+}

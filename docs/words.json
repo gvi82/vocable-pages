@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T13:19:54Z",
+ "generated": "2026-11-29T14:14:46Z",
  "languages": [
   {
    "code": "en",
@@ -34,6 +34,17 @@
    "updated": "2026-11-27T20:02:53Z",
    "image": false,
    "brief": true,
+   "ru": []
+  },
+  {
+   "lang": "en",
+   "slug": "bond",
+   "word": "bond",
+   "translation": "связь, узы; облигация; сближаться",
+   "cefr": "B2",
+   "created": "2026-11-29T14:14:46Z",
+   "updated": "2026-11-29T14:14:46Z",
+   "image": false,
    "ru": []
   },
   {
