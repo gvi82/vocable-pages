@@ -1,0 +1,211 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "conquest",
+  "key": "conquest",
+  "created": "2026-11-29T22:45:12.7195893+02:00",
+  "updated": "2026-11-29T22:45:12.7195893+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 1897,
+    "cache_read": 3217,
+    "output": 3231,
+    "cost_usd": 0.08044739999999999
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 1897,
+    "cache_read": 3217,
+    "output": 3231,
+    "cost_usd": 0.08044739999999999
+  },
+  "entry": {
+    "word": "conquest",
+    "lang": "en",
+    "translation": "завоевание; покорение",
+    "parts_of_speech": [
+      "существительное"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/ˈkɒŋkwest/"
+      },
+      {
+        "variant": "US",
+        "ipa": "/ˈkɑːŋkwest/",
+        "note": "встречается и /ˈkɑːnkwest/"
+      }
+    ],
+    "cefr": "C1",
+    "frequency": {
+      "label": "medium",
+      "domains": [
+        "история",
+        "новости",
+        "книги",
+        "научно-популярные тексты"
+      ],
+      "note": "Чаще всего встречается в исторических текстах о войнах и империях"
+    },
+    "meanings": [
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C1",
+        "translation": "завоевание, захват (территории, страны, народа)",
+        "explanation": "Захват земель или подчинение народа военной силой. Это и сам процесс, и его результат. Типичный контекст — история и империи.",
+        "style": "нейтральное, чаще книжное",
+        "examples": [
+          {
+            "text": "The Norman Conquest changed the English language forever.",
+            "translation": "Нормандское завоевание навсегда изменило английский язык."
+          },
+          {
+            "text": "The Romans began the conquest of Britain in 43 AD.",
+            "translation": "Римляне начали завоевание Британии в 43 году н. э."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "invasion",
+            "cefr": "B2",
+            "note": "«вторжение»: только нападение, без гарантии, что страну удалось подчинить",
+            "example": {
+              "text": "The Roman invasion of Britain began in 43 AD.",
+              "translation": "Римское вторжение в Британию началось в 43 году н. э."
+            }
+          },
+          {
+            "word": "take over",
+            "cefr": "B1",
+            "note": "глагольный оборот «захватить»; фразу приходится перестроить",
+            "example": {
+              "text": "The Romans took over Britain in 43 AD.",
+              "translation": "Римляне захватили Британию в 43 году н. э."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C1",
+        "translation": "покорение (вершины, космоса, болезни)",
+        "explanation": "Переносное значение: победа над чем-то трудным, природой или проблемой. Так говорят о горах, космосе, болезнях, страхе.",
+        "examples": [
+          {
+            "text": "The conquest of Everest took place in 1953.",
+            "translation": "Покорение Эвереста произошло в 1953 году."
+          },
+          {
+            "text": "Gagarin's flight was a big step in the conquest of space.",
+            "translation": "Полёт Гагарина стал большим шагом в покорении космоса."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "climb",
+            "cefr": "B1",
+            "note": "только о горах: «восхождение»",
+            "example": {
+              "text": "The first climb of Everest took place in 1953.",
+              "translation": "Первое восхождение на Эверест произошло в 1953 году."
+            }
+          },
+          {
+            "word": "victory over",
+            "cefr": "B1",
+            "note": "«победа над» — о болезнях, страхе, проблемах",
+            "example": {
+              "text": "It was a real victory over the disease.",
+              "translation": "Это была настоящая победа над болезнью."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C2",
+        "translation": "«победа» на любовном фронте; покорённое сердце",
+        "explanation": "Человек, которого кто-то соблазнил или очаровал, часто ненадолго. В значении «покорить сердце» — шутливое.",
+        "style": "разговорное, часто ироничное",
+        "examples": [
+          {
+            "text": "She was just another of his conquests.",
+            "translation": "Она была всего лишь очередной его «победой»."
+          },
+          {
+            "text": "He likes to talk about his conquests.",
+            "translation": "Он любит рассказывать о своих любовных победах."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "girlfriend / boyfriend",
+            "cefr": "A2",
+            "note": "нейтральнее, без оттенка «трофея»",
+            "example": {
+              "text": "She was just another of his girlfriends.",
+              "translation": "Она была всего лишь очередной его девушкой."
+            }
+          }
+        ]
+      }
+    ],
+    "other_meanings": [
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C2",
+        "translation": "завоёванная территория, завоевания",
+        "note": "обычно во мн. ч.: Spain's conquests in America"
+      }
+    ],
+    "grammar": [
+      "Бывает исчисляемым (a conquest, conquests) и неисчисляемым (the age of conquest).",
+      "Что завоёвано, вводится предлогом of: the conquest of Mexico; кто завоевал — предлогом by: the conquest of England by the Normans.",
+      "Глагол — conquer (завоёвывать), деятель — conqueror (завоеватель).",
+      "Название исторического события пишется с заглавной: the Norman Conquest, the Spanish Conquest."
+    ],
+    "collocations": [
+      {
+        "text": "the Norman Conquest",
+        "translation": "Нормандское завоевание (1066 год)",
+        "note": "важнейшее событие для истории английского языка"
+      },
+      {
+        "text": "the conquest of space",
+        "translation": "покорение космоса"
+      },
+      {
+        "text": "military conquest",
+        "translation": "военное завоевание"
+      },
+      {
+        "text": "a war of conquest",
+        "translation": "завоевательная война"
+      },
+      {
+        "text": "right of conquest",
+        "translation": "право завоевателя",
+        "note": "исторический и юридический термин"
+      },
+      {
+        "text": "make a conquest (of somebody)",
+        "translation": "покорить чьё-то сердце",
+        "note": "шутливое, немного старомодное"
+      }
+    ],
+    "etymology": {
+      "source_language": "старофранцузский",
+      "source_word": "conqueste",
+      "literal": "добытое, приобретённое",
+      "century": "примерно 14 век",
+      "explanation": "Восходит к латинскому conquirere «разыскивать, добывать» (con- + quaerere «искать»). Того же корня quest, question, request и query: SQL-query и HTTP-request — родственники conquest."
+    },
+    "mnemonics": [
+      "«Конкистадоры»: испанцы в доспехах приплывают в Америку и устраивают conquest. Русское слово того же корня, и звучит почти так же.",
+      "«Кон + квест»: игрок прошёл квест до конца, захватил целый кон и завоевал карту — conquest.",
+      "«Конь-квест»: рыцарь на коне выполняет квест и в финале завоёвывает замок."
+    ]
+  }
+}

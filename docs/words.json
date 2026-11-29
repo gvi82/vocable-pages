@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T20:38:05Z",
+ "generated": "2026-11-29T20:45:12Z",
  "languages": [
   {
    "code": "en",
@@ -57,6 +57,17 @@
    "updated": "2026-11-28T17:28:12Z",
    "image": false,
    "brief": true,
+   "ru": []
+  },
+  {
+   "lang": "en",
+   "slug": "conquest",
+   "word": "conquest",
+   "translation": "завоевание; покорение",
+   "cefr": "C1",
+   "created": "2026-11-29T20:45:12Z",
+   "updated": "2026-11-29T20:45:12Z",
+   "image": false,
    "ru": []
   },
   {
