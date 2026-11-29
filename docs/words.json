@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T14:35:06Z",
+ "generated": "2026-11-29T20:38:05Z",
  "languages": [
   {
    "code": "en",
@@ -180,6 +180,17 @@
    "updated": "2026-11-28T17:52:59Z",
    "image": false,
    "brief": true,
+   "ru": []
+  },
+  {
+   "lang": "en",
+   "slug": "invoke",
+   "word": "invoke",
+   "translation": "ссылаться (на закон, право); вызывать (функцию); взывать",
+   "cefr": "C1",
+   "created": "2026-11-29T20:38:04Z",
+   "updated": "2026-11-29T20:38:04Z",
+   "image": false,
    "ru": []
   },
   {
