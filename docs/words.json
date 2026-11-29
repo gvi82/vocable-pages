@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T20:45:12Z",
+ "generated": "2026-11-29T20:51:39Z",
  "languages": [
   {
    "code": "en",
@@ -408,6 +408,19 @@
    "image": false,
    "ru": [
     "наверное"
+   ]
+  },
+  {
+   "lang": "lt",
+   "slug": "sluostyti",
+   "word": "šluostyti",
+   "translation": "вытирать; протирать; утирать",
+   "cefr": "A2",
+   "created": "2026-11-29T20:51:39Z",
+   "updated": "2026-11-29T20:51:39Z",
+   "image": false,
+   "ru": [
+    "вытирать"
    ]
   }
  ]

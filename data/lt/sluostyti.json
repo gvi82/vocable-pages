@@ -1,0 +1,184 @@
+{
+  "schema_version": 2,
+  "lang": "lt",
+  "slug": "sluostyti",
+  "key": "šluostyti",
+  "ru_aliases": [
+    "вытирать"
+  ],
+  "created": "2026-11-29T22:51:39.5520565+02:00",
+  "updated": "2026-11-29T22:51:39.5520565+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 5378,
+    "output": 3674,
+    "cost_usd": 0.116512
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 5378,
+    "output": 3674,
+    "cost_usd": 0.116512
+  },
+  "entry": {
+    "word": "šluostyti",
+    "lang": "lt",
+    "translation": "вытирать; протирать; утирать",
+    "parts_of_speech": [
+      "глагол"
+    ],
+    "pronunciation": [
+      {
+        "variant": "ударение",
+        "ipa": "/ʃlʊɔsˈtʲiːtʲɪ/",
+        "stressed": "šluostýti",
+        "note": "в настоящем и прошедшем ударение переходит на корень: šluõsto, šluõstė"
+      }
+    ],
+    "cefr": "A2",
+    "frequency": {
+      "label": "medium",
+      "domains": [
+        "быт",
+        "разговор",
+        "уборка",
+        "художественная литература"
+      ],
+      "note": "часто встречается с приставками: nušluostyti (вытереть), nusišluostyti (вытереть себе)"
+    },
+    "forms": {
+      "title": "Формы глагола",
+      "items": [
+        {
+          "label": "Bendratis (инфинитив)",
+          "value": "šluostyti"
+        },
+        {
+          "label": "Esamasis laikas, 3 asm. (настоящее, 3 л.)",
+          "value": "šluosto"
+        },
+        {
+          "label": "Būtasis kartinis laikas, 3 asm. (прошедшее, 3 л.)",
+          "value": "šluostė"
+        }
+      ],
+      "type": "3-е спряжение (III asmenuotė), правильный",
+      "notes": [
+        "Возвратная форма: šluostytis — šluostosi — šluostėsi (вытираться).",
+        "Законченное действие (как русский совершенный вид) образуется приставкой nu-: nušluostyti — вытереть, nusišluostyti — вытереться.",
+        "Настоящее время: aš šluostau, tu šluostai, jis/ji šluosto."
+      ]
+    },
+    "meanings": [
+      {
+        "part_of_speech": "глагол",
+        "cefr": "A2",
+        "translation": "вытирать, протирать (стол, посуду, пыль)",
+        "explanation": "Убирать грязь, воду или пыль с поверхности тряпкой, салфеткой или полотенцем. Основное бытовое значение.",
+        "examples": [
+          {
+            "text": "Mama šluosto stalą po vakarienės.",
+            "translation": "Мама вытирает стол после ужина."
+          },
+          {
+            "text": "Šeštadienį aš šluostau dulkes.",
+            "translation": "В субботу я вытираю пыль."
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B1",
+        "translation": "утирать (слёзы, пот, нос)",
+        "explanation": "Вытирать что-то с лица или тела, обычно рукой или платком. Часто с приставкой: nušluostyti ašaras — утереть слёзы.",
+        "examples": [
+          {
+            "text": "Vaikas šluosto ašaras rankove.",
+            "translation": "Ребёнок утирает слёзы рукавом."
+          },
+          {
+            "text": "Jis nusišluostė prakaitą nuo kaktos.",
+            "translation": "Он вытер пот со лба."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "valyti (nusivalyti)",
+            "cefr": "A2",
+            "note": "«чистить»; шире по смыслу, но в разговоре годится и для пота",
+            "example": {
+              "text": "Jis nusivalė prakaitą nuo kaktos.",
+              "translation": "Он вытер пот со лба."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол (возвратная форма šluostytis)",
+        "cefr": "A2",
+        "translation": "вытираться (полотенцем)",
+        "explanation": "Вытирать себя или часть своего тела. Часть тела ставится в винительный падеж без «свой»: šluostosi rankas — вытирает (себе) руки.",
+        "examples": [
+          {
+            "text": "Po dušo jis šluostosi rankšluosčiu.",
+            "translation": "После душа он вытирается полотенцем."
+          },
+          {
+            "text": "Nusišluostyk rankas!",
+            "translation": "Вытри руки!"
+          }
+        ]
+      }
+    ],
+    "grammar": [
+      "šluostyti ką? — винительный падеж: šluostyti stalą (стол), indus (посуду), langus (окна).",
+      "Чем — творительный падеж без предлога: šluostyti šluoste (тряпкой), rankšluosčiu (полотенцем), servetėle (салфеткой).",
+      "Откуда — nuo + родительный падеж: nušluostyti dulkes nuo stalo — вытереть пыль со стола.",
+      "Возвратное šluostytis: «себе» выражается частицей -si, а часть тела стоит в винительном: šluostosi veidą — вытирает (себе) лицо. В русском обычно говорят «вытирает лицо», в литовском без -si прозвучало бы так, будто вытирают чужое лицо.",
+      "Процесс — šluostyti (вытирать), результат — nušluostyti (вытереть): Aš šluostau stalą. / Aš jau nušluosčiau stalą."
+    ],
+    "collocations": [
+      {
+        "text": "šluostyti dulkes",
+        "translation": "вытирать пыль"
+      },
+      {
+        "text": "šluostyti indus",
+        "translation": "вытирать посуду",
+        "note": "после мытья, полотенцем"
+      },
+      {
+        "text": "šluostyti grindis",
+        "translation": "протирать пол",
+        "note": "мыть пол — чаще plauti grindis"
+      },
+      {
+        "text": "drėgna šluoste",
+        "translation": "влажной тряпкой"
+      },
+      {
+        "text": "nušluostyti ašaras",
+        "translation": "утереть слёзы",
+        "note": "также в переносном смысле: утешить"
+      },
+      {
+        "text": "nusišluostyti rankas",
+        "translation": "вытереть руки"
+      },
+      {
+        "text": "nusišluostyti nosį",
+        "translation": "вытереть нос"
+      }
+    ],
+    "etymology": {
+      "source_language": "исконно литовское (балтийское)",
+      "explanation": "Образовано от глагола šluoti (мести, подметать), от того же корня — šluota (метла). Буквально «водить по поверхности, сметать». От šluostyti образованы šluostė (тряпка) и rankšluostis (полотенце, буквально «руко-вытиралка»: rankos — руки + šluostyti). Надёжного родственного слова в русском нет."
+    },
+    "mnemonics": [
+      "rankšluostis (полотенце) = rankas šluostyti — «руки вытирать». Знаешь слово «полотенце» — знаешь и глагол.",
+      "«ШЛЁП-СТЫД»: шлёпаешь мокрой тряпкой по столу — šluostyti, — а то стыдно перед гостями за грязь.",
+      "Родня šluota (метла): метлой метут пол, а тряпкой «метут» стол — šluostyti."
+    ]
+  }
+}
