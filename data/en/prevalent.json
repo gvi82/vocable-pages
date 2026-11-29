@@ -1,0 +1,163 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "prevalent",
+  "key": "prevalent",
+  "created": "2026-11-29T15:19:54.1096388+02:00",
+  "updated": "2026-11-29T15:19:54.1096388+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 5115,
+    "output": 2322,
+    "cost_usd": 0.087368
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 5115,
+    "output": 2322,
+    "cost_usd": 0.087368
+  },
+  "entry": {
+    "word": "prevalent",
+    "lang": "en",
+    "translation": "распространённый; преобладающий",
+    "parts_of_speech": [
+      "прилагательное"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/ˈprevələnt/"
+      },
+      {
+        "variant": "US",
+        "ipa": "/ˈprevələnt/"
+      }
+    ],
+    "cefr": "C1",
+    "frequency": {
+      "label": "medium",
+      "domains": [
+        "новости",
+        "наука",
+        "медицина",
+        "социология",
+        "техническая документация"
+      ],
+      "note": "В письменной речи встречается заметно чаще, чем в разговорной"
+    },
+    "meanings": [
+      {
+        "part_of_speech": "прилагательное",
+        "cefr": "C1",
+        "translation": "распространённый, широко встречающийся",
+        "explanation": "Так говорят о явлении, болезни, проблеме или привычке, которая часто встречается в каком-то месте, среди каких-то людей или в какое-то время.",
+        "style": "книжное, формальное",
+        "examples": [
+          {
+            "text": "This bug is prevalent in older versions of the app.",
+            "translation": "Эта ошибка часто встречается в старых версиях приложения."
+          },
+          {
+            "text": "Smoking is still prevalent among young men.",
+            "translation": "Курение всё ещё распространено среди молодых мужчин."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "common",
+            "cefr": "A2",
+            "note": "нейтральное повседневное слово",
+            "example": {
+              "text": "This bug is common in older versions of the app.",
+              "translation": "Эта ошибка часто встречается в старых версиях приложения."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "прилагательное",
+        "cefr": "C1",
+        "translation": "преобладающий, господствующий",
+        "explanation": "О мнении, взгляде, тенденции, которых придерживается большинство или которые доминируют в данный момент.",
+        "style": "книжное, формальное",
+        "examples": [
+          {
+            "text": "The prevalent view is that remote work saves time.",
+            "translation": "Преобладает мнение, что удалённая работа экономит время."
+          },
+          {
+            "text": "Python is the prevalent language in data science.",
+            "translation": "Python — преобладающий язык в науке о данных."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "main",
+            "cefr": "A2",
+            "note": "«главный, основной»",
+            "example": {
+              "text": "The main view is that remote work saves time.",
+              "translation": "Основное мнение — удалённая работа экономит время."
+            }
+          },
+          {
+            "word": "most common",
+            "cefr": "A2",
+            "note": "«самый распространённый»",
+            "example": {
+              "text": "Python is the most common language in data science.",
+              "translation": "Python — самый распространённый язык в науке о данных."
+            }
+          }
+        ]
+      }
+    ],
+    "grammar": [
+      "Предлоги: prevalent among (среди людей) и prevalent in (в месте, группе, времени): prevalent among teenagers, prevalent in Asia.",
+      "Употребляется и перед существительным (a prevalent problem), и после глагола-связки (the problem is prevalent); второе чаще.",
+      "Степени сравнения: more prevalent, most prevalent.",
+      "Существительное — prevalence (распространённость); в медицине и статистике это термин: the prevalence of diabetes.",
+      "Не путай с prevailing (преобладающий сейчас, господствующий): prevailing wind, prevailing conditions; prevalent — скорее «широко распространённый»."
+    ],
+    "collocations": [
+      {
+        "text": "prevalent among young people",
+        "translation": "распространённый среди молодёжи"
+      },
+      {
+        "text": "increasingly prevalent",
+        "translation": "всё более распространённый"
+      },
+      {
+        "text": "widely prevalent",
+        "translation": "повсеместно распространённый"
+      },
+      {
+        "text": "more prevalent than",
+        "translation": "более распространённый, чем"
+      },
+      {
+        "text": "the prevalent view / opinion",
+        "translation": "преобладающее мнение"
+      },
+      {
+        "text": "a prevalent problem",
+        "translation": "распространённая проблема"
+      }
+    ],
+    "etymology": {
+      "source_language": "латинский",
+      "source_word": "praevalens (от praevalere)",
+      "literal": "«пересиливающий, имеющий бо́льшую силу» (prae — «сверх, впереди» + valere — «быть сильным»)",
+      "century": "примерно конец 16 века",
+      "explanation": "Сначала значило «более сильный, одерживающий верх», позже — «широко распространённый». От того же латинского глагола — prevail (преобладать) и русское «превалировать»."
+    },
+    "mnemonics": [
+      "«Превалировать» — прямой родственник: то, что превалирует, и есть prevalent, оно везде.",
+      "«При ВАЛенках» — в деревне зимой все при валенках: самая prevalent обувь, у каждого на ногах.",
+      "«ПреВАЛ» — снежный вал засыпал весь город: снег prevalent, он повсюду, куда ни глянь."
+    ]
+  }
+}

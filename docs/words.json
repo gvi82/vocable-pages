@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T21:32:05Z",
+ "generated": "2026-11-29T13:19:54Z",
  "languages": [
   {
    "code": "en",
@@ -215,6 +215,17 @@
    "cefr": "B1",
    "created": "2026-11-28T20:28:01Z",
    "updated": "2026-11-28T20:28:01Z",
+   "image": false,
+   "ru": []
+  },
+  {
+   "lang": "en",
+   "slug": "prevalent",
+   "word": "prevalent",
+   "translation": "распространённый; преобладающий",
+   "cefr": "C1",
+   "created": "2026-11-29T13:19:54Z",
+   "updated": "2026-11-29T13:19:54Z",
    "image": false,
    "ru": []
   },
