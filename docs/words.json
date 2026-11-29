@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T14:14:46Z",
+ "generated": "2026-11-29T14:21:19Z",
  "languages": [
   {
    "code": "en",
@@ -91,6 +91,17 @@
    "updated": "2026-11-28T13:06:00Z",
    "image": false,
    "brief": true,
+   "ru": []
+  },
+  {
+   "lang": "en",
+   "slug": "domestic",
+   "word": "domestic",
+   "translation": "внутренний; домашний; бытовой",
+   "cefr": "B2",
+   "created": "2026-11-29T14:21:18Z",
+   "updated": "2026-11-29T14:21:18Z",
+   "image": false,
    "ru": []
   },
   {

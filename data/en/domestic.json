@@ -1,0 +1,224 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "domestic",
+  "key": "domestic",
+  "created": "2026-11-29T16:21:18.950175+02:00",
+  "updated": "2026-11-29T16:21:18.950175+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 1897,
+    "cache_read": 3217,
+    "output": 3539,
+    "cost_usd": 0.08660739999999999
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 1897,
+    "cache_read": 3217,
+    "output": 3539,
+    "cost_usd": 0.08660739999999999
+  },
+  "entry": {
+    "word": "domestic",
+    "lang": "en",
+    "translation": "внутренний; домашний; бытовой",
+    "parts_of_speech": [
+      "прилагательное",
+      "существительное"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/dəˈmestɪk/"
+      },
+      {
+        "variant": "US",
+        "ipa": "/dəˈmestɪk/"
+      }
+    ],
+    "cefr": "B2",
+    "frequency": {
+      "label": "high",
+      "rank_approx": 2500,
+      "domains": [
+        "новости",
+        "экономика",
+        "политика",
+        "путешествия",
+        "быт"
+      ],
+      "note": "Особенно часто встречается в новостях и экономических текстах в значении «внутренний»."
+    },
+    "meanings": [
+      {
+        "part_of_speech": "прилагательное",
+        "cefr": "B2",
+        "translation": "внутренний (в пределах страны)",
+        "explanation": "О том, что происходит внутри страны, а не за границей: рейсы, рынок, политика, продажи. Противоположность international или foreign.",
+        "examples": [
+          {
+            "text": "Domestic flights leave from Terminal 1.",
+            "translation": "Внутренние рейсы вылетают из терминала 1."
+          },
+          {
+            "text": "The company sells most of its products on the domestic market.",
+            "translation": "Компания продаёт большую часть товаров на внутреннем рынке."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "inside the country",
+            "cefr": "A2",
+            "note": "описательно, подходит почти всегда",
+            "example": {
+              "text": "Flights inside the country leave from Terminal 1.",
+              "translation": "Рейсы внутри страны вылетают из терминала 1."
+            }
+          },
+          {
+            "word": "home",
+            "cefr": "A1",
+            "note": "в сочетаниях home market, home team",
+            "example": {
+              "text": "The company sells most of its products on the home market.",
+              "translation": "Компания продаёт большую часть товаров на внутреннем рынке."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "прилагательное",
+        "cefr": "B2",
+        "translation": "домашний, бытовой, семейный",
+        "explanation": "Связанный с домом, хозяйством и семейной жизнью: домашние дела, бытовая техника, семейные проблемы.",
+        "examples": [
+          {
+            "text": "I hate domestic chores like ironing.",
+            "translation": "Ненавижу домашние дела вроде глажки."
+          },
+          {
+            "text": "Domestic violence is a serious problem.",
+            "translation": "Домашнее насилие — серьёзная проблема."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "home",
+            "cefr": "A1",
+            "note": "как определение перед существительным",
+            "example": {
+              "text": "We need new home appliances.",
+              "translation": "Нам нужна новая бытовая техника."
+            }
+          },
+          {
+            "word": "housework",
+            "cefr": "A2",
+            "note": "вместо domestic chores / domestic work",
+            "example": {
+              "text": "I hate housework like ironing.",
+              "translation": "Ненавижу домашние дела вроде глажки."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "прилагательное",
+        "cefr": "B2",
+        "translation": "домашний (о животных), одомашненный",
+        "explanation": "О животных, которые живут рядом с человеком: питомцы и скот. Противоположность wild.",
+        "examples": [
+          {
+            "text": "Cats and dogs are domestic animals.",
+            "translation": "Кошки и собаки — домашние животные."
+          },
+          {
+            "text": "The domestic cat is related to the lion.",
+            "translation": "Домашняя кошка — родственница льва."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "pet",
+            "cefr": "A1",
+            "note": "только про питомцев, не про скот",
+            "example": {
+              "text": "Cats and dogs are pets.",
+              "translation": "Кошки и собаки — домашние питомцы."
+            }
+          }
+        ]
+      }
+    ],
+    "other_meanings": [
+      {
+        "part_of_speech": "прилагательное",
+        "cefr": "C1",
+        "translation": "домовитый, хозяйственный",
+        "note": "о человеке, который любит заниматься домом: She's not very domestic."
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C2",
+        "translation": "семейная ссора",
+        "note": "британское разговорное, часто в речи полиции"
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C2",
+        "translation": "домашняя прислуга",
+        "note": "устаревающее; сейчас чаще domestic worker"
+      }
+    ],
+    "grammar": [
+      "В значениях «внутренний» и «бытовой» прилагательное стоит только перед существительным (domestic flights) и не имеет степеней сравнения.",
+      "В значении «домовитый» может стоять после глагола: He is very domestic.",
+      "Однокоренные слова: domestically (внутри страны), domesticate (одомашнивать), domesticity (семейная жизнь, домашний уют).",
+      "Как существительное — исчисляемое: a domestic, domestics."
+    ],
+    "collocations": [
+      {
+        "text": "domestic flight",
+        "translation": "внутренний рейс"
+      },
+      {
+        "text": "gross domestic product (GDP)",
+        "translation": "валовой внутренний продукт (ВВП)"
+      },
+      {
+        "text": "domestic market",
+        "translation": "внутренний рынок"
+      },
+      {
+        "text": "domestic policy / domestic affairs",
+        "translation": "внутренняя политика / внутренние дела"
+      },
+      {
+        "text": "domestic violence",
+        "translation": "домашнее насилие"
+      },
+      {
+        "text": "domestic appliances",
+        "translation": "бытовая техника"
+      },
+      {
+        "text": "domestic chores",
+        "translation": "домашние дела, работа по дому"
+      }
+    ],
+    "etymology": {
+      "source_language": "латынь (через французский)",
+      "source_word": "domesticus",
+      "literal": "относящийся к дому (от domus — «дом»)",
+      "century": "примерно конец 15 — начало 16 века",
+      "explanation": "Латинское domesticus перешло во французский как domestique, а оттуда в английский. Латинское domus и русское «дом» восходят к общему индоевропейскому корню: domestic буквально «домашний». Значение «внутренний (о стране)» появилось позже: страна — это «наш дом» в противоположность загранице."
+    },
+    "mnemonics": [
+      "«ДОМ + МЕСТный»: «дэ-МЕС-тик» звучит как «дом» и «местный». Всё домашнее и местное — domestic, от бытовой техники до внутренних рейсов.",
+      "«Дома стик(ер)»: на домашнем холодильнике висит стикер «помыть посуду» — это и есть domestic chores.",
+      "«До мести»: семейная ссора (a domestic) дошла почти до мести, и соседи вызвали полицию."
+    ]
+  }
+}
