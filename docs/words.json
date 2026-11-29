@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T14:21:19Z",
+ "generated": "2026-11-29T14:35:06Z",
  "languages": [
   {
    "code": "en",
@@ -78,6 +78,17 @@
    "cefr": "B2",
    "created": "2026-11-28T21:29:08Z",
    "updated": "2026-11-28T21:29:08Z",
+   "image": false,
+   "ru": []
+  },
+  {
+   "lang": "en",
+   "slug": "derive",
+   "word": "derive",
+   "translation": "получать (из чего-то); происходить (от); выводить",
+   "cefr": "B2",
+   "created": "2026-11-29T14:35:05Z",
+   "updated": "2026-11-29T14:35:05Z",
    "image": false,
    "ru": []
   },

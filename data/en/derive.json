@@ -1,0 +1,233 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "derive",
+  "key": "derive",
+  "created": "2026-11-29T16:35:05.9965039+02:00",
+  "updated": "2026-11-29T16:35:05.9965039+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 1896,
+    "cache_read": 3217,
+    "output": 3562,
+    "cost_usd": 0.0870594
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 1896,
+    "cache_read": 3217,
+    "output": 3562,
+    "cost_usd": 0.0870594
+  },
+  "entry": {
+    "word": "derive",
+    "lang": "en",
+    "translation": "получать (из чего-то); происходить (от); выводить",
+    "parts_of_speech": [
+      "глагол"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/dɪˈraɪv/"
+      },
+      {
+        "variant": "US",
+        "ipa": "/dɪˈraɪv/"
+      }
+    ],
+    "cefr": "B2",
+    "frequency": {
+      "label": "medium",
+      "rank_approx": 4000,
+      "domains": [
+        "академические тексты",
+        "наука",
+        "IT",
+        "новости"
+      ],
+      "note": "В разговорной речи встречается редко, чаще в письменной и деловой."
+    },
+    "forms": {
+      "title": "Формы глагола",
+      "items": [
+        {
+          "label": "Infinitive",
+          "value": "derive"
+        },
+        {
+          "label": "Past Simple",
+          "value": "derived"
+        },
+        {
+          "label": "Past Participle",
+          "value": "derived"
+        },
+        {
+          "label": "-ing форма",
+          "value": "deriving"
+        }
+      ],
+      "type": "правильный",
+      "notes": [
+        "Перед -ing конечная e выпадает: derive → deriving.",
+        "В прошедшем времени добавляется только -d: derived."
+      ]
+    },
+    "meanings": [
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B2",
+        "translation": "получать, извлекать (удовольствие, пользу, доход)",
+        "explanation": "Так говорят, когда что-то становится для человека источником пользы, удовольствия или денег. Конструкция: derive something from something.",
+        "style": "формальное",
+        "examples": [
+          {
+            "text": "She derives great pleasure from music.",
+            "translation": "Музыка доставляет ей огромное удовольствие."
+          },
+          {
+            "text": "The company derives most of its income from ads.",
+            "translation": "Основной доход компания получает от рекламы."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "get",
+            "cefr": "A1",
+            "note": "нейтрально, для любой ситуации",
+            "example": {
+              "text": "She gets great pleasure from music.",
+              "translation": "Музыка доставляет ей огромное удовольствие."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B2",
+        "translation": "происходить (от), брать начало (из)",
+        "explanation": "Говорят о происхождении слов, названий, идей. Употребляются конструкции derive from и be derived from.",
+        "style": "нейтральное, чаще письменное",
+        "examples": [
+          {
+            "text": "The word \"algorithm\" derives from a person's name.",
+            "translation": "Слово «алгоритм» происходит от имени человека."
+          },
+          {
+            "text": "Many English words are derived from Latin.",
+            "translation": "Многие английские слова происходят из латыни."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "come from",
+            "cefr": "A1",
+            "note": "самый частый разговорный вариант",
+            "example": {
+              "text": "Many English words come from Latin.",
+              "translation": "Многие английские слова происходят из латыни."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "выводить, вычислять; (в ООП) наследовать",
+        "explanation": "Получать формулу, значение или вывод из исходных данных. В программировании говорят о производных классах и вычисляемых значениях: derived class, derived state, derive a key.",
+        "style": "техническое",
+        "examples": [
+          {
+            "text": "The Dog class derives from the Animal class.",
+            "translation": "Класс Dog наследуется от класса Animal."
+          },
+          {
+            "text": "We derive the encryption key from the password.",
+            "translation": "Мы получаем ключ шифрования из пароля."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "get",
+            "cefr": "A1",
+            "note": "для значений и данных",
+            "example": {
+              "text": "We get the encryption key from the password.",
+              "translation": "Мы получаем ключ шифрования из пароля."
+            }
+          },
+          {
+            "word": "work out",
+            "cefr": "B1",
+            "note": "для формул и расчётов",
+            "example": {
+              "text": "Can you work out the formula yourself?",
+              "translation": "Можешь сам вывести формулу?"
+            }
+          }
+        ]
+      }
+    ],
+    "other_meanings": [
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "получать (вещество) из сырья",
+        "note": "химия, производство: plastics derived from oil — пластмассы из нефти"
+      }
+    ],
+    "grammar": [
+      "Переходный глагол с предлогом from: derive something from something (derive pleasure from work).",
+      "В значении «происходить» употребляется без дополнения (derive from) или в пассиве (be derived from), оба варианта правильные.",
+      "В значении «происходить» в Continuous почти не употребляется: The word derives from Greek, а не is deriving.",
+      "Родственные слова: derivation (происхождение, вывод), derivative (производное; производный; дериватив), derived (производный)."
+    ],
+    "collocations": [
+      {
+        "text": "derive pleasure / satisfaction from",
+        "translation": "получать удовольствие / удовлетворение от"
+      },
+      {
+        "text": "derive benefit from",
+        "translation": "извлекать пользу из"
+      },
+      {
+        "text": "derive income from",
+        "translation": "получать доход от"
+      },
+      {
+        "text": "be derived from Latin / Greek",
+        "translation": "происходить из латыни / греческого"
+      },
+      {
+        "text": "derived class",
+        "translation": "производный класс (наследник)",
+        "note": "ООП, C++/C#"
+      },
+      {
+        "text": "derived value / derived state",
+        "translation": "вычисляемое значение / производное состояние",
+        "note": "например, в React"
+      },
+      {
+        "text": "key derivation function",
+        "translation": "функция формирования ключа (KDF)",
+        "note": "криптография"
+      }
+    ],
+    "etymology": {
+      "source_language": "латинский (через старофранцузский)",
+      "source_word": "derivare",
+      "literal": "отводить воду из ручья (de- «от» + rivus «ручей»)",
+      "century": "примерно конец 14 века",
+      "explanation": "Латинское derivare попало в английский через старофранцузское deriver. Исходный образ: отвести воду от источника. Отсюда значения «брать из источника» и «происходить от»."
+    },
+    "mnemonics": [
+      "«ди-РАЙВ» — «драйв»: от любимой музыки получаешь драйв (derive pleasure from music).",
+      "«ди-РАЙ-в»: все люди происходят из рая. Адам и Ева выходят из ворот рая, а над ними надпись «derived from paradise».",
+      "«ди-РАЙВ» — «драйвер»: класс-наследник получает от родителя готовый драйвер (derived class наследует всё от base class)."
+    ]
+  }
+}
