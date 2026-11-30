@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T20:51:39Z",
+ "generated": "2026-11-30T09:45:03Z",
  "languages": [
   {
    "code": "en",
@@ -394,6 +394,17 @@
    "cefr": "B1",
    "created": "2026-11-27T18:04:04Z",
    "updated": "2026-11-27T18:04:04Z",
+   "image": false,
+   "ru": []
+  },
+  {
+   "lang": "lt",
+   "slug": "taisykle",
+   "word": "taisyklė",
+   "translation": "правило",
+   "cefr": "A2",
+   "created": "2026-11-30T09:45:02Z",
+   "updated": "2026-11-30T09:45:02Z",
    "image": false,
    "ru": []
   },

@@ -1,0 +1,188 @@
+{
+  "schema_version": 2,
+  "lang": "lt",
+  "slug": "taisykle",
+  "key": "taisyklė",
+  "created": "2026-11-30T11:45:02.6361247+02:00",
+  "updated": "2026-11-30T11:45:02.6361247+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 1901,
+    "cache_read": 3477,
+    "output": 3920,
+    "cost_usd": 0.09431139999999999
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 1901,
+    "cache_read": 3477,
+    "output": 3920,
+    "cost_usd": 0.09431139999999999
+  },
+  "entry": {
+    "word": "taisyklė",
+    "lang": "lt",
+    "translation": "правило",
+    "parts_of_speech": [
+      "существительное"
+    ],
+    "pronunciation": [
+      {
+        "variant": "ударение",
+        "ipa": "/tɐɪˈsʲiːklʲeː/",
+        "stressed": "taisỹklė",
+        "note": "2-я акцентная парадигма (kirčiuotė 2), ударение на «y» во всех частых формах"
+      }
+    ],
+    "cefr": "A2",
+    "frequency": {
+      "label": "high",
+      "domains": [
+        "повседневная речь",
+        "образование",
+        "право",
+        "спорт",
+        "IT"
+      ],
+      "note": "Часто во множественном числе: taisyklės — правила"
+    },
+    "forms": {
+      "title": "Склонение",
+      "items": [
+        {
+          "label": "Vardininkas (им. п. ед.)",
+          "value": "taisyklė"
+        },
+        {
+          "label": "Kilmininkas (род. п. ед.)",
+          "value": "taisyklės"
+        },
+        {
+          "label": "Vardininkas (им. п. мн.)",
+          "value": "taisyklės"
+        }
+      ],
+      "type": "ж. р., 2-е linksniuotė (на -ė)",
+      "notes": [
+        "Им. п. мн. и род. п. ед. совпадают: taisyklės",
+        "Род. п. мн.: taisyklių — нужен после laikytis, daug, nėra"
+      ]
+    },
+    "meanings": [
+      {
+        "part_of_speech": "существительное",
+        "cefr": "A2",
+        "translation": "правило (норма поведения, порядок)",
+        "explanation": "То, как положено себя вести или что делать: в школе, на дороге, в игре, на работе.",
+        "examples": [
+          {
+            "text": "Žinai šio žaidimo taisykles?",
+            "translation": "Знаешь правила этой игры?"
+          },
+          {
+            "text": "Darbe yra griežtos taisyklės.",
+            "translation": "На работе строгие правила."
+          }
+        ]
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "A2",
+        "translation": "правило (языка, науки)",
+        "explanation": "Закономерность в грамматике, математике, физике и т. п.",
+        "examples": [
+          {
+            "text": "Ši gramatikos taisyklė labai sunki.",
+            "translation": "Это грамматическое правило очень трудное."
+          }
+        ]
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "B2",
+        "translation": "правило (в IT: брандмауэра, валидации, CSS)",
+        "explanation": "Формально заданное условие и действие в программе или системе: правило файрвола, правило проверки данных, CSS-правило.",
+        "style": "профессиональное",
+        "examples": [
+          {
+            "text": "Pridėk naują ugniasienės taisyklę.",
+            "translation": "Добавь новое правило файрвола."
+          },
+          {
+            "text": "Ši CSS taisyklė neveikia.",
+            "translation": "Это CSS-правило не работает."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "sąlyga",
+            "cefr": "B1",
+            "note": "условие; подходит, когда правило по сути — условие проверки",
+            "example": {
+              "text": "Ši sąlyga tikrina el. paštą.",
+              "translation": "Это условие проверяет e-mail."
+            }
+          }
+        ]
+      }
+    ],
+    "other_meanings": [
+      {
+        "part_of_speech": "существительное (мн. ч.)",
+        "cefr": "B1",
+        "translation": "правила; регламент, инструкция",
+        "note": "документ: naudojimo taisyklės — правила пользования"
+      }
+    ],
+    "grammar": [
+      "Чьи/чего правила — родительный падеж стоит ПЕРЕД словом: žaidimo taisyklės — правила игры, eismo taisyklės — правила движения.",
+      "laikytis ko? — соблюдать что: родительный падеж (laikytis taisyklių), в отличие от русского винительного.",
+      "pažeisti ką? — нарушить что: винительный падеж (pažeisti taisyklę, pažeisti taisykles).",
+      "pagal + винительный: pagal taisykles — по правилам.",
+      "Образовано от глагола taisyti (чинить, исправлять) — как русское «правило» от «править»."
+    ],
+    "collocations": [
+      {
+        "text": "kelių eismo taisyklės",
+        "translation": "правила дорожного движения (ПДД)"
+      },
+      {
+        "text": "laikytis taisyklių",
+        "translation": "соблюдать правила"
+      },
+      {
+        "text": "pažeisti taisykles",
+        "translation": "нарушать правила"
+      },
+      {
+        "text": "pagal taisykles",
+        "translation": "по правилам"
+      },
+      {
+        "text": "išimtis iš taisyklės",
+        "translation": "исключение из правила"
+      },
+      {
+        "text": "kaip taisyklė",
+        "translation": "как правило",
+        "note": "вводное выражение, как в русском"
+      },
+      {
+        "text": "naudojimo taisyklės",
+        "translation": "правила пользования"
+      }
+    ],
+    "etymology": {
+      "source_language": "исконно литовское (балтийское)",
+      "source_word": "taisyti + -yklė",
+      "literal": "то, чем исправляют, приводят в порядок",
+      "explanation": "От глагола taisyti — чинить, исправлять, приводить в порядок (ср. латышское taisīt — делать, готовить) с суффиксом -yklė (ср. mokykla — школа). Смысловая модель та же, что в русском: «правило» от «править, исправлять»."
+    },
+    "mnemonics": [
+      "taisyti — «чинить, исправлять», taisyklė — то, чем «исправляют» поведение. Точно как русское «правило» от «править».",
+      "«тай-СЫ-кле» ≈ «тайский цикл»: в каждом цикле кода — свои правила, нарушишь — бесконечный цикл.",
+      "Автосервис по-литовски — «automobilių taisykla»: мастер чинит (taiso) машину строго по правилам (taisyklės)."
+    ]
+  }
+}
