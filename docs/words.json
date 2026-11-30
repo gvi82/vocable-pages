@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T22:01:05Z",
+ "generated": "2026-11-30T22:08:15Z",
  "languages": [
   {
    "code": "en",
@@ -270,6 +270,17 @@
    "cefr": "C1",
    "created": "2026-11-28T13:13:54Z",
    "updated": "2026-11-28T13:13:54Z",
+   "image": false,
+   "ru": []
+  },
+  {
+   "lang": "en",
+   "slug": "narrow",
+   "word": "narrow",
+   "translation": "узкий; ограниченный; сужать(ся)",
+   "cefr": "B1",
+   "created": "2026-11-30T22:08:15Z",
+   "updated": "2026-11-30T22:08:15Z",
    "image": false,
    "ru": []
   },

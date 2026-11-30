@@ -1,0 +1,256 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "narrow",
+  "key": "narrow",
+  "created": "2026-12-01T00:08:15.6043145+02:00",
+  "updated": "2026-12-01T00:08:15.6043145+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 1897,
+    "cache_read": 3217,
+    "output": 4533,
+    "cost_usd": 0.10648739999999998
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 1897,
+    "cache_read": 3217,
+    "output": 4533,
+    "cost_usd": 0.10648739999999998
+  },
+  "entry": {
+    "word": "narrow",
+    "lang": "en",
+    "translation": "узкий; ограниченный; сужать(ся)",
+    "parts_of_speech": [
+      "прилагательное",
+      "глагол"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/ˈnærəʊ/"
+      },
+      {
+        "variant": "US",
+        "ipa": "/ˈnæroʊ/"
+      }
+    ],
+    "cefr": "B1",
+    "frequency": {
+      "label": "high",
+      "rank_approx": 2500,
+      "domains": [
+        "разговор",
+        "новости",
+        "спорт",
+        "IT",
+        "художественная литература"
+      ],
+      "note": "Чаще всего встречается как прилагательное. Глагол особенно частый в сочетании narrow down."
+    },
+    "forms": {
+      "title": "Формы глагола",
+      "items": [
+        {
+          "label": "Infinitive",
+          "value": "narrow"
+        },
+        {
+          "label": "Past Simple",
+          "value": "narrowed"
+        },
+        {
+          "label": "Past Participle",
+          "value": "narrowed"
+        },
+        {
+          "label": "-ing форма",
+          "value": "narrowing"
+        }
+      ],
+      "type": "правильный",
+      "notes": [
+        "Согласная не удваивается: narrowed, narrowing.",
+        "Степени сравнения прилагательного образуются через окончания: narrower, narrowest."
+      ]
+    },
+    "meanings": [
+      {
+        "part_of_speech": "прилагательное",
+        "cefr": "B1",
+        "translation": "узкий",
+        "explanation": "Физически маленький в ширину: улица, дорога, проход, кровать. Противоположность — wide.",
+        "examples": [
+          {
+            "text": "We walked down a narrow street.",
+            "translation": "Мы шли по узкой улице."
+          },
+          {
+            "text": "The bridge is too narrow for trucks.",
+            "translation": "Мост слишком узкий для грузовиков."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "not wide",
+            "cefr": "A1",
+            "note": "описательно, через отрицание",
+            "example": {
+              "text": "The bridge is not wide enough for trucks.",
+              "translation": "Мост недостаточно широкий для грузовиков."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "прилагательное",
+        "cefr": "B2",
+        "translation": "узкий, ограниченный (по охвату)",
+        "explanation": "Охватывает мало: узкое определение, узкий взгляд, узкая специализация. Часто звучит с оттенком критики: «слишком ограниченный».",
+        "examples": [
+          {
+            "text": "He has a very narrow view of the world.",
+            "translation": "У него очень узкий взгляд на мир."
+          },
+          {
+            "text": "In the narrow sense, this is not a bug.",
+            "translation": "В узком смысле это не баг."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "limited",
+            "cefr": "B1",
+            "note": "нейтрально, без оттенка критики",
+            "example": {
+              "text": "He has a very limited view of the world.",
+              "translation": "У него очень ограниченный взгляд на мир."
+            }
+          },
+          {
+            "word": "small",
+            "cefr": "A1",
+            "note": "проще, но менее точно",
+            "example": {
+              "text": "The project has a small focus.",
+              "translation": "У проекта небольшой охват."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B2",
+        "translation": "сужать(ся); сужать (тип, круг поиска)",
+        "explanation": "Становиться или делать более узким. Это касается дороги, разрыва, выбора. В IT так говорят о сужении типа (type narrowing в TypeScript): после проверки компилятор знает более точный тип. Ещё так говорят о сужении поиска фильтрами.",
+        "examples": [
+          {
+            "text": "The road narrows after the bridge.",
+            "translation": "После моста дорога сужается."
+          },
+          {
+            "text": "This check narrows the type to string.",
+            "translation": "Эта проверка сужает тип до string."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "get smaller",
+            "cefr": "A2",
+            "note": "о том, что сужается само",
+            "example": {
+              "text": "The gap between the teams got smaller.",
+              "translation": "Разрыв между командами уменьшился."
+            }
+          },
+          {
+            "word": "make smaller",
+            "cefr": "A2",
+            "note": "о том, что сужают",
+            "example": {
+              "text": "Use filters to make the list smaller.",
+              "translation": "Используйте фильтры, чтобы сократить список."
+            }
+          }
+        ]
+      }
+    ],
+    "other_meanings": [
+      {
+        "part_of_speech": "прилагательное",
+        "cefr": "B2",
+        "translation": "едва достигнутый, с небольшим перевесом",
+        "note": "о победе, поражении, спасении: a narrow win, a narrow escape"
+      },
+      {
+        "part_of_speech": "прилагательное",
+        "cefr": "C1",
+        "translation": "узкий, ограниченный (о группе людей, круге)",
+        "note": "a narrow circle of friends — узкий круг друзей"
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C2",
+        "translation": "узкий пролив, теснина",
+        "note": "обычно во мн. ч.: the narrows; в географических названиях"
+      }
+    ],
+    "grammar": [
+      "Степени сравнения: narrow — narrower — narrowest (не more narrow).",
+      "Глагол бывает и непереходным (The road narrows), и переходным (narrow the gap).",
+      "narrow down — фразовый глагол, объект можно ставить в середину: narrow the list down / narrow down the list. Местоимение — только в середину: narrow it down.",
+      "narrow (down) to — сузить до: narrow the choice down to 2 options.",
+      "Наречие narrowly значит чаще «едва, чуть-чуть», а не «узко»: He narrowly missed the bus."
+    ],
+    "collocations": [
+      {
+        "text": "narrow down",
+        "translation": "сузить круг, отфильтровать",
+        "note": "narrow down the search results"
+      },
+      {
+        "text": "a narrow escape",
+        "translation": "чудом спастись, на волосок от беды"
+      },
+      {
+        "text": "by a narrow margin",
+        "translation": "с небольшим перевесом",
+        "note": "о голосовании, матче"
+      },
+      {
+        "text": "narrow-minded",
+        "translation": "ограниченный, с узким кругозором",
+        "note": "о человеке, неодобрительно"
+      },
+      {
+        "text": "in the narrow sense",
+        "translation": "в узком смысле"
+      },
+      {
+        "text": "narrow the gap",
+        "translation": "сократить разрыв"
+      },
+      {
+        "text": "type narrowing",
+        "translation": "сужение типа",
+        "note": "IT, TypeScript и другие языки"
+      }
+    ],
+    "etymology": {
+      "source_language": "древнеанглийский",
+      "source_word": "nearu",
+      "literal": "узкий, тесный; трудный",
+      "century": "древнеанглийский период, раньше 12 века",
+      "explanation": "Исконное германское слово. В древнеанглийском оно значило ещё и «тяжёлый, мучительный», отсюда «тесно» в смысле «трудно». Родственно нидерландскому naar — «неприятный». Происхождение раньше германского периода неясно.",
+      "uncertain": true
+    },
+    "mnemonics": [
+      "«Нэ́роу» ≈ «нарою»: я нарою узкий-преузкий ход, по нему пролезет только кот.",
+      "«Нэ́роу» ≈ «нора»: лиса застряла в узкой норе и сужает живот, чтобы протиснуться.",
+      "Для программиста: if (typeof x === 'string') — тип «нарыли» и сузили до string."
+    ]
+  }
+}
