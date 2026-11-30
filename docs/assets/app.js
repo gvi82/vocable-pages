@@ -33,23 +33,12 @@
 
   // ---------- главная ----------
 
+  // Строка списка: слово — ссылка на страницу; перевод и уровень скрыты, открываются по клику.
   function wordItem(w, root) {
-    var li = el('li');
+    var li = el('li', 'word-row');
     var a = el('a', 'word-link');
     a.href = root + encodeURIComponent(w.lang) + '/' + encodeURIComponent(w.slug) + '/';
     a.appendChild(el('strong', null, w.word));
-    a.appendChild(document.createTextNode(' '));
-    a.appendChild(el('span', 'tr', w.translation));
-    if (w.cefr) {
-      a.appendChild(document.createTextNode(' '));
-      a.appendChild(el('span', 'badge cefr-' + w.cefr, w.cefr));
-    }
-    if (w.brief) {
-      a.appendChild(document.createTextNode(' '));
-      var brief = el('span', 'badge brief', 'кратко');
-      brief.title = 'Краткий разбор';
-      a.appendChild(brief);
-    }
     if (w.image) {
       a.appendChild(document.createTextNode(' '));
       var pic = el('span', 'pic', '🖼');
@@ -57,6 +46,21 @@
       a.appendChild(pic);
     }
     li.appendChild(a);
+    var hint = el('button', 'reveal');
+    hint.type = 'button';
+    hint.title = 'Показать перевод';
+    hint.setAttribute('aria-expanded', 'false');
+    hint.appendChild(el('span', 'tr', w.translation));
+    if (w.cefr) {
+      hint.appendChild(document.createTextNode(' '));
+      hint.appendChild(el('span', 'badge cefr-' + w.cefr, w.cefr));
+    }
+    hint.addEventListener('click', function () {
+      var open = hint.getAttribute('aria-expanded') !== 'true';
+      hint.setAttribute('aria-expanded', String(open));
+      hint.title = open ? 'Скрыть перевод' : 'Показать перевод';
+    });
+    li.appendChild(hint);
     return li;
   }
 

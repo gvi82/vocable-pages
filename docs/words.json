@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T16:02:48Z",
+ "generated": "2026-11-30T16:25:03Z",
  "languages": [
   {
    "code": "en",
@@ -189,6 +189,17 @@
    "cefr": "B1",
    "created": "2026-11-27T18:44:06Z",
    "updated": "2026-11-27T18:44:06Z",
+   "image": false,
+   "ru": []
+  },
+  {
+   "lang": "en",
+   "slug": "grain",
+   "word": "grain",
+   "translation": "зерно; крупинка; зернистость",
+   "cefr": "B2",
+   "created": "2026-11-30T16:25:02Z",
+   "updated": "2026-11-30T16:25:02Z",
    "image": false,
    "ru": []
   },

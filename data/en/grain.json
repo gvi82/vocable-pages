@@ -1,0 +1,206 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "grain",
+  "key": "grain",
+  "created": "2026-11-30T18:25:02.8278604+02:00",
+  "updated": "2026-11-30T18:25:02.8278604+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 1895,
+    "cache_read": 3217,
+    "output": 3831,
+    "cost_usd": 0.0924314
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 1895,
+    "cache_read": 3217,
+    "output": 3831,
+    "cost_usd": 0.0924314
+  },
+  "entry": {
+    "word": "grain",
+    "lang": "en",
+    "translation": "зерно; крупинка; зернистость",
+    "parts_of_speech": [
+      "существительное"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/ɡreɪn/"
+      },
+      {
+        "variant": "US",
+        "ipa": "/ɡreɪn/"
+      }
+    ],
+    "cefr": "B2",
+    "frequency": {
+      "label": "medium",
+      "rank_approx": 5000,
+      "domains": [
+        "сельское хозяйство",
+        "еда и питание",
+        "наука",
+        "IT (fine-grained, coarse-grained)",
+        "фотография"
+      ]
+    },
+    "meanings": [
+      {
+        "part_of_speech": "существительное",
+        "cefr": "B2",
+        "translation": "зерно; злаки (пшеница, рис, овёс и т. п.)",
+        "explanation": "Зерно как продукт или культура. Во всей массе обычно неисчисляемое (a field of grain), а «зёрнышки» или виды злаков исчисляемые (grains of rice, whole grains).",
+        "examples": [
+          {
+            "text": "The farmers store the grain in large silos.",
+            "translation": "Фермеры хранят зерно в больших силосных башнях."
+          },
+          {
+            "text": "Eat more whole grains and vegetables.",
+            "translation": "Ешьте больше цельнозерновых продуктов и овощей."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "seeds",
+            "cefr": "B1",
+            "note": "семена вообще, не только злаков",
+            "example": {
+              "text": "The birds were eating the seeds on the ground.",
+              "translation": "Птицы клевали семена на земле."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "B2",
+        "translation": "крупинка, песчинка; крупица (чего-то)",
+        "explanation": "Очень маленькая твёрдая частица (песка, соли, сахара). В переносном смысле — капля, малая доля: a grain of truth.",
+        "examples": [
+          {
+            "text": "I have a grain of sand in my shoe.",
+            "translation": "У меня в ботинке песчинка."
+          },
+          {
+            "text": "There's a grain of truth in what he says.",
+            "translation": "В его словах есть доля правды."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "a bit (of)",
+            "cefr": "A2",
+            "note": "разговорно, «немножко»",
+            "example": {
+              "text": "There's a bit of truth in what he says.",
+              "translation": "В его словах есть немного правды."
+            }
+          },
+          {
+            "word": "a piece (of)",
+            "cefr": "A1",
+            "note": "кусочек, для твёрдых частиц",
+            "example": {
+              "text": "I have a small piece of sand in my shoe.",
+              "translation": "У меня в ботинке маленькая песчинка."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C1",
+        "translation": "зернистость; степень детализации (гранулярность)",
+        "explanation": "Насколько мелко что-то разбито на части. В IT почти всегда в составе прилагательных fine-grained (мелкозернистый, детальный) и coarse-grained (крупноблочный): блокировки, права доступа, сервисы. В фото и видео — зерно, «шум» на изображении.",
+        "style": "техническое",
+        "examples": [
+          {
+            "text": "We need fine-grained access control for each user.",
+            "translation": "Нам нужен детальный контроль доступа для каждого пользователя."
+          },
+          {
+            "text": "Old films often have a lot of grain.",
+            "translation": "На старых плёнках часто много зерна."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "detailed",
+            "cefr": "B1",
+            "note": "вместо fine-grained",
+            "example": {
+              "text": "We need detailed access control for each user.",
+              "translation": "Нам нужен детальный контроль доступа для каждого пользователя."
+            }
+          }
+        ]
+      }
+    ],
+    "other_meanings": [
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C1",
+        "translation": "волокна, текстура (древесины, ткани, камня)",
+        "note": "направление волокон; отсюда идиома against the grain"
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C2",
+        "translation": "гран",
+        "note": "старая единица веса, около 0,065 г; аптеки, ювелиры, патроны"
+      }
+    ],
+    "grammar": [
+      "Злаки как масса — неисчисляемое: a lot of grain, grain prices. Отдельные зёрна или виды злаков — исчисляемое: three grains of rice, whole grains.",
+      "Частица чего-то — всегда с of: a grain of salt / sand / truth.",
+      "Образует сложные прилагательные с дефисом: fine-grained, coarse-grained, whole-grain (whole-grain bread)."
+    ],
+    "collocations": [
+      {
+        "text": "a grain of truth",
+        "translation": "доля правды"
+      },
+      {
+        "text": "take something with a grain of salt",
+        "translation": "относиться к чему-то скептически",
+        "note": "в основном US; в UK чаще with a pinch of salt"
+      },
+      {
+        "text": "go against the grain",
+        "translation": "идти вразрез (с привычным); быть не по душе",
+        "note": "буквально «против волокон»"
+      },
+      {
+        "text": "fine-grained / coarse-grained",
+        "translation": "мелкозернистый, детальный / крупнозернистый, крупноблочный",
+        "note": "очень частые термины в IT: fine-grained locking, coarse-grained services"
+      },
+      {
+        "text": "whole grains",
+        "translation": "цельные злаки, цельнозерновые продукты"
+      },
+      {
+        "text": "a grain of sand",
+        "translation": "песчинка"
+      }
+    ],
+    "etymology": {
+      "source_language": "старофранцузский ← латынь",
+      "source_word": "grain ← granum",
+      "literal": "зерно, семя",
+      "century": "примерно 13 век",
+      "explanation": "Латинское granum — родственник русского «зерно»: оба восходят к одному индоевропейскому корню. Из того же granum — granite (гранит, «зернистый камень»), granule (гранула) и pomegranate (гранат, «яблоко с зёрнами»)."
+    },
+    "mnemonics": [
+      "«Грей-н» → «ГРЕЙ зерно»: бабушка ГРЕЕТ на сковородке горсть зёрен, и они разлетаются по кухне.",
+      "«Грейн» звучит как «ГРАН-ат»: разрежь гранат, внутри сотни зёрнышек, каждое и есть grain.",
+      "Fine-grained → «мелко ГРЕЙНуто»: права доступа нарезаны на крошечные зёрнышки, по одному на каждого юзера."
+    ]
+  }
+}
