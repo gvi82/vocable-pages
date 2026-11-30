@@ -4,7 +4,7 @@
   "slug": "expenditure",
   "key": "expenditure",
   "created": "2026-11-30T18:02:16.8344054+02:00",
-  "updated": "2026-11-30T18:02:16.8344054+02:00",
+  "updated": "2026-11-30T18:02:48.688616+02:00",
   "model": "claude/opus",
   "usage": {
     "input": 2,
@@ -18,6 +18,7 @@
     "output": 3445,
     "cost_usd": 0.109828
   },
+  "image": "image.jpg",
   "entry": {
     "word": "expenditure",
     "lang": "en",
