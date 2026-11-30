@@ -1,0 +1,224 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "speck",
+  "key": "speck",
+  "ru_aliases": [
+    "трава"
+  ],
+  "created": "2026-12-01T00:01:04.9602514+02:00",
+  "updated": "2026-12-01T00:01:04.9602514+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 4840,
+    "cache_read": 3217,
+    "output": 2478,
+    "cost_usd": 0.08893140000000001
+  },
+  "usage_total": {
+    "input": 6,
+    "cache_write": 14701,
+    "cache_read": 6434,
+    "output": 9667,
+    "cost_usd": 0.3122588
+  },
+  "entry": {
+    "word": "speck",
+    "lang": "en",
+    "translation": "пятнышко; крупинка; пылинка",
+    "parts_of_speech": [
+      "существительное",
+      "глагол"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/spek/",
+        "note": "звучит так же, как spec (спецификация)"
+      },
+      {
+        "variant": "US",
+        "ipa": "/spek/",
+        "note": "звучит так же, как spec (спецификация)"
+      }
+    ],
+    "cefr": "C1",
+    "frequency": {
+      "label": "low",
+      "domains": [
+        "художественная литература",
+        "описания",
+        "бытовая речь"
+      ],
+      "note": "Чаще всего в сочетании «a speck of dust»"
+    },
+    "meanings": [
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C1",
+        "translation": "пылинка, соринка, крупинка",
+        "explanation": "Очень маленький кусочек чего-то: пыли, грязи, муки, краски. Обычно в конструкции a speck of + вещество.",
+        "examples": [
+          {
+            "text": "There's a speck of dust on your glasses.",
+            "translation": "У тебя на очках пылинка."
+          },
+          {
+            "text": "The kitchen was clean, not a speck of dirt anywhere.",
+            "translation": "Кухня была чистой, нигде ни соринки."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "bit",
+            "cefr": "A2",
+            "note": "маленький кусочек, самое общее слово",
+            "example": {
+              "text": "There's a bit of dust on your glasses.",
+              "translation": "У тебя на очках немного пыли."
+            }
+          },
+          {
+            "word": "tiny piece",
+            "cefr": "A2",
+            "note": "крошечный кусочек",
+            "example": {
+              "text": "There's a tiny piece of dirt on your shirt.",
+              "translation": "У тебя на рубашке крошечная соринка."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C1",
+        "translation": "пятнышко, крапинка",
+        "explanation": "Маленькое пятно другого цвета на поверхности, например брызги краски или крови.",
+        "examples": [
+          {
+            "text": "His shirt was covered in specks of paint.",
+            "translation": "Его рубашка была в мелких брызгах краски."
+          },
+          {
+            "text": "I found a small speck of blood on the sheet.",
+            "translation": "Я нашёл на простыне маленькое пятнышко крови."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "spot",
+            "cefr": "B1",
+            "note": "пятно любого размера",
+            "example": {
+              "text": "His shirt was covered in spots of paint.",
+              "translation": "Его рубашка была в пятнах краски."
+            }
+          },
+          {
+            "word": "dot",
+            "cefr": "B1",
+            "note": "маленькая круглая точка",
+            "example": {
+              "text": "There were tiny dots of paint on the floor.",
+              "translation": "На полу были крошечные капельки краски."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C1",
+        "translation": "точка (о чём-то далёком)",
+        "explanation": "Предмет или человек так далеко, что кажется крошечной точкой: самолёт в небе, корабль на горизонте.",
+        "examples": [
+          {
+            "text": "The plane became a tiny speck in the sky.",
+            "translation": "Самолёт превратился в крошечную точку в небе."
+          },
+          {
+            "text": "From the top, people looked like specks.",
+            "translation": "Сверху люди казались точками."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "dot",
+            "cefr": "B1",
+            "note": "точка",
+            "example": {
+              "text": "The plane became a tiny dot in the sky.",
+              "translation": "Самолёт превратился в крошечную точку в небе."
+            }
+          }
+        ]
+      }
+    ],
+    "other_meanings": [
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C2",
+        "translation": "покрывать пятнышками, крапинками",
+        "note": "редко, обычно в форме specked with"
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C2",
+        "translation": "шпек (копчёная ветчина)",
+        "note": "кулинария, тирольская копчёная свиная ветчина"
+      }
+    ],
+    "grammar": [
+      "Исчисляемое существительное: a speck, specks.",
+      "Основная конструкция: a speck of + неисчисляемое существительное (a speck of dust, a speck of flour).",
+      "Для усиления: not a speck of… — «ни капли, ни соринки» (not a speck of dirt).",
+      "Глагол встречается почти только в форме причастия: specked with something — «в крапинках чего-то».",
+      "Родственные слова: speckle (крапинка), speckled (крапчатый, в крапинку)."
+    ],
+    "collocations": [
+      {
+        "text": "a speck of dust",
+        "translation": "пылинка"
+      },
+      {
+        "text": "a tiny speck",
+        "translation": "крошечная точка, крупинка"
+      },
+      {
+        "text": "a speck on the horizon",
+        "translation": "точка на горизонте"
+      },
+      {
+        "text": "not a speck of dirt",
+        "translation": "ни соринки, идеально чисто"
+      },
+      {
+        "text": "specks of paint",
+        "translation": "брызги краски"
+      },
+      {
+        "text": "the speck in someone's eye",
+        "translation": "соринка в чужом глазу",
+        "note": "из Библии: замечать мелкие недостатки других, не видя своих"
+      }
+    ],
+    "false_friends": [
+      {
+        "word": "speck",
+        "looks_like": "шпек, шпик (сало)",
+        "explanation": "В английском speck почти всегда значит «пылинка, пятнышко». Значение «копчёная ветчина» есть, но встречается только в кулинарии, а «сало» по-английски — salo или pork fat."
+      }
+    ],
+    "etymology": {
+      "source_language": "древнеанглийский",
+      "source_word": "specca",
+      "literal": "маленькое пятнышко, метка",
+      "century": "древнеанглийский период, до 12 века",
+      "explanation": "Происхождение древнеанглийского слова неясно; возможно, оно связано со средненидерландским spekelen «брызгать, крапить». Кулинарное значение заимствовано отдельно, из немецкого Speck «сало, бекон», в 20 веке.",
+      "uncertain": true
+    },
+    "mnemonics": [
+      "«Спек» — как начало слова «специя»: трясёшь баночку перца над тарелкой, и на белой скатерти остаётся одна крошечная пылинка специи. Вот она, speck. (Сама «специя» по-английски — spice.)"
+    ]
+  }
+}
