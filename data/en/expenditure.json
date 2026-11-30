@@ -1,0 +1,170 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "expenditure",
+  "key": "expenditure",
+  "created": "2026-11-30T18:02:16.8344054+02:00",
+  "updated": "2026-11-30T18:02:16.8344054+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 5115,
+    "output": 3445,
+    "cost_usd": 0.109828
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 5115,
+    "output": 3445,
+    "cost_usd": 0.109828
+  },
+  "entry": {
+    "word": "expenditure",
+    "lang": "en",
+    "translation": "расходы; затраты; трата",
+    "parts_of_speech": [
+      "существительное"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/ɪkˈspendɪtʃə(r)/"
+      },
+      {
+        "variant": "US",
+        "ipa": "/ɪkˈspendɪtʃər/"
+      }
+    ],
+    "cefr": "C1",
+    "frequency": {
+      "label": "medium",
+      "domains": [
+        "экономика",
+        "финансы",
+        "новости",
+        "официальные документы",
+        "бизнес"
+      ],
+      "note": "Книжное и официальное слово. В разговоре обычно говорят spending или costs."
+    },
+    "meanings": [
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C1",
+        "translation": "расходы, траты (денег)",
+        "explanation": "Деньги, которые тратит государство, компания или человек, а также сам процесс трат. Типичное слово бюджетов, отчётов и новостей об экономике.",
+        "style": "формальное, деловое",
+        "examples": [
+          {
+            "text": "Government expenditure on education has increased.",
+            "translation": "Государственные расходы на образование выросли."
+          },
+          {
+            "text": "We need to cut our expenditure this year.",
+            "translation": "В этом году нам нужно сократить расходы."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "spending",
+            "cefr": "B2",
+            "note": "самая близкая и частая замена",
+            "example": {
+              "text": "Government spending on education has increased.",
+              "translation": "Государственные расходы на образование выросли."
+            }
+          },
+          {
+            "word": "costs",
+            "cefr": "B1",
+            "note": "издержки, затраты; во множественном числе",
+            "example": {
+              "text": "We need to cut our costs this year.",
+              "translation": "В этом году нам нужно сократить затраты."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C2",
+        "translation": "затрата, расход (сил, времени, энергии)",
+        "explanation": "Расход любого ресурса, не только денег. Обычно в конструкции expenditure of + ресурс.",
+        "style": "книжное",
+        "examples": [
+          {
+            "text": "The project required a huge expenditure of time.",
+            "translation": "Проект потребовал огромных затрат времени."
+          },
+          {
+            "text": "Running involves a high expenditure of energy.",
+            "translation": "Бег требует больших затрат энергии."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "use",
+            "cefr": "B1",
+            "note": "использование, расход",
+            "example": {
+              "text": "Running involves a high use of energy.",
+              "translation": "Бег требует большого расхода энергии."
+            }
+          }
+        ]
+      }
+    ],
+    "grammar": [
+      "Бывает неисчисляемым (public expenditure) и исчисляемым (an expenditure of £5 million).",
+      "Форма expenditures во множественном числе обычна в американском английском и в бухгалтерии.",
+      "Расходы на что-то: expenditure on something (на русское «на» — on, не for).",
+      "Затраты какого-то ресурса: expenditure of + ресурс (expenditure of time/energy/effort).",
+      "Ударение на 2-м слоге: ex-PEN-di-ture.",
+      "Однокоренные слова: глагол expend (формальное «расходовать»), существительное expense / expenses (расход, издержки)."
+    ],
+    "collocations": [
+      {
+        "text": "public / government expenditure",
+        "translation": "государственные расходы"
+      },
+      {
+        "text": "capital expenditure (CapEx)",
+        "translation": "капитальные затраты",
+        "note": "покупка оборудования, серверов, зданий; в IT-контексте часто противопоставляют своё железо облаку"
+      },
+      {
+        "text": "operating expenditure (OpEx)",
+        "translation": "операционные расходы",
+        "note": "текущие траты, например оплата облака по подписке; «move from CapEx to OpEx» — типичный аргумент за переход в облако"
+      },
+      {
+        "text": "income and expenditure",
+        "translation": "доходы и расходы"
+      },
+      {
+        "text": "cut / reduce expenditure",
+        "translation": "сокращать расходы"
+      },
+      {
+        "text": "expenditure on healthcare / defence",
+        "translation": "расходы на здравоохранение / оборону"
+      },
+      {
+        "text": "expenditure of time and effort",
+        "translation": "затраты времени и сил"
+      }
+    ],
+    "etymology": {
+      "source_language": "средневековая латынь",
+      "source_word": "expenditus (от латинского expendere)",
+      "literal": "отвешенный, выплаченный (ex- «вон» + pendere «взвешивать, платить»)",
+      "century": "примерно 18 век",
+      "explanation": "В древности монеты не считали, а взвешивали: «отвесить» значило «заплатить». От того же pendere происходят spend (тратить), expense (расход), pension (пенсия) и pendant (подвеска). В слове expenditure прячется знакомое spend."
+    },
+    "mnemonics": [
+      "Экс-ПЕНДИ-ЧУР → «Чур, расходы не мои!»: бухгалтер отталкивает гору счетов и кричит «чур!».",
+      "Экспендичер ≈ «экспедиция»: экспедиция вернулась, а все деньги ушли на расходы.",
+      "Внутри слова спрятано spend (тратить): ex-SPEND-iture — всё, что «вытратили»."
+    ]
+  }
+}
