@@ -1,0 +1,197 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "injure",
+  "key": "injure",
+  "created": "2026-12-01T23:23:39.7462921+02:00",
+  "updated": "2026-12-01T23:23:39.7462921+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 5113,
+    "output": 3300,
+    "cost_usd": 0.10691200000000001
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 5113,
+    "output": 3300,
+    "cost_usd": 0.10691200000000001
+  },
+  "entry": {
+    "word": "injure",
+    "lang": "en",
+    "translation": "травмировать; ранить; повредить",
+    "parts_of_speech": [
+      "глагол"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/ˈɪndʒə/"
+      },
+      {
+        "variant": "US",
+        "ipa": "/ˈɪndʒər/"
+      }
+    ],
+    "cefr": "B1",
+    "frequency": {
+      "label": "medium",
+      "domains": [
+        "новости",
+        "спорт",
+        "медицина",
+        "юриспруденция"
+      ],
+      "note": "Чаще всего встречается в пассиве и в форме прилагательного injured: «be injured», «the injured»."
+    },
+    "forms": {
+      "title": "Формы глагола",
+      "items": [
+        {
+          "label": "Infinitive",
+          "value": "injure"
+        },
+        {
+          "label": "Past Simple",
+          "value": "injured"
+        },
+        {
+          "label": "Past Participle",
+          "value": "injured"
+        },
+        {
+          "label": "-ing форма",
+          "value": "injuring"
+        }
+      ],
+      "type": "правильный",
+      "notes": [
+        "Перед -ing конечная e выпадает: injure → injuring.",
+        "Перед -ed добавляется только -d: injure → injured."
+      ]
+    },
+    "meanings": [
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B1",
+        "translation": "травмировать, ранить (физически)",
+        "explanation": "Причинить вред телу человека или животного: в аварии, при падении, на спорте, на работе. О вещах так не говорят, для них есть damage. Об оружии (нож, пуля) чаще говорят wound.",
+        "examples": [
+          {
+            "text": "Two people were injured in the accident.",
+            "translation": "Двое человек пострадали в аварии."
+          },
+          {
+            "text": "She injured her back at the gym.",
+            "translation": "Она травмировала спину в спортзале."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "hurt",
+            "cefr": "A2",
+            "note": "Самое частое и разговорное слово, подходит и для лёгких травм.",
+            "example": {
+              "text": "She hurt her back at the gym.",
+              "translation": "Она повредила спину в спортзале."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "задеть, уязвить; нанести ущерб (репутации, чувствам)",
+        "explanation": "Причинить нефизический вред: гордости, чувствам, репутации, интересам.",
+        "style": "формальное, книжное",
+        "examples": [
+          {
+            "text": "The scandal injured his reputation.",
+            "translation": "Скандал навредил его репутации."
+          },
+          {
+            "text": "Her words injured his pride.",
+            "translation": "Её слова уязвили его гордость."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "hurt",
+            "cefr": "A2",
+            "note": "О чувствах и гордости.",
+            "example": {
+              "text": "Her words hurt his pride.",
+              "translation": "Её слова задели его гордость."
+            }
+          },
+          {
+            "word": "damage",
+            "cefr": "B1",
+            "note": "О репутации, отношениях, бизнесе.",
+            "example": {
+              "text": "The scandal damaged his reputation.",
+              "translation": "Скандал повредил его репутации."
+            }
+          }
+        ]
+      }
+    ],
+    "other_meanings": [
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C2",
+        "translation": "нарушить права, причинить ущерб (юр.)",
+        "note": "юриспруденция: the injured party — пострадавшая сторона"
+      }
+    ],
+    "grammar": [
+      "Переходный глагол: нужно дополнение (injure someone / injure your knee). Нельзя сказать «My leg injures», здесь нужно «My leg hurts».",
+      "Очень часто употребляется в пассиве: be injured / get injured.",
+      "Возвратная конструкция: injure yourself / herself / himself — «травмироваться».",
+      "Часть тела вводится притяжательным местоимением: injure his knee, а не «injure the knee».",
+      "Однокоренные слова: injury (сущ., травма, исчисляемое), injured (прил., раненый, травмированный), the injured (раненые, пострадавшие; глагол во мн. ч.)."
+    ],
+    "collocations": [
+      {
+        "text": "be seriously / badly injured",
+        "translation": "получить серьёзные травмы"
+      },
+      {
+        "text": "be slightly injured",
+        "translation": "получить лёгкие травмы"
+      },
+      {
+        "text": "injure yourself",
+        "translation": "травмироваться, пораниться"
+      },
+      {
+        "text": "killed and injured",
+        "translation": "погибшие и раненые",
+        "note": "типичная фраза в новостях"
+      },
+      {
+        "text": "the injured party",
+        "translation": "пострадавшая сторона",
+        "note": "юридический термин"
+      },
+      {
+        "text": "injured pride",
+        "translation": "уязвлённая гордость"
+      }
+    ],
+    "etymology": {
+      "source_language": "латинский (через англо-французский)",
+      "source_word": "injuria",
+      "literal": "несправедливость, нарушение права (in- «не» + jus, juris «право»)",
+      "century": "примерно 15 век",
+      "explanation": "Сначала в английский пришло существительное injury (из англо-французского injurie). Глагол injure образовался от него позже. Корень jus «право» тот же, что в русском «юрист» и английском justice, jury. Буквально injure значит «поступить не по праву», отсюда «нанести вред»."
+    },
+    "mnemonics": [
+      "«ИНЖир»: /ˈɪndʒə/ звучит почти как «инджир». Человек поскользнулся на рассыпанном инжире и травмировал колено: injured his knee.",
+      "«ИНЖенер»: инженер уронил гаечный ключ себе на ногу. Got injured, теперь он «инжинжер».",
+      "Корень jur, как в слове «юрист»: in-jur-e — «не по праву». Кого травмировали, тому нужен юрист, ведь он injured party, пострадавшая сторона."
+    ]
+  }
+}

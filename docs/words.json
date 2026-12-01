@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T21:14:58Z",
+ "generated": "2026-12-01T21:23:39Z",
  "languages": [
   {
    "code": "en",
@@ -213,6 +213,17 @@
    "updated": "2026-11-28T17:52:59Z",
    "image": false,
    "brief": true,
+   "ru": []
+  },
+  {
+   "lang": "en",
+   "slug": "injure",
+   "word": "injure",
+   "translation": "травмировать; ранить; повредить",
+   "cefr": "B1",
+   "created": "2026-12-01T21:23:39Z",
+   "updated": "2026-12-01T21:23:39Z",
+   "image": false,
    "ru": []
   },
   {
