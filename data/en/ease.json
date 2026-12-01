@@ -1,0 +1,256 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "ease",
+  "key": "ease",
+  "created": "2026-12-01T23:26:19.471492+02:00",
+  "updated": "2026-12-01T23:26:19.471492+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 1896,
+    "cache_read": 3217,
+    "output": 5501,
+    "cost_usd": 0.1258394
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 1896,
+    "cache_read": 3217,
+    "output": 5501,
+    "cost_usd": 0.1258394
+  },
+  "entry": {
+    "word": "ease",
+    "lang": "en",
+    "translation": "лёгкость; облегчать; смягчать",
+    "parts_of_speech": [
+      "существительное",
+      "глагол"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/iːz/",
+        "note": "долгий [i:] и звонкий [z] на конце, звучит как «и-из»"
+      },
+      {
+        "variant": "US",
+        "ipa": "/iːz/",
+        "note": "так же, как в британском"
+      }
+    ],
+    "cefr": "B2",
+    "frequency": {
+      "label": "medium",
+      "rank_approx": 3500,
+      "domains": [
+        "новости",
+        "деловые тексты",
+        "медицина",
+        "IT: интерфейсы и анимация",
+        "художественная литература"
+      ],
+      "note": "существительное чаще всего встречается в выражениях with ease, ease of use и at ease; глагол часто встречается в новостях (ease restrictions, tensions eased)"
+    },
+    "forms": {
+      "title": "Формы глагола",
+      "items": [
+        {
+          "label": "Infinitive",
+          "value": "ease"
+        },
+        {
+          "label": "Past Simple",
+          "value": "eased"
+        },
+        {
+          "label": "Past Participle",
+          "value": "eased"
+        },
+        {
+          "label": "-ing форма",
+          "value": "easing"
+        }
+      ],
+      "type": "правильный",
+      "notes": [
+        "Слово кончается на немую e, поэтому в прошедшем времени добавляется только -d: eased",
+        "Перед -ing буква e выпадает: easing. В IT отсюда термин easing (функция сглаживания анимации)"
+      ]
+    },
+    "meanings": [
+      {
+        "part_of_speech": "существительное",
+        "cefr": "B2",
+        "translation": "лёгкость, отсутствие труда",
+        "explanation": "Говорят, когда что-то делается без усилий и проблем. Чаще всего встречается в выражениях with ease (легко) и ease of use (удобство использования).",
+        "examples": [
+          {
+            "text": "She passed the exam with ease.",
+            "translation": "Она легко сдала экзамен."
+          },
+          {
+            "text": "Users love this app for its ease of use.",
+            "translation": "Пользователи любят это приложение за удобство."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "easily",
+            "cefr": "A2",
+            "note": "наречие, заменяет with ease",
+            "example": {
+              "text": "She passed the exam easily.",
+              "translation": "Она легко сдала экзамен."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "облегчать, ослаблять, смягчать",
+        "explanation": "Значит сделать что-то неприятное менее сильным: боль, стресс, напряжение, ограничения. Без дополнения значит «ослабевать, утихать».",
+        "examples": [
+          {
+            "text": "This medicine will ease the pain.",
+            "translation": "Это лекарство облегчит боль."
+          },
+          {
+            "text": "The government eased the travel rules.",
+            "translation": "Правительство смягчило правила поездок."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "reduce",
+            "cefr": "A2",
+            "note": "нейтральное «уменьшать»",
+            "example": {
+              "text": "This medicine will reduce the pain.",
+              "translation": "Это лекарство уменьшит боль."
+            }
+          },
+          {
+            "word": "make less",
+            "cefr": "A1",
+            "note": "самый простой способ сказать то же самое",
+            "example": {
+              "text": "This medicine will make the pain less.",
+              "translation": "Это лекарство сделает боль слабее."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол / существительное (термин)",
+        "cefr": "C1",
+        "translation": "плавно разгоняться или замедляться (в анимации)",
+        "explanation": "Термин из UI и анимации. ease-in значит, что движение плавно начинается, ease-out — что оно плавно замедляется к концу. В CSS ease, ease-in, ease-out и ease-in-out — значения свойства transition-timing-function, а easing function — функция сглаживания.",
+        "style": "специальное (IT, дизайн, анимация)",
+        "examples": [
+          {
+            "text": "The side menu eases in from the left.",
+            "translation": "Боковое меню плавно выезжает слева."
+          },
+          {
+            "text": "Use ease-out so the animation stops smoothly.",
+            "translation": "Используй ease-out, чтобы анимация останавливалась плавно."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "slow down",
+            "cefr": "A2",
+            "note": "передаёт только смысл ease-out",
+            "example": {
+              "text": "The animation slows down at the end.",
+              "translation": "Анимация замедляется в конце."
+            }
+          }
+        ]
+      }
+    ],
+    "other_meanings": [
+      {
+        "part_of_speech": "существительное",
+        "cefr": "B2",
+        "translation": "непринуждённость, спокойствие",
+        "note": "в выражениях at ease и ill at ease: чувствовать себя свободно или неловко"
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "осторожно двигать, медленно перемещать",
+        "note": "ease the car into a space — аккуратно заехать на место"
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "снижаться, понижаться",
+        "note": "финансы: о ценах, ставках, курсах"
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C2",
+        "translation": "достаток, беззаботная жизнь",
+        "note": "книжное: a life of ease"
+      }
+    ],
+    "grammar": [
+      "Существительное ease неисчисляемое: with ease, a feeling of ease. Форм an ease и eases не бывает.",
+      "После существительного идёт предлог of: ease of use, ease of access.",
+      "Глагол бывает переходным и непереходным: ease the pain (облегчить боль) и the pain eased (боль утихла).",
+      "Фразовые глаголы: ease off и ease up (ослабевать, сбавлять обороты), ease up on somebody (быть мягче с кем-то), ease into something (постепенно втягиваться).",
+      "Конструкция put somebody at ease значит «помочь человеку расслабиться».",
+      "Однокоренные слова: easy (лёгкий), easily (легко), uneasy (беспокойный), disease (болезнь, буквально «отсутствие покоя»)."
+    ],
+    "collocations": [
+      {
+        "text": "with ease",
+        "translation": "легко, без труда"
+      },
+      {
+        "text": "ease of use",
+        "translation": "удобство использования",
+        "note": "частое выражение в описаниях софта и UX"
+      },
+      {
+        "text": "feel at ease",
+        "translation": "чувствовать себя свободно, спокойно"
+      },
+      {
+        "text": "ill at ease",
+        "translation": "не в своей тарелке, неловко"
+      },
+      {
+        "text": "put someone at ease",
+        "translation": "успокоить кого-то, помочь расслабиться"
+      },
+      {
+        "text": "ease off / ease up",
+        "translation": "ослабевать; сбавить темп",
+        "note": "The rain eased off. — Дождь стих."
+      },
+      {
+        "text": "Stand at ease!",
+        "translation": "Вольно!",
+        "note": "военная команда"
+      }
+    ],
+    "etymology": {
+      "source_language": "старофранцузский",
+      "source_word": "aise",
+      "literal": "удобство, простор, возможность",
+      "century": "примерно 13 век",
+      "explanation": "Слово пришло после нормандского завоевания вместе с французской лексикой. Сначала значило «удобство, комфорт», потом «лёгкость». Глагол образовался от существительного примерно в 14 веке. Происхождение самого aise спорное: возможно, оно восходит к латинскому adjacens («лежащий рядом»).",
+      "uncertain": true
+    },
+    "mnemonics": [
+      "ease ≈ «ИЗ»: вылез ИЗ тесных ботинок и пошёл с огромной лёгкостью (with ease).",
+      "ease ≈ «и-и-изз», как свист воздуха из сдувающегося мяча: напряжение уходит, давление ослабевает (ease the pressure).",
+      "ease — корень слова easy: лёгкий (easy), лёгкость (ease), легко (easily). А disease, болезнь, буквально значит «нет лёгкости»."
+    ]
+  }
+}
