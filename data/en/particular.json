@@ -1,0 +1,203 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "particular",
+  "key": "particular",
+  "created": "2026-12-01T23:14:57.5087759+02:00",
+  "updated": "2026-12-01T23:14:57.5087759+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 1896,
+    "cache_read": 3217,
+    "output": 3584,
+    "cost_usd": 0.08749939999999999
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 1896,
+    "cache_read": 3217,
+    "output": 3584,
+    "cost_usd": 0.08749939999999999
+  },
+  "entry": {
+    "word": "particular",
+    "lang": "en",
+    "translation": "конкретный; особый; разборчивый",
+    "parts_of_speech": [
+      "прилагательное",
+      "существительное"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/pəˈtɪkjələ/"
+      },
+      {
+        "variant": "US",
+        "ipa": "/pərˈtɪkjələr/"
+      }
+    ],
+    "cefr": "B1",
+    "frequency": {
+      "label": "very_high",
+      "rank_approx": 900,
+      "domains": [
+        "разговор",
+        "новости",
+        "академические тексты",
+        "деловая переписка"
+      ],
+      "note": "Очень часто встречается в выражении in particular. Ранг приблизительный."
+    },
+    "meanings": [
+      {
+        "part_of_speech": "прилагательное",
+        "cefr": "B1",
+        "translation": "конкретный, определённый, именно этот",
+        "explanation": "Выделяет один конкретный предмет или случай среди других. Почти всегда стоит перед существительным, часто после this, that или any.",
+        "examples": [
+          {
+            "text": "This bug happens only in this particular browser.",
+            "translation": "Этот баг возникает только в этом конкретном браузере."
+          },
+          {
+            "text": "Is there any particular reason you're late?",
+            "translation": "Есть какая-то определённая причина, почему ты опоздал?"
+          }
+        ],
+        "simpler": [
+          {
+            "word": "exact",
+            "cefr": "A2",
+            "note": "в сочетании this exact, «именно этот»",
+            "example": {
+              "text": "This bug happens only in this exact browser.",
+              "translation": "Этот баг возникает только именно в этом браузере."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "прилагательное",
+        "cefr": "B1",
+        "translation": "особый, особенный, исключительный",
+        "explanation": "Больше обычного, заслуживает отдельного внимания. Часто встречается в сочетаниях of particular importance и pay particular attention.",
+        "examples": [
+          {
+            "text": "Pay particular attention to error handling.",
+            "translation": "Обратите особое внимание на обработку ошибок."
+          },
+          {
+            "text": "This issue is of particular importance to us.",
+            "translation": "Этот вопрос для нас особенно важен."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "special",
+            "cefr": "A2",
+            "example": {
+              "text": "Pay special attention to error handling.",
+              "translation": "Обратите особое внимание на обработку ошибок."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "прилагательное",
+        "cefr": "B2",
+        "translation": "разборчивый, требовательный, привередливый",
+        "explanation": "Так говорят о человеке, которому трудно угодить, потому что у него чёткие требования. Обычно стоит после глагола: be particular about something.",
+        "style": "чаще разговорное",
+        "examples": [
+          {
+            "text": "She's very particular about her food.",
+            "translation": "Она очень разборчива в еде."
+          },
+          {
+            "text": "Our lead is particular about code style.",
+            "translation": "Наш тимлид очень требователен к стилю кода."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "careful about",
+            "cefr": "A2",
+            "note": "без оттенка привередливости",
+            "example": {
+              "text": "She's very careful about her food.",
+              "translation": "Она очень внимательно относится к еде."
+            }
+          }
+        ]
+      }
+    ],
+    "other_meanings": [
+      {
+        "part_of_speech": "существительное (мн. ч.)",
+        "cefr": "C1",
+        "translation": "подробности, личные данные",
+        "note": "particulars — формально, в документах: имя, адрес и т. п."
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C2",
+        "translation": "деталь, пункт",
+        "note": "книжное: correct in every particular — верно во всех деталях"
+      }
+    ],
+    "grammar": [
+      "В значениях «конкретный» и «особый» стоит перед существительным: this particular case.",
+      "В значении «разборчивый» стоит после глагола и употребляется с предлогом about: be particular about something.",
+      "Сочетание in particular («в частности, особенно») стоит обычно после слова, к которому относится: I like fruit, apples in particular.",
+      "Наречие от него — particularly («особенно»): particularly important."
+    ],
+    "collocations": [
+      {
+        "text": "in particular",
+        "translation": "в частности; особенно"
+      },
+      {
+        "text": "nothing in particular",
+        "translation": "ничего особенного",
+        "note": "частый ответ на What are you doing?"
+      },
+      {
+        "text": "no particular reason",
+        "translation": "без особой причины"
+      },
+      {
+        "text": "pay particular attention to",
+        "translation": "обращать особое внимание на"
+      },
+      {
+        "text": "of particular interest / importance",
+        "translation": "представляющий особый интерес / особенно важный"
+      },
+      {
+        "text": "be particular about",
+        "translation": "быть разборчивым в чём-то"
+      }
+    ],
+    "false_friends": [
+      {
+        "word": "particular",
+        "looks_like": "партикулярный",
+        "explanation": "Русское устаревшее «партикулярный» означает «штатский, частный» (партикулярное платье). Английское particular значит «конкретный, особый, разборчивый», а не «штатский»."
+      }
+    ],
+    "etymology": {
+      "source_language": "латинский (через старофранцузский)",
+      "source_word": "particularis",
+      "literal": "относящийся к малой части",
+      "century": "примерно 14 век",
+      "explanation": "Слово образовано от латинского pars («часть») через уменьшительное particula («частица»). Отсюда смысл: относится к отдельной части, а не к целому, то есть «конкретный». Родственные слова: part, particle, а русское «частный» и «в частности» буквально переводят in particular."
+    },
+    "mnemonics": [
+      "«ПАТИ + КУЛЕР»: на пати к кулеру пускают только разборчивых гостей, и пьют они воду одной конкретной марки.",
+      "«ПАРТИЯ КУЛЕРОВ»: на складе тысячи коробок, а тебе нужна одна конкретная партия кулеров, причём особенная.",
+      "pəˈTIK: «тик» как у часов. Привередливый тимлид слышит тиканье каждой конкретной секунды, пока ты чинишь баг."
+    ]
+  }
+}
