@@ -1,0 +1,241 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "pretend",
+  "key": "pretend",
+  "created": "2026-12-02T22:02:45.5547103+02:00",
+  "updated": "2026-12-02T22:02:45.5547103+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 1897,
+    "cache_read": 3333,
+    "output": 4351,
+    "cost_usd": 0.10287059999999999
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 1897,
+    "cache_read": 3333,
+    "output": 4351,
+    "cost_usd": 0.10287059999999999
+  },
+  "entry": {
+    "word": "pretend",
+    "lang": "en",
+    "translation": "притворяться; делать вид; играть понарошку",
+    "parts_of_speech": [
+      "глагол",
+      "прилагательное"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/prɪˈtend/"
+      },
+      {
+        "variant": "US",
+        "ipa": "/prɪˈtend/",
+        "note": "также встречается /priˈtend/"
+      }
+    ],
+    "cefr": "B1",
+    "frequency": {
+      "label": "high",
+      "rank_approx": 2500,
+      "domains": [
+        "разговор",
+        "художественная литература",
+        "кино и сериалы",
+        "детская речь"
+      ]
+    },
+    "forms": {
+      "title": "Формы глагола",
+      "items": [
+        {
+          "label": "Infinitive",
+          "value": "pretend"
+        },
+        {
+          "label": "Past Simple",
+          "value": "pretended"
+        },
+        {
+          "label": "Past Participle",
+          "value": "pretended"
+        },
+        {
+          "label": "-ing форма",
+          "value": "pretending"
+        }
+      ],
+      "type": "правильный",
+      "notes": [
+        "Окончание -ed после -d читается как /ɪd/: pretended /prɪˈtendɪd/."
+      ]
+    },
+    "meanings": [
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B1",
+        "translation": "притворяться, делать вид",
+        "explanation": "Вести себя так, будто что-то правда, хотя это не так. Обычно цель — обмануть или избежать неловкости. Это самое частое значение.",
+        "examples": [
+          {
+            "text": "She pretended not to see me.",
+            "translation": "Она сделала вид, что не заметила меня."
+          },
+          {
+            "text": "A mock object pretends to be a real database.",
+            "translation": "Мок-объект притворяется настоящей базой данных."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "act like / act as if",
+            "cefr": "A2",
+            "note": "act like — разговорное",
+            "example": {
+              "text": "She acted like she didn't see me.",
+              "translation": "Она вела себя так, будто не заметила меня."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B1",
+        "translation": "играть понарошку, представлять себе",
+        "explanation": "Воображать что-то в игре, особенно у детей: «давай, как будто мы…». Обмана тут нет, все знают, что это игра.",
+        "examples": [
+          {
+            "text": "Let's pretend we're pirates!",
+            "translation": "Давай играть, как будто мы пираты!"
+          },
+          {
+            "text": "The kids pretended the sofa was a boat.",
+            "translation": "Дети представляли, что диван — это лодка."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "play",
+            "cefr": "A1",
+            "note": "play + существительное: play pirates, play doctors",
+            "example": {
+              "text": "Let's play pirates!",
+              "translation": "Давай играть в пиратов!"
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "претендовать, утверждать (о себе)",
+        "explanation": "Заявлять, что ты что-то знаешь или умеешь. Чаще всего встречается с отрицанием: I don't pretend to… — «не берусь утверждать, не претендую».",
+        "style": "чуть формальное",
+        "examples": [
+          {
+            "text": "I don't pretend to be an expert.",
+            "translation": "Я не претендую на звание эксперта."
+          },
+          {
+            "text": "I won't pretend to understand his code.",
+            "translation": "Не буду делать вид, что понимаю его код."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "claim",
+            "cefr": "B1",
+            "example": {
+              "text": "I don't claim to be an expert.",
+              "translation": "Я не утверждаю, что я эксперт."
+            }
+          },
+          {
+            "word": "say",
+            "cefr": "A1",
+            "example": {
+              "text": "I don't say I'm an expert.",
+              "translation": "Я не говорю, что я эксперт."
+            }
+          }
+        ]
+      }
+    ],
+    "other_meanings": [
+      {
+        "part_of_speech": "прилагательное",
+        "cefr": "C1",
+        "translation": "ненастоящий, игрушечный",
+        "note": "разговорное, детская речь: pretend money, a pretend tea party"
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C2",
+        "translation": "претендовать (на трон, титул)",
+        "note": "книжное, устаревающее: pretend to the throne"
+      }
+    ],
+    "grammar": [
+      "Основные конструкции: pretend to do (He pretended to sleep) и pretend (that) + предложение (She pretended (that) she was ill); that часто опускают.",
+      "Отрицание ставится перед to: pretend not to know — «делать вид, что не знаешь». Вариант don't pretend to know значит «не претендую на знание».",
+      "Сложные инфинитивы: pretend to be doing (He pretended to be reading) и pretend to have done (She pretended to have forgotten).",
+      "Конструкция pretend + -ing неверна: нельзя сказать *pretend sleeping, правильно pretend to sleep / pretend to be sleeping.",
+      "В значении «претендовать на» используется предлог to: pretend to the throne; это книжный вариант."
+    ],
+    "collocations": [
+      {
+        "text": "pretend to be asleep",
+        "translation": "притворяться спящим"
+      },
+      {
+        "text": "pretend not to notice",
+        "translation": "делать вид, что не замечаешь"
+      },
+      {
+        "text": "let's pretend (that)…",
+        "translation": "давай представим, что… / давай как будто…"
+      },
+      {
+        "text": "stop pretending",
+        "translation": "хватит притворяться"
+      },
+      {
+        "text": "pretend nothing happened",
+        "translation": "делать вид, что ничего не случилось"
+      },
+      {
+        "text": "I won't pretend (that)…",
+        "translation": "не буду скрывать, что… / врать не буду…"
+      },
+      {
+        "text": "pretend otherwise",
+        "translation": "делать вид, что всё иначе",
+        "note": "there's no point pretending otherwise — нет смысла делать вид, что это не так"
+      }
+    ],
+    "false_friends": [
+      {
+        "word": "pretend",
+        "looks_like": "претендовать",
+        "explanation": "Главное значение — «притворяться, делать вид». Значение «претендовать на что-то» есть, но оно книжное и редкое (pretend to the throne). В обычной речи «претендовать на» переводят как claim, apply for, aspire to."
+      }
+    ],
+    "etymology": {
+      "source_language": "латынь (через старофранцузский)",
+      "source_word": "praetendere",
+      "literal": "протягивать вперёд, выставлять перед собой (как предлог, оправдание)",
+      "century": "примерно конец 14 века",
+      "explanation": "Слово состоит из prae «перед» и tendere «тянуть, протягивать». Сначала оно значило «выставлять что-то как довод или претензию», отсюда «заявлять о себе». Позже появилось «выставлять напоказ то, чего нет», то есть «притворяться». Русское «претендовать» восходит к тому же латинскому корню."
+    },
+    "mnemonics": [
+      "pretend ≈ «ПРИТвориться»: оба слова начинаются на «при-т», и значат одно и то же.",
+      "«Претендент» на трон только ДЕЛАЕТ ВИД, что он законный наследник: корона картонная, борода приклеена. Pretend = притворяться.",
+      "pre- «перед» + tend «тянуть»: человек тянет перед собой маску и прячется за ней, то есть притворяется."
+    ]
+  }
+}

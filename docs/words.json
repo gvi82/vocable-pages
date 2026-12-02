@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T19:59:11Z",
+ "generated": "2026-12-02T20:02:45Z",
  "languages": [
   {
    "code": "en",
@@ -347,6 +347,17 @@
    "cefr": "B1",
    "created": "2026-12-01T21:14:57Z",
    "updated": "2026-12-01T21:14:57Z",
+   "image": false,
+   "ru": []
+  },
+  {
+   "lang": "en",
+   "slug": "pretend",
+   "word": "pretend",
+   "translation": "притворяться; делать вид; играть понарошку",
+   "cefr": "B1",
+   "created": "2026-12-02T20:02:45Z",
+   "updated": "2026-12-02T20:02:45Z",
    "image": false,
    "ru": []
   },
