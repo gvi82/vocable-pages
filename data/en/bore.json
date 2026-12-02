@@ -1,0 +1,254 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "bore",
+  "key": "bore",
+  "created": "2026-12-02T21:59:11.5090318+02:00",
+  "updated": "2026-12-02T21:59:11.5090318+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 5113,
+    "output": 4892,
+    "cost_usd": 0.138752
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 5113,
+    "output": 4892,
+    "cost_usd": 0.138752
+  },
+  "entry": {
+    "word": "bore",
+    "lang": "en",
+    "translation": "надоедать; зануда; сверлить",
+    "parts_of_speech": [
+      "глагол",
+      "существительное"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/bɔː/",
+        "note": "одинаково для глагола и существительного; звучит так же, как boar (кабан)"
+      },
+      {
+        "variant": "US",
+        "ipa": "/bɔːr/",
+        "note": "одинаково для глагола и существительного; звучит так же, как boar (кабан)"
+      }
+    ],
+    "cefr": "B2",
+    "frequency": {
+      "label": "medium",
+      "domains": [
+        "разговор",
+        "художественная литература",
+        "техника и бурение"
+      ],
+      "note": "Форма bore часто встречается как Past Simple от bear. В частотных списках из-за этого её доля кажется выше, чем у самого глагола «надоедать»."
+    },
+    "forms": {
+      "title": "Формы глагола",
+      "items": [
+        {
+          "label": "Infinitive",
+          "value": "bore"
+        },
+        {
+          "label": "Past Simple",
+          "value": "bored"
+        },
+        {
+          "label": "Past Participle",
+          "value": "bored"
+        },
+        {
+          "label": "-ing форма",
+          "value": "boring"
+        }
+      ],
+      "type": "правильный",
+      "notes": [
+        "Немое e перед -ing выпадает: bore → boring.",
+        "Значения «надоедать» и «сверлить» спрягаются одинаково: bore – bored – bored."
+      ]
+    },
+    "meanings": [
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B2",
+        "translation": "надоедать, наскучить, утомлять (скукой)",
+        "explanation": "Так говорят, когда кто-то или что-то вызывает скуку: долгие рассказы, лишние подробности, однообразная работа.",
+        "examples": [
+          {
+            "text": "His long stories bore everyone.",
+            "translation": "Его длинные истории всем надоедают."
+          },
+          {
+            "text": "I won't bore you with the details.",
+            "translation": "Не буду утомлять тебя подробностями."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "make (somebody) bored",
+            "cefr": "A2",
+            "note": "буквально «делать скучающим»",
+            "example": {
+              "text": "His long stories make everyone bored.",
+              "translation": "От его длинных историй всем скучно."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "B2",
+        "translation": "зануда, скучный человек",
+        "explanation": "Человек, с которым скучно: он много говорит о неинтересном.",
+        "style": "разговорное, неодобрительное",
+        "examples": [
+          {
+            "text": "He's a nice guy, but such a bore.",
+            "translation": "Он хороший парень, но такой зануда."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "boring person",
+            "cefr": "A2",
+            "example": {
+              "text": "He's a nice guy, but such a boring person.",
+              "translation": "Он хороший парень, но такой скучный человек."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "сверлить, бурить, проделывать отверстие",
+        "explanation": "Проделать круглое отверстие в чём-то твёрдом инструментом. Встречается в технике, строительстве, при бурении скважин.",
+        "examples": [
+          {
+            "text": "They bored a hole through the wall.",
+            "translation": "Они просверлили дыру в стене."
+          },
+          {
+            "text": "Workers bored a tunnel under the river.",
+            "translation": "Рабочие прокопали тоннель под рекой."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "drill",
+            "cefr": "B2",
+            "note": "самое обычное слово для «сверлить»",
+            "example": {
+              "text": "They drilled a hole through the wall.",
+              "translation": "Они просверлили дыру в стене."
+            }
+          },
+          {
+            "word": "make a hole",
+            "cefr": "A2",
+            "example": {
+              "text": "They made a hole in the wall.",
+              "translation": "Они сделали дыру в стене."
+            }
+          }
+        ]
+      }
+    ],
+    "other_meanings": [
+      {
+        "part_of_speech": "существительное",
+        "cefr": "B2",
+        "translation": "скукота, тоска (о деле, ситуации)",
+        "note": "разговорное: What a bore! — Какая тоска!"
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "сверлить (взглядом)",
+        "note": "bore into somebody — о пристальном взгляде"
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C2",
+        "translation": "канал ствола; калибр; диаметр цилиндра",
+        "note": "оружие, двигатели: bore and stroke — диаметр цилиндра и ход поршня"
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C2",
+        "translation": "скважина",
+        "note": "чаще borehole"
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C2",
+        "translation": "приливная волна, бор (в устье реки)",
+        "note": "география: tidal bore"
+      }
+    ],
+    "grammar": [
+      "bore — это ещё и Past Simple от неправильного глагола bear (bear – bore – borne): She bore three children. — Она родила троих детей. В таких случаях смотри значение bear.",
+      "Глагол переходный: bore somebody (надоедать кому-то); bore somebody with something — утомлять кого-то чем-то.",
+      "Не путай: I'm bored — мне скучно; I'm boring — я скучный (занудный).",
+      "Существительное «зануда» исчисляемое: a bore, such a bore, a terrible bore.",
+      "В значении «сверлить»: bore a hole in/through something; bore into something."
+    ],
+    "collocations": [
+      {
+        "text": "bore somebody to death / to tears",
+        "translation": "до смерти надоесть кому-то",
+        "note": "разговорное усиление"
+      },
+      {
+        "text": "I won't bore you with the details",
+        "translation": "не буду утомлять тебя подробностями",
+        "note": "вежливая фраза, чтобы пропустить детали"
+      },
+      {
+        "text": "What a bore!",
+        "translation": "Какая тоска! / Скукотища!"
+      },
+      {
+        "text": "a crashing bore",
+        "translation": "невыносимый зануда",
+        "note": "британское, разговорное"
+      },
+      {
+        "text": "bore a hole",
+        "translation": "просверлить отверстие"
+      },
+      {
+        "text": "eyes bored into him",
+        "translation": "глаза сверлили его",
+        "note": "о пристальном, тяжёлом взгляде"
+      }
+    ],
+    "false_friends": [
+      {
+        "word": "bore",
+        "looks_like": "бор",
+        "explanation": "Звучит как «бор», но с лесом не связано. Главное значение — «надоедать», «зануда». А вот зубной бор (бормашина) — родственник: он через немецкое Bohrer восходит к тому же германскому корню «сверлить»."
+      }
+    ],
+    "etymology": {
+      "source_language": "древнеанглийский",
+      "source_word": "borian",
+      "literal": "сверлить, протыкать",
+      "century": "«сверлить» — с древнеанглийского периода; «надоедать» — примерно с 1760-х годов (18 век)",
+      "explanation": "Исходное значение — «сверлить». Значение «надоедать» появилось в 18 веке, и откуда оно взялось, точно не известно. Возможно, это переносный смысл: зануда «сверлит» тебя своими разговорами. Русский зубной «бор» пришёл через немецкий от того же германского корня.",
+      "uncertain": true
+    },
+    "mnemonics": [
+      "«Бор» у стоматолога: зануда bore жужжит над ухом, как бормашина, и сверлит тебе мозг.",
+      "«Бо-о-орь…» — скучный Боря 2 часа рассказывает про свою рассаду, и все вокруг зевают: Borya is a bore.",
+      "Буровая в тундре: бур сверлит землю (bore a hole) медленно и однообразно, и смотреть на это ужасно скучно (bore)."
+    ]
+  }
+}

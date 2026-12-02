@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T21:26:19Z",
+ "generated": "2026-12-02T19:59:11Z",
  "languages": [
   {
    "code": "en",
@@ -44,6 +44,17 @@
    "cefr": "B2",
    "created": "2026-11-29T14:14:46Z",
    "updated": "2026-11-29T14:14:46Z",
+   "image": false,
+   "ru": []
+  },
+  {
+   "lang": "en",
+   "slug": "bore",
+   "word": "bore",
+   "translation": "надоедать; зануда; сверлить",
+   "cefr": "B2",
+   "created": "2026-12-02T19:59:11Z",
+   "updated": "2026-12-02T19:59:11Z",
    "image": false,
    "ru": []
   },
