@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T19:16:22Z",
+ "generated": "2026-12-04T19:19:49Z",
  "languages": [
   {
    "code": "en",
@@ -380,6 +380,17 @@
    "cefr": "C1",
    "created": "2026-11-29T13:19:54Z",
    "updated": "2026-11-29T13:19:54Z",
+   "image": false,
+   "ru": []
+  },
+  {
+   "lang": "en",
+   "slug": "proceed",
+   "word": "proceed",
+   "translation": "продолжать; приступать; проходить (куда-то)",
+   "cefr": "B2",
+   "created": "2026-12-04T19:19:49Z",
+   "updated": "2026-12-04T19:19:49Z",
    "image": false,
    "ru": []
   },

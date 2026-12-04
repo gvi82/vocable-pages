@@ -1,0 +1,264 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "proceed",
+  "key": "proceed",
+  "created": "2026-12-04T21:19:49.3561088+02:00",
+  "updated": "2026-12-04T21:19:49.3561088+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 1897,
+    "cache_read": 3333,
+    "output": 4366,
+    "cost_usd": 0.1031706
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 1897,
+    "cache_read": 3333,
+    "output": 4366,
+    "cost_usd": 0.1031706
+  },
+  "entry": {
+    "word": "proceed",
+    "lang": "en",
+    "translation": "продолжать; приступать; проходить (куда-то)",
+    "parts_of_speech": [
+      "глагол"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/prəˈsiːd/",
+        "note": "глагол"
+      },
+      {
+        "variant": "US",
+        "ipa": "/prəˈsiːd/",
+        "note": "глагол; также встречается /proʊˈsiːd/"
+      },
+      {
+        "variant": "UK",
+        "ipa": "/ˈprəʊsiːdz/",
+        "note": "существительное proceeds (выручка): ударение на первый слог"
+      },
+      {
+        "variant": "US",
+        "ipa": "/ˈproʊsiːdz/",
+        "note": "существительное proceeds (выручка): ударение на первый слог"
+      }
+    ],
+    "cefr": "B2",
+    "frequency": {
+      "label": "high",
+      "rank_approx": 3000,
+      "domains": [
+        "официальная речь",
+        "новости",
+        "академические тексты",
+        "IT-интерфейсы",
+        "юриспруденция"
+      ],
+      "note": "В разговоре чаще говорят continue или go ahead, proceed звучит официальнее."
+    },
+    "forms": {
+      "title": "Формы глагола",
+      "items": [
+        {
+          "label": "Infinitive",
+          "value": "proceed"
+        },
+        {
+          "label": "Past Simple",
+          "value": "proceeded"
+        },
+        {
+          "label": "Past Participle",
+          "value": "proceeded"
+        },
+        {
+          "label": "-ing форма",
+          "value": "proceeding"
+        }
+      ],
+      "type": "правильный",
+      "notes": [
+        "Пишется на -ceed (proceed, exceed, succeed), а родственные precede, recede, concede пишутся на -cede. Частая ошибка: «procede».",
+        "В родственном procedure одна e: proceed → procedure."
+      ]
+    },
+    "meanings": [
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B2",
+        "translation": "продолжать; переходить (к чему-то), приступать",
+        "explanation": "Продолжать начатое или переходить к следующему шагу. В IT это стандартный вопрос перед необратимым действием: «Do you want to proceed?», то есть «Продолжить?».",
+        "style": "формальное, нейтрально-деловое",
+        "examples": [
+          {
+            "text": "This will delete all files. Do you want to proceed?",
+            "translation": "Это удалит все файлы. Продолжить?"
+          },
+          {
+            "text": "Let's proceed with the deployment.",
+            "translation": "Давайте приступим к деплою."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "continue",
+            "cefr": "A2",
+            "note": "продолжать, нейтрально",
+            "example": {
+              "text": "This will delete all files. Do you want to continue?",
+              "translation": "Это удалит все файлы. Продолжить?"
+            }
+          },
+          {
+            "word": "go ahead",
+            "cefr": "B1",
+            "note": "разговорное «давай, действуй»",
+            "example": {
+              "text": "Let's go ahead with the deployment.",
+              "translation": "Давайте займёмся деплоем."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "затем (сделать что-то), приняться (делать)",
+        "explanation": "Конструкция proceed to do something: сделать что-то следующим, после другого действия. Часто с оттенком удивления или иронии, когда кто-то взял и сделал неожиданное.",
+        "style": "книжное, часто ироничное",
+        "examples": [
+          {
+            "text": "He sat down and proceeded to eat my lunch.",
+            "translation": "Он сел и принялся есть мой обед."
+          },
+          {
+            "text": "She then proceeded to explain the whole plan.",
+            "translation": "Затем она стала объяснять весь план."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "then",
+            "cefr": "A1",
+            "note": "просто «потом, затем» плюс глагол",
+            "example": {
+              "text": "He sat down and then ate my lunch.",
+              "translation": "Он сел, а потом съел мой обед."
+            }
+          },
+          {
+            "word": "start",
+            "cefr": "A1",
+            "note": "«начать делать»",
+            "example": {
+              "text": "He sat down and started to eat my lunch.",
+              "translation": "Он сел и начал есть мой обед."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "проходить, направляться (куда-то)",
+        "explanation": "Двигаться в определённом направлении. Типично для объявлений в аэропортах, на вокзалах и для официальных инструкций.",
+        "style": "формальное",
+        "examples": [
+          {
+            "text": "Passengers should proceed to gate 12.",
+            "translation": "Пассажирам следует пройти к выходу 12."
+          },
+          {
+            "text": "Please proceed to checkout.",
+            "translation": "Пожалуйста, перейдите к оформлению заказа."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "go",
+            "cefr": "A1",
+            "note": "идти, пройти",
+            "example": {
+              "text": "Passengers should go to gate 12.",
+              "translation": "Пассажирам нужно пройти к выходу 12."
+            }
+          }
+        ]
+      }
+    ],
+    "other_meanings": [
+      {
+        "part_of_speech": "существительное (proceeds, мн. ч.)",
+        "cefr": "C1",
+        "translation": "выручка, доход",
+        "note": "деньги от продажи или мероприятия: the proceeds of the sale"
+      },
+      {
+        "part_of_speech": "глагол (proceed from)",
+        "cefr": "C2",
+        "translation": "исходить, проистекать",
+        "note": "книжное: возникать из чего-то"
+      },
+      {
+        "part_of_speech": "глагол (proceed against)",
+        "cefr": "C2",
+        "translation": "возбудить дело против",
+        "note": "юриспруденция"
+      }
+    ],
+    "grammar": [
+      "Непереходный глагол: нельзя сказать «proceed the plan», только proceed with the plan.",
+      "proceed with something: продолжать что-то или приступать к чему-то (proceed with the merge).",
+      "proceed to do something: затем сделать что-то (he proceeded to laugh).",
+      "proceed to + место: пройти куда-то (proceed to the exit).",
+      "proceeds (выручка) употребляется только во множественном числе: The proceeds go to charity.",
+      "proceedings (мн. ч.): судебное разбирательство; также сборник трудов конференции."
+    ],
+    "collocations": [
+      {
+        "text": "Do you want to proceed?",
+        "translation": "Продолжить?",
+        "note": "типичный вопрос в CLI и диалоговых окнах"
+      },
+      {
+        "text": "proceed with caution",
+        "translation": "действовать осторожно"
+      },
+      {
+        "text": "decide how to proceed",
+        "translation": "решить, как действовать дальше"
+      },
+      {
+        "text": "proceed to checkout",
+        "translation": "перейти к оформлению заказа",
+        "note": "кнопка в интернет-магазинах"
+      },
+      {
+        "text": "legal proceedings",
+        "translation": "судебное разбирательство"
+      },
+      {
+        "text": "the proceeds of the sale",
+        "translation": "выручка от продажи"
+      }
+    ],
+    "etymology": {
+      "source_language": "латынь (через старофранцузский)",
+      "source_word": "procedere",
+      "literal": "идти вперёд (pro- «вперёд» + cedere «идти»)",
+      "century": "примерно 14 век",
+      "explanation": "Через старофранцузское proceder. От того же корня process, procedure и procession: всё это про «движение вперёд»."
+    },
+    "mnemonics": [
+      "process (B1) → proceed: процесс идёт вперёд, а proceed значит «идти дальше, продолжать». Ещё один родственник — procedure (процедура): порядок шагов, по которому продвигаются.",
+      "«Про-СИД»: ленивец Сид из «Ледникового периода» не хочет вставать, а все кричат ему: «Proceed!», то есть «Иди дальше!».",
+      "«Прэ-сииид»: терминал спрашивает «Proceed?», а ты сидишь перед ним и боишься нажать y, ведь удалится вся база."
+    ]
+  }
+}
