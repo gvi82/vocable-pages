@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T19:19:49Z",
+ "generated": "2026-12-04T19:28:52Z",
  "languages": [
   {
    "code": "en",
@@ -13,6 +13,17 @@
   }
  ],
  "words": [
+  {
+   "lang": "en",
+   "slug": "admit",
+   "word": "admit",
+   "translation": "признавать; впускать; принимать",
+   "cefr": "B1",
+   "created": "2026-12-04T19:28:52Z",
+   "updated": "2026-12-04T19:28:52Z",
+   "image": false,
+   "ru": []
+  },
   {
    "lang": "en",
    "slug": "beside",

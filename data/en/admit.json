@@ -1,0 +1,242 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "admit",
+  "key": "admit",
+  "created": "2026-12-04T21:28:52.6523864+02:00",
+  "updated": "2026-12-04T21:28:52.6523864+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 1895,
+    "cache_read": 3333,
+    "output": 3595,
+    "cost_usd": 0.0877346
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 1895,
+    "cache_read": 3333,
+    "output": 3595,
+    "cost_usd": 0.0877346
+  },
+  "entry": {
+    "word": "admit",
+    "lang": "en",
+    "translation": "признавать; впускать; принимать",
+    "parts_of_speech": [
+      "глагол"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/ədˈmɪt/"
+      },
+      {
+        "variant": "US",
+        "ipa": "/ədˈmɪt/",
+        "note": "иногда также /ædˈmɪt/"
+      }
+    ],
+    "cefr": "B1",
+    "frequency": {
+      "label": "high",
+      "rank_approx": 2000,
+      "domains": [
+        "разговор",
+        "новости",
+        "право",
+        "медицина",
+        "образование"
+      ],
+      "note": "Чаще всего употребляется в значении «признавать»"
+    },
+    "forms": {
+      "title": "Формы глагола",
+      "items": [
+        {
+          "label": "Infinitive",
+          "value": "admit"
+        },
+        {
+          "label": "Past Simple",
+          "value": "admitted"
+        },
+        {
+          "label": "Past Participle",
+          "value": "admitted"
+        },
+        {
+          "label": "-ing форма",
+          "value": "admitting"
+        }
+      ],
+      "type": "правильный",
+      "notes": [
+        "Конечная t удваивается, потому что ударение на последнем слоге: admit → admitted, admitting. Так и в британском, и в американском написании"
+      ]
+    },
+    "meanings": [
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B1",
+        "translation": "признавать, признаваться",
+        "explanation": "Говорят, когда человек соглашается, что что-то правда, обычно неохотно: признаёт ошибку, вину или неприятный факт.",
+        "examples": [
+          {
+            "text": "I admit I was wrong.",
+            "translation": "Признаю, я был неправ."
+          },
+          {
+            "text": "He admitted stealing the money.",
+            "translation": "Он признался, что украл деньги."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "say",
+            "cefr": "A1",
+            "note": "нейтрально, без оттенка неохотного признания",
+            "example": {
+              "text": "I say I was wrong.",
+              "translation": "Я говорю, что был неправ."
+            }
+          },
+          {
+            "word": "agree",
+            "cefr": "A2",
+            "note": "соглашаться, что что-то правда",
+            "example": {
+              "text": "I agree I was wrong.",
+              "translation": "Согласен, я был неправ."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B2",
+        "translation": "впускать, пропускать",
+        "explanation": "Разрешить кому-то войти в здание, зал или на мероприятие. Часто встречается на билетах и табличках.",
+        "style": "скорее формальное",
+        "examples": [
+          {
+            "text": "This ticket admits one person.",
+            "translation": "Этот билет на одного человека."
+          },
+          {
+            "text": "Children under 12 are not admitted.",
+            "translation": "Детей до 12 лет не пускают."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "let in",
+            "cefr": "A2",
+            "note": "разговорный вариант",
+            "example": {
+              "text": "Children under 12 are not let in.",
+              "translation": "Детей до 12 лет не пускают."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B2",
+        "translation": "принимать (в учебное заведение, организацию); госпитализировать",
+        "explanation": "Принять человека в университет, школу или клуб. В пассиве be admitted to hospital значит «попасть в больницу, быть госпитализированным».",
+        "examples": [
+          {
+            "text": "She was admitted to Oxford last year.",
+            "translation": "В прошлом году её приняли в Оксфорд."
+          },
+          {
+            "text": "He was admitted to hospital with chest pains.",
+            "translation": "Его госпитализировали с болями в груди."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "accept",
+            "cefr": "B1",
+            "note": "про учёбу и организации",
+            "example": {
+              "text": "She was accepted to Oxford last year.",
+              "translation": "В прошлом году её приняли в Оксфорд."
+            }
+          },
+          {
+            "word": "take to hospital",
+            "cefr": "A2",
+            "note": "про больницу",
+            "example": {
+              "text": "He was taken to hospital with chest pains.",
+              "translation": "Его отвезли в больницу с болями в груди."
+            }
+          }
+        ]
+      }
+    ],
+    "other_meanings": [
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C2",
+        "translation": "допускать, оставлять место для (admit of)",
+        "note": "книжное: the rule admits of no exceptions — правило не допускает исключений"
+      }
+    ],
+    "grammar": [
+      "admit + -ing или having + V3: He admitted taking / having taken the money. Конструкция admit to do неправильна",
+      "admit + that: I admit that it was a mistake",
+      "admit to + существительное или -ing: признаваться в чём-то, часто о преступлении: He admitted to the murder; she admitted to cheating",
+      "admit somebody to/into: впускать или принимать куда-то; часто в пассиве: be admitted to university",
+      "be admitted to hospital (UK), be admitted to the hospital (US)",
+      "Безличный пассив: It is generally admitted that… — Принято признавать, что…"
+    ],
+    "collocations": [
+      {
+        "text": "I have to admit / I must admit",
+        "translation": "надо признать, должен признаться",
+        "note": "очень частая вводная фраза"
+      },
+      {
+        "text": "admit a mistake",
+        "translation": "признать ошибку"
+      },
+      {
+        "text": "admit defeat",
+        "translation": "признать поражение, сдаться"
+      },
+      {
+        "text": "admit guilt",
+        "translation": "признать вину"
+      },
+      {
+        "text": "freely admit",
+        "translation": "открыто признавать"
+      },
+      {
+        "text": "Admit it!",
+        "translation": "Признай(ся)!",
+        "note": "разговорное"
+      },
+      {
+        "text": "be admitted to hospital",
+        "translation": "попасть в больницу, быть госпитализированным"
+      }
+    ],
+    "etymology": {
+      "source_language": "латынь",
+      "source_word": "admittere",
+      "literal": "пускать к себе, допускать (ad- «к» + mittere «посылать, пускать»)",
+      "century": "примерно конец 14 – начало 15 века",
+      "explanation": "Исходный смысл — «впустить». Отсюда «принять в учреждение», а затем и «допустить мысль, признать». Корень mit/miss «посылать» есть также в commit, submit, emit, transmit, permit, mission."
+    },
+    "mnemonics": [
+      "Родня commit: в git ты «отправляешь» (commit) изменения, а admit — «пускаешь к себе». Впустить правду в голову и значит признать её. Тот же корень mittere «посылать, пускать».",
+      "admit → «ад-мит(инг)»: на митинге в аду грешник выходит к микрофону и признаётся: «I admit, это я сломал прод в пятницу».",
+      "admit → «ад, мит»: охранник у ворот ада проверяет билет, где написано «admits one», и впускает одного."
+    ]
+  }
+}
