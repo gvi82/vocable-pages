@@ -1,0 +1,241 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "embrace",
+  "key": "embrace",
+  "created": "2026-12-04T21:16:21.7542908+02:00",
+  "updated": "2026-12-04T21:16:21.7542908+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 5230,
+    "output": 3621,
+    "cost_usd": 0.114268
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 5230,
+    "output": 3621,
+    "cost_usd": 0.114268
+  },
+  "entry": {
+    "word": "embrace",
+    "lang": "en",
+    "translation": "принимать (идею, перемены); обнимать; объятие",
+    "parts_of_speech": [
+      "глагол",
+      "существительное"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/ɪmˈbreɪs/"
+      },
+      {
+        "variant": "US",
+        "ipa": "/ɪmˈbreɪs/",
+        "note": "также встречается /emˈbreɪs/"
+      }
+    ],
+    "cefr": "C1",
+    "frequency": {
+      "label": "medium",
+      "rank_approx": 6000,
+      "domains": [
+        "новости",
+        "деловая речь",
+        "литература",
+        "IT",
+        "публицистика"
+      ],
+      "note": "в значении «принимать идею, перемены» встречается чаще, чем в значении «обнимать»"
+    },
+    "forms": {
+      "title": "Формы глагола",
+      "items": [
+        {
+          "label": "Infinitive",
+          "value": "embrace"
+        },
+        {
+          "label": "Past Simple",
+          "value": "embraced"
+        },
+        {
+          "label": "Past Participle",
+          "value": "embraced"
+        },
+        {
+          "label": "-ing форма",
+          "value": "embracing"
+        }
+      ],
+      "type": "правильный",
+      "notes": [
+        "Немая e на конце выпадает перед -ing: embrace → embracing",
+        "В Past добавляется только -d: embraced"
+      ]
+    },
+    "meanings": [
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "принимать (с готовностью), охотно поддерживать",
+        "explanation": "Охотно принять новую идею, технологию, перемены или возможность и сделать её своей. Самое частое значение в современных текстах.",
+        "examples": [
+          {
+            "text": "Our team quickly embraced TypeScript.",
+            "translation": "Наша команда быстро перешла на TypeScript."
+          },
+          {
+            "text": "You need to embrace change, not fight it.",
+            "translation": "Перемены нужно принимать, а не бороться с ними."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "accept",
+            "cefr": "A2",
+            "note": "нейтрально, без оттенка энтузиазма",
+            "example": {
+              "text": "Our team quickly accepted TypeScript.",
+              "translation": "Наша команда быстро приняла TypeScript."
+            }
+          },
+          {
+            "word": "welcome",
+            "cefr": "B1",
+            "note": "с радостью принять",
+            "example": {
+              "text": "You need to welcome change, not fight it.",
+              "translation": "Перемены нужно встречать с радостью, а не бороться с ними."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "обнимать(ся)",
+        "explanation": "Обнять кого-то, обычно тепло и крепко. Звучит торжественнее, чем hug. Часто встречается в книгах и новостях.",
+        "style": "книжное, нейтрально-формальное",
+        "examples": [
+          {
+            "text": "She embraced her son at the airport.",
+            "translation": "Она обняла сына в аэропорту."
+          },
+          {
+            "text": "The two leaders embraced.",
+            "translation": "Два лидера обнялись."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "hug",
+            "cefr": "B1",
+            "note": "разговорное, самое частое",
+            "example": {
+              "text": "She hugged her son at the airport.",
+              "translation": "Она обняла сына в аэропорту."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C2",
+        "translation": "включать, охватывать",
+        "explanation": "Включать в себя ряд вещей, идей или областей.",
+        "style": "формальное",
+        "examples": [
+          {
+            "text": "The course embraces both theory and practice.",
+            "translation": "Курс охватывает и теорию, и практику."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "include",
+            "cefr": "A2",
+            "example": {
+              "text": "The course includes both theory and practice.",
+              "translation": "Курс включает и теорию, и практику."
+            }
+          },
+          {
+            "word": "cover",
+            "cefr": "B1",
+            "example": {
+              "text": "The course covers both theory and practice.",
+              "translation": "Курс охватывает и теорию, и практику."
+            }
+          }
+        ]
+      }
+    ],
+    "other_meanings": [
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C1",
+        "translation": "объятие",
+        "note": "a warm embrace — тёплое объятие"
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C2",
+        "translation": "принятие, поддержка (идеи, курса)",
+        "note": "формально: the embrace of new technology"
+      }
+    ],
+    "grammar": [
+      "В значении «принимать» глагол переходный, дополнение идёт без предлога: embrace an idea, embrace AI (не embrace to)",
+      "В значении «обниматься» может быть без дополнения: They embraced. Обнять друг друга — embrace each other",
+      "Существительное исчисляемое: in an embrace, in somebody's embrace",
+      "Часто употребляется с наречиями: fully, warmly, wholeheartedly, eagerly embrace"
+    ],
+    "collocations": [
+      {
+        "text": "embrace change",
+        "translation": "принимать перемены",
+        "note": "известно программистам по книге Кента Бека «Extreme Programming Explained: Embrace Change»"
+      },
+      {
+        "text": "embrace the opportunity",
+        "translation": "воспользоваться возможностью"
+      },
+      {
+        "text": "embrace new technology",
+        "translation": "осваивать новые технологии"
+      },
+      {
+        "text": "fully embrace",
+        "translation": "полностью принять, всецело поддержать"
+      },
+      {
+        "text": "embrace diversity",
+        "translation": "принимать разнообразие",
+        "note": "частое выражение в корпоративных текстах"
+      },
+      {
+        "text": "a warm embrace",
+        "translation": "тёплое объятие"
+      },
+      {
+        "text": "in each other's embrace",
+        "translation": "в объятиях друг друга"
+      }
+    ],
+    "etymology": {
+      "source_language": "старофранцузский",
+      "source_word": "embracer",
+      "literal": "заключить в руки",
+      "century": "примерно 14 век",
+      "explanation": "Состоит из en- «в» и brace «две руки», от латинского bracchium «рука». От того же корня происходит bracelet (браслет): браслет «обнимает» руку."
+    },
+    "mnemonics": [
+      "em-BRACE ≈ «браслет» (тот же латинский корень «рука»): браслет обнимает запястье, а ты обнимаешь человека",
+      "«им-БРЕЙС» ≈ «брасс»: пловец брассом широко раскидывает руки и будто обнимает весь бассейн",
+      "Для программиста: «Embrace Change» Кента Бека. Не воюй с изменением требований, обними его, как старого друга"
+    ]
+  }
+}

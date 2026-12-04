@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T20:02:45Z",
+ "generated": "2026-12-04T19:16:22Z",
  "languages": [
   {
    "code": "en",
@@ -145,6 +145,17 @@
    "cefr": "B2",
    "created": "2026-12-01T21:26:19Z",
    "updated": "2026-12-01T21:26:19Z",
+   "image": false,
+   "ru": []
+  },
+  {
+   "lang": "en",
+   "slug": "embrace",
+   "word": "embrace",
+   "translation": "принимать (идею, перемены); обнимать; объятие",
+   "cefr": "C1",
+   "created": "2026-12-04T19:16:21Z",
+   "updated": "2026-12-04T19:16:21Z",
    "image": false,
    "ru": []
   },
