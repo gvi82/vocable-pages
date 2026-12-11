@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T19:28:52Z",
+ "generated": "2026-12-11T21:17:43Z",
  "languages": [
   {
    "code": "en",
@@ -21,6 +21,17 @@
    "cefr": "B1",
    "created": "2026-12-04T19:28:52Z",
    "updated": "2026-12-04T19:28:52Z",
+   "image": false,
+   "ru": []
+  },
+  {
+   "lang": "en",
+   "slug": "alongside",
+   "word": "alongside",
+   "translation": "рядом с; вместе с; наряду с",
+   "cefr": "B2",
+   "created": "2026-12-11T21:17:43Z",
+   "updated": "2026-12-11T21:17:43Z",
    "image": false,
    "ru": []
   },

@@ -1,0 +1,217 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "alongside",
+  "key": "alongside",
+  "created": "2026-12-11T23:17:43.6437457+02:00",
+  "updated": "2026-12-11T23:17:43.6437457+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 5229,
+    "output": 4022,
+    "cost_usd": 0.12228
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 5229,
+    "output": 4022,
+    "cost_usd": 0.12228
+  },
+  "entry": {
+    "word": "alongside",
+    "lang": "en",
+    "translation": "рядом с; вместе с; наряду с",
+    "parts_of_speech": [
+      "предлог",
+      "наречие"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/əˌlɒŋˈsaɪd/",
+        "note": "основное ударение на последнем слоге; во фразе может смещаться на long"
+      },
+      {
+        "variant": "US",
+        "ipa": "/əˌlɔːŋˈsaɪd/",
+        "note": "также /əˌlɑːŋˈsaɪd/"
+      }
+    ],
+    "cefr": "B2",
+    "frequency": {
+      "label": "high",
+      "rank_approx": 3000,
+      "domains": [
+        "новости",
+        "деловые тексты",
+        "техническая документация",
+        "письменная речь"
+      ],
+      "note": "в письменной речи заметно чаще, чем в разговоре; в разговоре чаще говорят next to или with"
+    },
+    "meanings": [
+      {
+        "part_of_speech": "предлог, наречие",
+        "cefr": "B2",
+        "translation": "рядом с, вдоль, бок о бок",
+        "explanation": "О физическом положении: один предмет находится или движется рядом с другим, сбоку, параллельно ему.",
+        "examples": [
+          {
+            "text": "A car stopped alongside us.",
+            "translation": "Рядом с нами остановилась машина."
+          },
+          {
+            "text": "There is a path alongside the river.",
+            "translation": "Вдоль реки идёт тропинка."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "next to",
+            "cefr": "A1",
+            "note": "о положении, без оттенка движения вдоль",
+            "example": {
+              "text": "A car stopped next to us.",
+              "translation": "Рядом с нами остановилась машина."
+            }
+          },
+          {
+            "word": "beside",
+            "cefr": "A2",
+            "note": "чуть книжнее, чем next to",
+            "example": {
+              "text": "There is a path beside the river.",
+              "translation": "Вдоль реки идёт тропинка."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "предлог",
+        "cefr": "B2",
+        "translation": "вместе с, бок о бок с",
+        "explanation": "О совместной работе или действии: люди или системы работают вместе, параллельно, на равных. В IT так говорят о версиях и сервисах, которые работают одновременно, не мешая друг другу (side-by-side).",
+        "examples": [
+          {
+            "text": "I worked alongside senior developers on this project.",
+            "translation": "Я работал над этим проектом вместе со старшими разработчиками."
+          },
+          {
+            "text": "You can install Python 3 alongside Python 2.",
+            "translation": "Python 3 можно установить параллельно с Python 2."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "with",
+            "cefr": "A1",
+            "note": "самый простой и нейтральный вариант",
+            "example": {
+              "text": "I worked with senior developers on this project.",
+              "translation": "Я работал над этим проектом со старшими разработчиками."
+            }
+          },
+          {
+            "word": "together with",
+            "cefr": "A2",
+            "note": "подчёркивает совместность",
+            "example": {
+              "text": "I worked together with senior developers on this project.",
+              "translation": "Я работал над этим проектом вместе со старшими разработчиками."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "предлог",
+        "cefr": "B2",
+        "translation": "наряду с, одновременно с, в дополнение к",
+        "explanation": "Когда одно существует или происходит одновременно с другим или в дополнение к нему.",
+        "examples": [
+          {
+            "text": "Alongside his job, he studied at night.",
+            "translation": "Наряду с работой он учился по вечерам."
+          },
+          {
+            "text": "The new API will exist alongside the old one.",
+            "translation": "Новый API будет существовать наряду со старым."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "as well as",
+            "cefr": "B1",
+            "note": "«а также, помимо»",
+            "example": {
+              "text": "As well as his job, he studied at night.",
+              "translation": "Помимо работы, он учился по вечерам."
+            }
+          },
+          {
+            "word": "together with",
+            "cefr": "A2",
+            "example": {
+              "text": "The new API will exist together with the old one.",
+              "translation": "Новый API будет существовать вместе со старым."
+            }
+          }
+        ]
+      }
+    ],
+    "other_meanings": [
+      {
+        "part_of_speech": "наречие",
+        "cefr": "C1",
+        "translation": "у борта, у причала, борт к борту",
+        "note": "морской термин: судно подходит к другому судну или к пристани"
+      }
+    ],
+    "grammar": [
+      "Как предлог ставится прямо перед существительным или местоимением, без of: alongside him, alongside the road.",
+      "Вариант alongside of встречается в разговорном американском английском, но в нейтральном и письменном стиле лучше без of.",
+      "Как наречие обычно стоит в конце фразы, без дополнения: A boat pulled up alongside. — К борту подошла лодка.",
+      "После предлога местоимение стоит в объектном падеже: alongside me, alongside them (не I, they)."
+    ],
+    "collocations": [
+      {
+        "text": "work alongside somebody",
+        "translation": "работать вместе с кем-то, бок о бок"
+      },
+      {
+        "text": "run alongside",
+        "translation": "работать параллельно",
+        "note": "о системах, процессах, версиях ПО: The new service runs alongside the legacy one."
+      },
+      {
+        "text": "exist / coexist alongside",
+        "translation": "существовать наряду с, сосуществовать"
+      },
+      {
+        "text": "fight alongside somebody",
+        "translation": "сражаться плечом к плечу с кем-то"
+      },
+      {
+        "text": "alongside each other",
+        "translation": "рядом друг с другом, бок о бок"
+      },
+      {
+        "text": "come / pull up alongside",
+        "translation": "подъехать, подойти вплотную сбоку",
+        "note": "о машинах и судах"
+      }
+    ],
+    "etymology": {
+      "source_language": "английский",
+      "source_word": "along + side",
+      "literal": "вдоль борта, вдоль стороны",
+      "century": "примерно 18 век",
+      "explanation": "Сначала морское выражение along the side (of a ship) — «вдоль борта». Потом слилось в одно слово и стало употребляться в общем смысле «рядом» и «вместе с»."
+    },
+    "mnemonics": [
+      "alongside ← along (A2) + side (A2): «вдоль» + «бок, сторона» → вдоль бока, бок о бок.",
+      "Как side-by-side diff в Git: старая и новая версия файла стоят alongside each other — рядом, бок о бок.",
+      "«…лонг-САЙД» — «сайдинг»: два одинаковых дома, обшитых сайдингом, стоят вплотную бок о бок, сайдинг к сайдингу."
+    ]
+  }
+}
