@@ -1,0 +1,238 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "site",
+  "key": "site",
+  "created": "2026-12-11T23:32:58.2281801+02:00",
+  "updated": "2026-12-11T23:32:58.2281801+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 1895,
+    "cache_read": 3333,
+    "output": 3750,
+    "cost_usd": 0.09083459999999999
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 1895,
+    "cache_read": 3333,
+    "output": 3750,
+    "cost_usd": 0.09083459999999999
+  },
+  "entry": {
+    "word": "site",
+    "lang": "en",
+    "translation": "место; площадка; сайт",
+    "parts_of_speech": [
+      "существительное",
+      "глагол"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/saɪt/",
+        "note": "одинаково для существительного и глагола"
+      },
+      {
+        "variant": "US",
+        "ipa": "/saɪt/",
+        "note": "одинаково для существительного и глагола"
+      }
+    ],
+    "cefr": "B1",
+    "frequency": {
+      "label": "high",
+      "rank_approx": 1500,
+      "domains": [
+        "IT",
+        "новости",
+        "строительство",
+        "бизнес",
+        "туризм"
+      ],
+      "note": "Глагол встречается намного реже существительного."
+    },
+    "forms": {
+      "title": "Формы глагола",
+      "items": [
+        {
+          "label": "Infinitive",
+          "value": "site"
+        },
+        {
+          "label": "Past Simple",
+          "value": "sited"
+        },
+        {
+          "label": "Past Participle",
+          "value": "sited"
+        },
+        {
+          "label": "-ing форма",
+          "value": "siting"
+        }
+      ],
+      "type": "правильный",
+      "notes": [
+        "Немая e выпадает перед -ing: site → siting.",
+        "Глагол употребляется в основном в пассиве: be sited."
+      ]
+    },
+    "meanings": [
+      {
+        "part_of_speech": "существительное",
+        "cefr": "B1",
+        "translation": "место, участок, площадка",
+        "explanation": "Место, где что-то находится, строится или будет построено.",
+        "examples": [
+          {
+            "text": "He works on a construction site.",
+            "translation": "Он работает на стройке."
+          },
+          {
+            "text": "They found a good site for the new school.",
+            "translation": "Они нашли хорошее место для новой школы."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "place",
+            "cefr": "A1",
+            "note": "общее слово, без оттенка «участок под застройку»",
+            "example": {
+              "text": "They found a good place for the new school.",
+              "translation": "Они нашли хорошее место для новой школы."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "B1",
+        "translation": "сайт, веб-сайт",
+        "explanation": "Сокращение от website. В IT и в разговоре так говорят постоянно.",
+        "examples": [
+          {
+            "text": "Our site is down again.",
+            "translation": "Наш сайт опять лежит."
+          },
+          {
+            "text": "You can find the docs on our site.",
+            "translation": "Документацию можно найти на нашем сайте."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "website",
+            "cefr": "A2",
+            "note": "полная форма, однозначно про интернет",
+            "example": {
+              "text": "Our website is down again.",
+              "translation": "Наш сайт опять лежит."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "B2",
+        "translation": "место (события)",
+        "explanation": "Место, где что-то произошло или происходило: битва, авария, раскопки, исторические события.",
+        "examples": [
+          {
+            "text": "Police arrived at the crash site.",
+            "translation": "Полиция прибыла на место аварии."
+          },
+          {
+            "text": "This is an important historic site.",
+            "translation": "Это важное историческое место."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "place",
+            "cefr": "A1",
+            "example": {
+              "text": "Police arrived at the place of the crash.",
+              "translation": "Полиция прибыла на место аварии."
+            }
+          }
+        ]
+      }
+    ],
+    "other_meanings": [
+      {
+        "part_of_speech": "существительное",
+        "cefr": "B2",
+        "translation": "площадка, офис, завод компании",
+        "note": "бизнес: We have 3 sites in Europe — у нас 3 площадки в Европе"
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "размещать, располагать",
+        "note": "о зданиях и объектах, обычно в пассиве: be sited near the river"
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C1",
+        "translation": "место (на теле)",
+        "note": "медицина: injection site — место укола"
+      }
+    ],
+    "grammar": [
+      "Существительное исчисляемое: a site, two sites.",
+      "О сайте говорят on: on the site, on our site.",
+      "О стройке тоже on: on a building site. О месте события чаще at: at the site of the accident.",
+      "Глагол обычно в пассиве: The factory is sited near the river.",
+      "Омофоны site, sight, cite звучат одинаково /saɪt/, но значат разное: место, зрение/вид, цитировать."
+    ],
+    "collocations": [
+      {
+        "text": "construction site / building site",
+        "translation": "стройплощадка, стройка"
+      },
+      {
+        "text": "on site",
+        "translation": "на месте, на объекте",
+        "note": "работать там, где находится объект или клиент"
+      },
+      {
+        "text": "on-site / off-site",
+        "translation": "очный, в офисе / вне офиса, удалённый",
+        "note": "on-site job — работа в офисе, off-site backup — резервная копия в другом месте"
+      },
+      {
+        "text": "World Heritage Site",
+        "translation": "объект Всемирного наследия ЮНЕСКО"
+      },
+      {
+        "text": "site map",
+        "translation": "карта сайта"
+      },
+      {
+        "text": "campsite",
+        "translation": "кемпинг, место для палаток"
+      }
+    ],
+    "false_friends": [
+      {
+        "word": "site",
+        "looks_like": "сайт",
+        "explanation": "Русское «сайт» значит только веб-сайт. Английское site чаще значит просто «место, участок»: construction site — это стройка, а не сайт строительной компании."
+      }
+    ],
+    "etymology": {
+      "source_language": "латынь (через англо-нормандский французский)",
+      "source_word": "situs",
+      "literal": "положение, расположение, место",
+      "century": "примерно 14 век",
+      "explanation": "Латинское situs перешло во французский как site, оттуда в английский. От того же корня situation (ситуация, положение). Значение «веб-сайт» появилось в 1990-х."
+    },
+    "mnemonics": [
+      "«Сайт» = site: программисты в оранжевых касках на стройке (construction site) кладут сайт из кирпичей-div'ов. Сайт тоже «строят», поэтому site — это прежде всего строительная площадка.",
+      "site ↔ situation: оба слова про «положение, расположение». Site — место, где что-то расположено."
+    ]
+  }
+}

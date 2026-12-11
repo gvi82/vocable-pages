@@ -132,7 +132,7 @@ section {
 .word-link .tr { color: var(--muted); }
 /* Строка со скрытым переводом (собирает app.js): слово — ссылка, перевод открывается по клику */
 .word-row { display: flex; align-items: baseline; }
-.word-row .word-link { flex: 0 1 auto; padding-right: 12px; }
+.word-row .word-link { flex: 0 0 auto; padding-right: 12px; white-space: nowrap; overflow-wrap: normal; }
 .reveal {
   flex: 1 1 auto;
   min-width: 0;
