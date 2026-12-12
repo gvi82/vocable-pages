@@ -1,0 +1,236 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "recur",
+  "key": "recur",
+  "created": "2026-12-12T17:22:58.3815838+02:00",
+  "updated": "2026-12-12T17:22:58.3815838+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 5229,
+    "output": 4209,
+    "cost_usd": 0.12602
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 5229,
+    "output": 4209,
+    "cost_usd": 0.12602
+  },
+  "entry": {
+    "word": "recur",
+    "lang": "en",
+    "translation": "повторяться; возвращаться (снова происходить)",
+    "parts_of_speech": [
+      "глагол"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/rɪˈkɜː/"
+      },
+      {
+        "variant": "US",
+        "ipa": "/rɪˈkɜːr/"
+      }
+    ],
+    "cefr": "C1",
+    "frequency": {
+      "label": "medium",
+      "domains": [
+        "медицина",
+        "наука",
+        "IT",
+        "новости",
+        "деловые тексты"
+      ],
+      "note": "Форма recurring (recurring payment, recurring event) встречается чаще самого глагола"
+    },
+    "forms": {
+      "title": "Формы глагола",
+      "items": [
+        {
+          "label": "Infinitive",
+          "value": "recur"
+        },
+        {
+          "label": "Past Simple",
+          "value": "recurred"
+        },
+        {
+          "label": "Past Participle",
+          "value": "recurred"
+        },
+        {
+          "label": "-ing форма",
+          "value": "recurring"
+        },
+        {
+          "label": "3-е лицо ед. ч.",
+          "value": "recurs"
+        }
+      ],
+      "type": "правильный",
+      "notes": [
+        "Ударение на последнем слоге, поэтому r удваивается: recurred, recurring (как occur → occurred)",
+        "В recurs удвоения нет: recurs"
+      ]
+    },
+    "meanings": [
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "повторяться, случаться снова",
+        "explanation": "Когда что-то, обычно неприятное (проблема, ошибка, ситуация), происходит ещё раз после того, как уже было. Часто про баги, которые «вернулись».",
+        "style": "нейтрально-формальное",
+        "examples": [
+          {
+            "text": "The bug recurs after every restart.",
+            "translation": "Баг повторяется после каждого перезапуска."
+          },
+          {
+            "text": "We must make sure this mistake never recurs.",
+            "translation": "Нужно сделать так, чтобы эта ошибка больше не повторилась."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "happen again",
+            "cefr": "A2",
+            "note": "самый простой и частый вариант",
+            "example": {
+              "text": "The bug happens again after every restart.",
+              "translation": "Баг повторяется после каждого перезапуска."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "регулярно повторяться (по расписанию)",
+        "explanation": "Про события, платежи и задачи, которые происходят через равные промежутки времени. В IT очень частое прилагательное recurring: recurring jobs (задачи по расписанию, как cron), recurring billing (регулярное списание по подписке), recurring events в календаре.",
+        "examples": [
+          {
+            "text": "The meeting recurs every Monday at 10.",
+            "translation": "Встреча повторяется каждый понедельник в 10."
+          },
+          {
+            "text": "Set up a recurring payment for the server.",
+            "translation": "Настрой регулярный платёж за сервер."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "happen every…",
+            "cefr": "A2",
+            "note": "вместо recur просто назвать период",
+            "example": {
+              "text": "The meeting happens every Monday at 10.",
+              "translation": "Встреча проходит каждый понедельник в 10."
+            }
+          },
+          {
+            "word": "regular",
+            "cefr": "A2",
+            "note": "вместо прилагательного recurring",
+            "example": {
+              "text": "Set up a regular payment for the server.",
+              "translation": "Настрой регулярный платёж за сервер."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "возвращаться (о болезни, боли, симптомах)",
+        "explanation": "Медицинский контекст: болезнь или симптом появляется снова после лечения или перерыва. Отсюда recurrence — рецидив.",
+        "style": "медицинское, формальное",
+        "examples": [
+          {
+            "text": "The pain may recur if you stop the treatment.",
+            "translation": "Боль может вернуться, если прекратить лечение."
+          },
+          {
+            "text": "The cancer recurred two years later.",
+            "translation": "Рак вернулся через 2 года."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "come back",
+            "cefr": "A2",
+            "example": {
+              "text": "The pain may come back if you stop the treatment.",
+              "translation": "Боль может вернуться, если прекратить лечение."
+            }
+          }
+        ]
+      }
+    ],
+    "other_meanings": [
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C2",
+        "translation": "снова приходить на ум; возвращаться (к теме)",
+        "note": "книжное: The thought recurred to me; recur to a subject"
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C2",
+        "translation": "повторяться (о цифрах в периодической дроби)",
+        "note": "математика, брит.: 0.333 recurring — 0,(3)"
+      }
+    ],
+    "grammar": [
+      "Непереходный глагол: дополнения не бывает, пассива нет. Нельзя recur something; «повторить что-то» — repeat something.",
+      "Однокоренные слова: recurring и recurrent (прил. «повторяющийся»), recurrence (сущ. «повторение; рецидив»).",
+      "recur ≠ recurse: «вызывать рекурсивно» в IT — recurse. Слова родственные (recursion от того же латинского глагола), но recur значит просто «повторяться».",
+      "Часто с наречиями частоты и времени: recur frequently, recur every year, never recur."
+    ],
+    "collocations": [
+      {
+        "text": "a recurring problem / issue",
+        "translation": "повторяющаяся проблема"
+      },
+      {
+        "text": "a recurring theme",
+        "translation": "сквозная, повторяющаяся тема",
+        "note": "в книгах, фильмах, обсуждениях"
+      },
+      {
+        "text": "recurring payment / billing",
+        "translation": "регулярный платёж / регулярное списание",
+        "note": "подписки, SaaS"
+      },
+      {
+        "text": "recurring event / task / job",
+        "translation": "повторяющееся событие / задача по расписанию",
+        "note": "календари, планировщики"
+      },
+      {
+        "text": "a recurring nightmare / dream",
+        "translation": "повторяющийся кошмар / сон"
+      },
+      {
+        "text": "recurring decimal",
+        "translation": "периодическая дробь",
+        "note": "брит., математика"
+      }
+    ],
+    "etymology": {
+      "source_language": "латинский",
+      "source_word": "recurrere",
+      "literal": "бежать назад (re- «назад, снова» + currere «бежать»)",
+      "century": "примерно 15 век",
+      "explanation": "Сначала значило «возвращаться», значение «случаться снова» закрепилось позже. От того же currere: occur, current, course, а также cursor (лат. «бегун») и через французский — courier («курьер»)."
+    },
+    "mnemonics": [
+      "recur ← occur (B1): происходить → снова происходить. Тот же корень -cur, только с re- «снова».",
+      "«Ре-КУРьер»: курьер (того же латинского корня, «бегун») снова и снова прибегает с той же посылкой. Каждый раз одно и то же: проблема recurs.",
+      "Курсор (cursor, тоже «бегун»): мигает, исчезает и возвращается на то же место, раз за разом. Он recurs каждые полсекунды."
+    ]
+  }
+}

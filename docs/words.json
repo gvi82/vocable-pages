@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T21:32:58Z",
+ "generated": "2026-12-12T15:22:58Z",
  "languages": [
   {
    "code": "en",
@@ -424,6 +424,17 @@
    "cefr": "B1",
    "created": "2026-11-27T19:30:09Z",
    "updated": "2026-11-27T19:30:09Z",
+   "image": false,
+   "ru": []
+  },
+  {
+   "lang": "en",
+   "slug": "recur",
+   "word": "recur",
+   "translation": "повторяться; возвращаться (снова происходить)",
+   "cefr": "C1",
+   "created": "2026-12-12T15:22:58Z",
+   "updated": "2026-12-12T15:22:58Z",
    "image": false,
    "ru": []
   },
