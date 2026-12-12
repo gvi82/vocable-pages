@@ -1,0 +1,224 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "bitter",
+  "key": "bitter",
+  "created": "2026-12-12T17:30:22.6468871+02:00",
+  "updated": "2026-12-12T17:30:22.6468871+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 1896,
+    "cache_read": 3333,
+    "output": 3814,
+    "cost_usd": 0.0921226
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 1896,
+    "cache_read": 3333,
+    "output": 3814,
+    "cost_usd": 0.0921226
+  },
+  "entry": {
+    "word": "bitter",
+    "lang": "en",
+    "translation": "горький; озлобленный; ожесточённый",
+    "parts_of_speech": [
+      "прилагательное",
+      "существительное"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/ˈbɪtə/"
+      },
+      {
+        "variant": "US",
+        "ipa": "/ˈbɪtər/",
+        "note": "в американском tt часто звучит как быстрое мягкое «д»: «бидэр»"
+      }
+    ],
+    "cefr": "B2",
+    "frequency": {
+      "label": "medium",
+      "rank_approx": 5000,
+      "domains": [
+        "разговор",
+        "новости",
+        "художественная литература",
+        "еда и напитки"
+      ],
+      "note": "в новостях часто в сочетаниях bitter dispute, bitter battle"
+    },
+    "meanings": [
+      {
+        "part_of_speech": "прилагательное",
+        "cefr": "B1",
+        "translation": "горький (на вкус)",
+        "explanation": "О вкусе, как у кофе без сахара, тёмного шоколада, лекарства. Противоположность sweet.",
+        "examples": [
+          {
+            "text": "This coffee is too bitter for me.",
+            "translation": "Этот кофе для меня слишком горький."
+          },
+          {
+            "text": "Dark chocolate has a slightly bitter taste.",
+            "translation": "У тёмного шоколада слегка горький вкус."
+          }
+        ]
+      },
+      {
+        "part_of_speech": "прилагательное",
+        "cefr": "B2",
+        "translation": "озлобленный, обиженный, полный горечи",
+        "explanation": "О человеке, который долго злится и обижается, потому что с ним, как он считает, поступили несправедливо. Обычно с предлогом about.",
+        "examples": [
+          {
+            "text": "He is still bitter about losing his job.",
+            "translation": "Он до сих пор озлоблен из-за потери работы."
+          },
+          {
+            "text": "She felt bitter after the divorce.",
+            "translation": "После развода она чувствовала горечь и обиду."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "angry",
+            "cefr": "A1",
+            "note": "просто «злой», без оттенка долгой обиды",
+            "example": {
+              "text": "He is still angry about losing his job.",
+              "translation": "Он до сих пор злится из-за потери работы."
+            }
+          },
+          {
+            "word": "upset",
+            "cefr": "A2",
+            "note": "«расстроенный», мягче",
+            "example": {
+              "text": "She felt upset after the divorce.",
+              "translation": "После развода она была расстроена."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "прилагательное",
+        "cefr": "B2",
+        "translation": "горький, тяжёлый (об опыте, разочаровании)",
+        "explanation": "О том, что причиняет душевную боль и о чём неприятно вспоминать: bitter disappointment, bitter experience, bitter lesson.",
+        "examples": [
+          {
+            "text": "Losing the final was a bitter disappointment.",
+            "translation": "Проигрыш в финале стал горьким разочарованием."
+          },
+          {
+            "text": "I learned from bitter experience.",
+            "translation": "Я научился на горьком опыте."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "painful",
+            "cefr": "B1",
+            "note": "«болезненный»",
+            "example": {
+              "text": "Losing the final was a painful disappointment.",
+              "translation": "Проигрыш в финале стал болезненным разочарованием."
+            }
+          },
+          {
+            "word": "hard",
+            "cefr": "A1",
+            "note": "«тяжёлый», в сочетании hard lesson",
+            "example": {
+              "text": "It was a hard lesson for the whole team.",
+              "translation": "Это был тяжёлый урок для всей команды."
+            }
+          }
+        ]
+      }
+    ],
+    "other_meanings": [
+      {
+        "part_of_speech": "прилагательное",
+        "cefr": "C1",
+        "translation": "ожесточённый, непримиримый",
+        "note": "о споре, борьбе, врагах: bitter dispute, bitter enemies"
+      },
+      {
+        "part_of_speech": "прилагательное",
+        "cefr": "B2",
+        "translation": "пронизывающий, резкий (о холоде, ветре)",
+        "note": "bitter wind, bitter cold"
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C1",
+        "translation": "биттер (сорт британского пива)",
+        "note": "британское; горькое светлое пиво: a pint of bitter"
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C2",
+        "translation": "биттер, горькая настойка",
+        "note": "обычно во множественном числе bitters; для коктейлей"
+      }
+    ],
+    "grammar": [
+      "Обида на что-то: bitter about something (bitter about the decision), реже bitter at.",
+      "Сравнительная степень: bitterer / bitterest или more bitter / most bitter. Оба варианта правильные, more bitter встречается чаще.",
+      "Наречие bitterly: bitterly disappointed (горько разочарован), bitterly cold (жутко холодно).",
+      "Существительное bitterness: горечь (вкус) и горечь, озлобленность (чувство).",
+      "Существительное bitter (пиво) неисчисляемое: a pint of bitter. Но при заказе в пабе говорят и «Two bitters, please»."
+    ],
+    "collocations": [
+      {
+        "text": "to the bitter end",
+        "translation": "до самого конца, до последнего",
+        "note": "о чём-то тяжёлом, что доводят до конца несмотря ни на что"
+      },
+      {
+        "text": "a bitter pill to swallow",
+        "translation": "горькая пилюля",
+        "note": "неприятная правда или ситуация, которую приходится принять"
+      },
+      {
+        "text": "leave a bitter taste (in your mouth)",
+        "translation": "оставить горький осадок",
+        "note": "о событии, после которого остаётся неприятное чувство"
+      },
+      {
+        "text": "bitter disappointment",
+        "translation": "горькое разочарование"
+      },
+      {
+        "text": "bitter experience",
+        "translation": "горький опыт",
+        "note": "обычно learn from bitter experience"
+      },
+      {
+        "text": "bitter enemies / rivals",
+        "translation": "заклятые враги / соперники"
+      },
+      {
+        "text": "bitterly cold",
+        "translation": "ужасно холодно, лютый мороз"
+      }
+    ],
+    "etymology": {
+      "source_language": "древнеанглийский",
+      "source_word": "biter",
+      "literal": "кусающий, острый, режущий",
+      "century": "древнеанглийский период, примерно до 12 века",
+      "explanation": "Германское слово, родственное глаголу bite (кусать): горький вкус как бы «кусает» язык. Родственно немецкому bitter (горький)."
+    },
+    "mnemonics": [
+      "bitter ← bite (B1): кусать → «кусачий» вкус. Горечь кусает язык, а обида кусает изнутри.",
+      "«Биттер» — горькая настойка в баре. Бармен капает пару капель биттера в коктейль, и тот становится горьким.",
+      "bitter ≈ «битый»: человек, битый жизнью, озлоблен (bitter) и полон горького опыта."
+    ]
+  }
+}

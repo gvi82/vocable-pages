@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T15:22:58Z",
+ "generated": "2026-12-12T15:30:22Z",
  "languages": [
   {
    "code": "en",
@@ -56,6 +56,17 @@
    "updated": "2026-11-27T20:02:53Z",
    "image": false,
    "brief": true,
+   "ru": []
+  },
+  {
+   "lang": "en",
+   "slug": "bitter",
+   "word": "bitter",
+   "translation": "горький; озлобленный; ожесточённый",
+   "cefr": "B2",
+   "created": "2026-12-12T15:30:22Z",
+   "updated": "2026-12-12T15:30:22Z",
+   "image": false,
    "ru": []
   },
   {
