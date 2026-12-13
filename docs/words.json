@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T19:57:47Z",
+ "generated": "2026-12-13T20:44:34Z",
  "languages": [
   {
    "code": "en",
@@ -311,6 +311,17 @@
    "cefr": "C1",
    "created": "2026-11-29T20:38:04Z",
    "updated": "2026-11-29T20:38:04Z",
+   "image": false,
+   "ru": []
+  },
+  {
+   "lang": "en",
+   "slug": "latter",
+   "word": "latter",
+   "translation": "последний (из двух); второй из названных; поздний",
+   "cefr": "B2",
+   "created": "2026-12-13T20:44:34Z",
+   "updated": "2026-12-13T20:44:34Z",
    "image": false,
    "ru": []
   },

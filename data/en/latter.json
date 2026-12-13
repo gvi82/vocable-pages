@@ -1,0 +1,169 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "latter",
+  "key": "latter",
+  "created": "2026-12-13T22:44:34.138927+02:00",
+  "updated": "2026-12-13T22:44:34.138927+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 1870,
+    "cache_read": 3333,
+    "output": 2286,
+    "cost_usd": 0.0613546
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 1870,
+    "cache_read": 3333,
+    "output": 2286,
+    "cost_usd": 0.0613546
+  },
+  "entry": {
+    "word": "latter",
+    "lang": "en",
+    "translation": "последний (из двух); второй из названных; поздний",
+    "parts_of_speech": [
+      "прилагательное",
+      "существительное"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/ˈlætə/"
+      },
+      {
+        "variant": "US",
+        "ipa": "/ˈlætɚ/",
+        "note": "t звучит как быстрое «д»: «лэдэр»"
+      }
+    ],
+    "cefr": "B2",
+    "frequency": {
+      "label": "medium",
+      "domains": [
+        "письменная речь",
+        "новости",
+        "академические тексты",
+        "документация"
+      ],
+      "note": "в разговорной речи встречается редко, в текстах намного чаще"
+    },
+    "meanings": [
+      {
+        "part_of_speech": "существительное",
+        "cefr": "B2",
+        "translation": "последний (из двух названных); второй",
+        "explanation": "Так ссылаются на второй из двух только что упомянутых предметов или людей, чтобы не повторять название. Всегда с the. Пара к the former (первый из двух).",
+        "style": "скорее книжное, письменное",
+        "examples": [
+          {
+            "text": "We tested Python and Go. The latter was faster.",
+            "translation": "Мы протестировали Python и Go. Второй оказался быстрее."
+          },
+          {
+            "text": "You can pay now or later. Most people choose the latter.",
+            "translation": "Можно заплатить сейчас или позже. Большинство выбирает второе."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "the second one",
+            "cefr": "A2",
+            "note": "разговорный вариант",
+            "example": {
+              "text": "We tested Python and Go. The second one was faster.",
+              "translation": "Мы протестировали Python и Go. Второй оказался быстрее."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "прилагательное",
+        "cefr": "C1",
+        "translation": "поздний, последний (о части периода)",
+        "explanation": "О более поздней, завершающей части времени, процесса или жизни: the latter part of the year, his latter years. Ставится только перед существительным.",
+        "style": "формальное",
+        "examples": [
+          {
+            "text": "The release is planned for the latter half of 2027.",
+            "translation": "Релиз запланирован на вторую половину 2027 года."
+          },
+          {
+            "text": "In her latter years, she lived by the sea.",
+            "translation": "В последние годы жизни она жила у моря."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "second",
+            "cefr": "A1",
+            "note": "о половине чего-либо",
+            "example": {
+              "text": "The release is planned for the second half of 2027.",
+              "translation": "Релиз запланирован на вторую половину 2027 года."
+            }
+          },
+          {
+            "word": "last",
+            "cefr": "A1",
+            "note": "о годах, этапах",
+            "example": {
+              "text": "In her last years, she lived by the sea.",
+              "translation": "В последние годы жизни она жила у моря."
+            }
+          }
+        ]
+      }
+    ],
+    "grammar": [
+      "В значении «второй из двух» всегда с the и без существительного после: the latter (не the latter one).",
+      "Используется только когда названо ровно 2 варианта; если вариантов больше 2, говорят the last.",
+      "Как прилагательное ставится только перед существительным: the latter part (нельзя: the part is latter).",
+      "Степеней сравнения нет: latter уже исторически сравнительная форма от late.",
+      "Не путать: later (позже), latter (второй из двух), letter (письмо, буква)."
+    ],
+    "collocations": [
+      {
+        "text": "the former… the latter",
+        "translation": "первый… второй (из названных)",
+        "note": "классическая пара для сравнения двух вариантов"
+      },
+      {
+        "text": "the latter part of",
+        "translation": "конец, последняя часть (чего-либо)"
+      },
+      {
+        "text": "the latter half of",
+        "translation": "вторая половина (года, века, книги)"
+      },
+      {
+        "text": "in the latter case",
+        "translation": "во втором случае",
+        "note": "частое выражение в документации и технических текстах"
+      },
+      {
+        "text": "the latter stages",
+        "translation": "заключительные этапы"
+      },
+      {
+        "text": "Latter-day Saints",
+        "translation": "Святые последних дней (мормоны)",
+        "note": "официальное название церкви"
+      }
+    ],
+    "etymology": {
+      "source_language": "древнеанглийский",
+      "source_word": "lætra",
+      "literal": "более поздний, более медленный",
+      "century": "древнеанглийский период, до 12 века",
+      "explanation": "Это старая сравнительная степень от læt (late — поздний). Позже от late образовали новую регулярную форму later, а latter закрепилось в особом значении «второй из двух»."
+    },
+    "mnemonics": [
+      "latter ← late (A1): поздний → «более поздний» → тот, кого упомянули позже, то есть второй из двух.",
+      "«Латте»: «Будешь чай или латте?» Выбираешь latter, второй вариант, то есть латте. Latter звучит почти как «лэттэ».",
+      "Пара как в коде: former = items[0], latter = items[1]. Работает только для массива из 2 элементов."
+    ]
+  }
+}
