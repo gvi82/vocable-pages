@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T15:30:22Z",
+ "generated": "2026-12-13T19:57:47Z",
  "languages": [
   {
    "code": "en",
@@ -167,6 +167,17 @@
    "cefr": "B2",
    "created": "2026-11-29T14:21:18Z",
    "updated": "2026-11-29T14:21:18Z",
+   "image": false,
+   "ru": []
+  },
+  {
+   "lang": "en",
+   "slug": "drill",
+   "word": "drill",
+   "translation": "дрель; сверлить, бурить; учения",
+   "cefr": "B2",
+   "created": "2026-12-13T19:57:47Z",
+   "updated": "2026-12-13T19:57:47Z",
    "image": false,
    "ru": []
   },

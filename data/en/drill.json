@@ -1,0 +1,226 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "drill",
+  "key": "drill",
+  "created": "2026-12-13T21:57:47.16592+02:00",
+  "updated": "2026-12-13T21:57:47.16592+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 5203,
+    "output": 3935,
+    "cost_usd": 0.120332
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 5203,
+    "output": 3935,
+    "cost_usd": 0.120332
+  },
+  "entry": {
+    "word": "drill",
+    "lang": "en",
+    "translation": "дрель; сверлить, бурить; учения",
+    "parts_of_speech": [
+      "существительное",
+      "глагол"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/drɪl/"
+      },
+      {
+        "variant": "US",
+        "ipa": "/drɪl/"
+      }
+    ],
+    "cefr": "B2",
+    "frequency": {
+      "label": "medium",
+      "domains": [
+        "быт и ремонт",
+        "нефтегаз и стройка",
+        "армия и безопасность",
+        "аналитика данных и IT"
+      ],
+      "note": "В новостях часто в теме нефти и газа (drilling), в офисах в выражении fire drill"
+    },
+    "forms": {
+      "title": "Формы глагола",
+      "items": [
+        {
+          "label": "Infinitive",
+          "value": "drill"
+        },
+        {
+          "label": "Past Simple",
+          "value": "drilled"
+        },
+        {
+          "label": "Past Participle",
+          "value": "drilled"
+        },
+        {
+          "label": "-ing форма",
+          "value": "drilling"
+        }
+      ],
+      "type": "правильный",
+      "notes": [
+        "Двойная l сохраняется во всех формах, и в британском, и в американском написании: drilled, drilling"
+      ]
+    },
+    "meanings": [
+      {
+        "part_of_speech": "существительное",
+        "cefr": "B2",
+        "translation": "дрель; бур, буровая установка",
+        "explanation": "Инструмент или машина, которыми делают отверстия: от ручной дрели до большой буровой установки.",
+        "examples": [
+          {
+            "text": "Can I borrow your drill this weekend?",
+            "translation": "Можно взять твою дрель на выходные?"
+          },
+          {
+            "text": "He bought a new electric drill.",
+            "translation": "Он купил новую электродрель."
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B2",
+        "translation": "сверлить; бурить",
+        "explanation": "Делать отверстие дрелью или буром. Отдельно говорят о бурении скважин в поисках нефти, газа или воды: drill for oil.",
+        "examples": [
+          {
+            "text": "We need to drill a hole in the wall.",
+            "translation": "Нам нужно просверлить дырку в стене."
+          },
+          {
+            "text": "The company plans to drill for oil here.",
+            "translation": "Компания планирует бурить здесь нефтяные скважины."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "make a hole",
+            "cefr": "A2",
+            "note": "описательно, без указания инструмента",
+            "example": {
+              "text": "We need to make a hole in the wall.",
+              "translation": "Нам нужно сделать дырку в стене."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол (фразовый: drill down)",
+        "cefr": "C1",
+        "translation": "детализировать, углубляться в данные",
+        "explanation": "Термин из аналитики, BI-систем и интерфейсов: перейти от общей сводки к подробным данным, например кликнуть по столбцу графика и увидеть разбивку. Есть и существительное drill-down: «детализация».",
+        "style": "профессиональное (IT, аналитика, бизнес)",
+        "examples": [
+          {
+            "text": "Click a bar to drill down into monthly sales.",
+            "translation": "Кликните по столбцу, чтобы увидеть продажи по месяцам."
+          },
+          {
+            "text": "Let's drill down into the error logs.",
+            "translation": "Давай подробнее разберём логи ошибок."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "look more closely at",
+            "cefr": "A2",
+            "note": "без технического оттенка",
+            "example": {
+              "text": "Let's look more closely at the error logs.",
+              "translation": "Давай внимательнее посмотрим логи ошибок."
+            }
+          }
+        ]
+      }
+    ],
+    "other_meanings": [
+      {
+        "part_of_speech": "существительное",
+        "cefr": "B2",
+        "translation": "учения, тренировка на случай ЧП",
+        "note": "fire drill: пожарные учения"
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "B2",
+        "translation": "упражнение на отработку, тренировка",
+        "note": "в учёбе и спорте: grammar drills"
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "натаскивать; вбивать в голову",
+        "note": "drill sb in sth / drill sth into sb"
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C1",
+        "translation": "строевая подготовка, муштра",
+        "note": "армия"
+      }
+    ],
+    "grammar": [
+      "Глагол обычно переходный: drill a hole. Бурить в поисках чего-то: drill for oil / water.",
+      "Сверлить что-то насквозь или во что-то: drill through the wall, drill into the rock.",
+      "Вбивать знания: drill something into someone (drill the rules into the kids). Натаскивать в чём-то: drill someone in something.",
+      "IT-значение: drill down into something (drill down into the data). Существительное пишется через дефис: a drill-down.",
+      "Существительное исчисляемое: a drill, two drills, regular fire drills."
+    ],
+    "collocations": [
+      {
+        "text": "fire drill",
+        "translation": "пожарные учения"
+      },
+      {
+        "text": "drill a hole",
+        "translation": "просверлить отверстие"
+      },
+      {
+        "text": "drill for oil",
+        "translation": "бурить нефтяные скважины"
+      },
+      {
+        "text": "drill down into the data",
+        "translation": "детализировать данные",
+        "note": "аналитика, BI"
+      },
+      {
+        "text": "you know the drill",
+        "translation": "ты знаешь, как это делается; порядок тебе известен",
+        "note": "разговорное, про привычную процедуру"
+      },
+      {
+        "text": "drill bit",
+        "translation": "сверло (насадка для дрели)"
+      },
+      {
+        "text": "drill sergeant",
+        "translation": "сержант-инструктор по строевой подготовке"
+      }
+    ],
+    "etymology": {
+      "source_language": "нидерландский (средненидерландский)",
+      "source_word": "drillen",
+      "literal": "сверлить, вертеть, крутить",
+      "century": "примерно конец 16 – начало 17 века",
+      "explanation": "Военное значение «муштра» тоже пришло из нидерландского: солдат заставляли поворачиваться, то есть «вертели». Русское «дрель» восходит к тому же германскому корню."
+    },
+    "mnemonics": [
+      "Drill ≈ «дрель»: слова родственные, звучат почти одинаково. Дрель сверлит дырку в стене, а drill sergeant сверлит дырку в голове новобранца, вбивая туда правила.",
+      "Drill down: берёшь дрель и сверлишь отчёт вглубь, от годового итога до каждой строчки лога.",
+      "Fire drill: звенит пожарная тревога, все бегут на улицу, а охранник стоит с дрелью и сверлит взглядом опоздавших."
+    ]
+  }
+}
