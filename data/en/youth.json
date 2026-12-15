@@ -228,30 +228,6 @@
         "note": "часто с юмором"
       }
     ],
-    "confusables": [
-      {
-        "words": [
-          "youth",
-          "childhood"
-        ],
-        "explanation": "childhood — детство (примерно до 12–13 лет), youth — юность и молодость, то есть подростковый возраст и чуть старше."
-      },
-      {
-        "words": [
-          "youth",
-          "young people",
-          "teenager"
-        ],
-        "explanation": "young people — нейтральное «молодые люди»; youth (о человеке) — часто из новостей и с негативным оттенком; teenager — подросток 13–19 лет, без оценки."
-      },
-      {
-        "words": [
-          "young",
-          "youthful"
-        ],
-        "explanation": "young — молодой по возрасту; youthful — моложавый, полный молодой энергии, даже если человек немолод: a youthful 60-year-old."
-      }
-    ],
     "etymology": {
       "source_language": "древнеанглийский",
       "source_word": "geoguþ",
@@ -259,59 +235,10 @@
       "century": "древнеанглийский период, до 12 века",
       "explanation": "Родственно слову young. Через общий индоевропейский корень *yeu- («молодой») связано с латинским iuvenis «юный», откуда пришли juvenile и junior."
     },
-    "related": {
-      "simpler": [
-        {
-          "word": "young",
-          "cefr": "A1",
-          "translation": "молодой"
-        }
-      ],
-      "harder": [
-        {
-          "word": "youngster",
-          "cefr": "B2",
-          "translation": "ребёнок, подросток, юнец"
-        },
-        {
-          "word": "youthful",
-          "cefr": "C1",
-          "translation": "моложавый, юношеский"
-        }
-      ],
-      "distant": [
-        {
-          "word": "junior",
-          "translation": "младший"
-        },
-        {
-          "word": "juvenile",
-          "translation": "юный, подростковый; несовершеннолетний"
-        },
-        {
-          "word": "rejuvenate",
-          "translation": "омолаживать"
-        }
-      ]
-    },
     "mnemonics": [
       "«Юз»: в юности жизнь несёт юзом, как машину на льду: без тормозов и не туда.",
       "Буква «Ю» — первая буква «юности», а youth и звучит как «Ю» плюс лёгкий свист (th).",
       "«Юзать»: в юности юзаешь всё подряд — тусовки, гаджеты, время, будто его бесконечно много."
-    ],
-    "simple_examples": [
-      {
-        "text": "I lived in London in my youth.",
-        "translation": "В молодости я жил в Лондоне."
-      },
-      {
-        "text": "He was a good runner in his youth.",
-        "translation": "В юности он хорошо бегал."
-      },
-      {
-        "text": "We stayed in a youth hostel in Prague.",
-        "translation": "Мы жили в молодёжном хостеле в Праге."
-      }
     ]
   }
 }

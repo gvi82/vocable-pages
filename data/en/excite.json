@@ -240,29 +240,6 @@
         "note": "физика"
       }
     ],
-    "confusables": [
-      {
-        "words": [
-          "excited",
-          "exciting"
-        ],
-        "explanation": "excited означает «взволнованный»: так говорят о человеке и его чувствах. exciting означает «захватывающий»: так говорят о том, что вызывает чувство. «I'm exciting» значит «я увлекательный», а не «я взволнован»."
-      },
-      {
-        "words": [
-          "excited",
-          "nervous"
-        ],
-        "explanation": "excited — приятное волнение, предвкушение. nervous — тревожное волнение, страх. Перед экзаменом ты скорее nervous, перед отпуском — excited."
-      },
-      {
-        "words": [
-          "excite",
-          "incite"
-        ],
-        "explanation": "excite значит «вызвать чувство, воодушевить». incite значит «подстрекать к действию», обычно к плохому: incite violence."
-      }
-    ],
     "etymology": {
       "source_language": "латынь (через старофранцузский)",
       "source_word": "excitare",
@@ -270,73 +247,10 @@
       "century": "примерно 14 век",
       "explanation": "Латинское ex- «наружу» + citare «приводить в движение, звать». Через старофранцузское exciter слово пришло в среднеанглийский. Изначальный образ — «растормошить, поднять»."
     },
-    "related": {
-      "simpler": [
-        {
-          "word": "excited",
-          "cefr": "A1",
-          "translation": "взволнованный, в восторге"
-        },
-        {
-          "word": "exciting",
-          "cefr": "A1",
-          "translation": "захватывающий, увлекательный"
-        }
-      ],
-      "harder": [
-        {
-          "word": "excitedly",
-          "cefr": "B2",
-          "translation": "взволнованно"
-        },
-        {
-          "word": "excitable",
-          "cefr": "C2",
-          "translation": "легковозбудимый"
-        },
-        {
-          "word": "excitation",
-          "cefr": "C2",
-          "translation": "возбуждение (научн.)"
-        }
-      ],
-      "distant": [
-        {
-          "word": "cite",
-          "translation": "цитировать, ссылаться"
-        },
-        {
-          "word": "recite",
-          "translation": "декламировать"
-        },
-        {
-          "word": "incite",
-          "translation": "подстрекать"
-        },
-        {
-          "word": "resuscitate",
-          "translation": "реанимировать, оживлять"
-        }
-      ]
-    },
     "mnemonics": [
       "«Их сайт» — /ɪkˈsaɪt/: представь, как команда конкурентов прыгает до потолка: «Их сайт наконец запустился!» Они excited.",
       "«Ик! Сайт!» — ты так обрадовался, что твой сайт заработал, что начал икать от восторга.",
       "«Эк сайт!» — восхищённо: «Эк какой сайт отгрохали!» Он тебя excites."
-    ],
-    "simple_examples": [
-      {
-        "text": "I'm so excited about my new camera!",
-        "translation": "Я так рад своей новой камере!"
-      },
-      {
-        "text": "The news excited everyone in the office.",
-        "translation": "Новость взбудоражила весь офис."
-      },
-      {
-        "text": "Big cities always excite me.",
-        "translation": "Большие города всегда меня воодушевляют."
-      }
     ]
   }
 }

@@ -306,36 +306,6 @@
         "note": "разговорное"
       }
     ],
-    "confusables": [
-      {
-        "words": [
-          "feed",
-          "eat"
-        ],
-        "explanation": "eat — есть самому; feed — кормить кого-то. «Я ем» — I eat, а не I feed. Исключение: о животных и младенцах feed может значить «питаться» (feed on grass)."
-      },
-      {
-        "words": [
-          "feed",
-          "food"
-        ],
-        "explanation": "food — еда (существительное); feed — прежде всего глагол «кормить». Как существительное feed — это корм для скота или лента новостей, а не еда для людей."
-      },
-      {
-        "words": [
-          "fed up",
-          "full"
-        ],
-        "explanation": "I'm full — «я наелся». I'm fed up — «мне надоело», к еде отношения не имеет."
-      },
-      {
-        "words": [
-          "feed",
-          "feedback"
-        ],
-        "explanation": "feedback — отзыв, обратная связь (буквально «обратная подача» сигнала). Это не «кормление назад», хотя слово образовано от feed."
-      }
-    ],
     "etymology": {
       "source_language": "древнеанглийский",
       "source_word": "fēdan",
@@ -343,70 +313,10 @@
       "century": "до 12 века (исконное слово)",
       "explanation": "feed и food — родные братья: глагол образован от существительного fōda со сменой гласной (o → e), так же как blood → bleed. Германский корень восходит к индоевропейскому *pā- «пасти, кормить». От того же корня через латынь пришли pastor («пастух») и pasture («пастбище»)."
     },
-    "related": {
-      "simpler": [
-        {
-          "word": "food",
-          "cefr": "A1",
-          "translation": "еда"
-        }
-      ],
-      "harder": [
-        {
-          "word": "feedback",
-          "cefr": "B1",
-          "translation": "обратная связь, отзыв"
-        },
-        {
-          "word": "fed up",
-          "cefr": "B1",
-          "translation": "сытый по горло, раздражённый"
-        },
-        {
-          "word": "foster",
-          "cefr": "C1",
-          "translation": "воспитывать (приёмного ребёнка); способствовать"
-        },
-        {
-          "word": "fodder",
-          "cefr": "C2",
-          "translation": "фураж, корм для скота; «пушечное мясо» (cannon fodder)"
-        }
-      ],
-      "distant": [
-        {
-          "word": "pasture",
-          "translation": "пастбище"
-        },
-        {
-          "word": "pastor",
-          "translation": "пастор (буквально «пастух»)"
-        },
-        {
-          "word": "pantry",
-          "translation": "кладовая (через латинское panis «хлеб»)"
-        }
-      ]
-    },
     "mnemonics": [
       "«Фидер»: в русском так называют питающий кабель, который «кормит» током подстанцию. Это слово пришло именно из английского feeder — «кормилец».",
       "«Фидель»: Фидель Кастро в военной форме кормит с ложечки всю Кубу — feed.",
       "Прошедшее время fed — «Федя»: «Федя уже покормил кота» — Fedya fed the cat."
-    ],
-    "simple_examples": [
-      {
-        "text": "I feed my cat twice a day.",
-        "translation": "Я кормлю кота 2 раза в день."
-      },
-      {
-        "text": "Who feeds your dog when you travel?",
-        "translation": "Кто кормит твою собаку, когда ты в поездке?"
-      },
-      {
-        "text": "She fed the ducks in the park.",
-        "translation": "Она покормила уток в парке."
-      }
-    ],
-    "programmer_note": "Знакомые термины: RSS/Atom feed, data feed (поток данных от поставщика), feed data into a pipeline или model. Классика — line feed (LF, символ \\n, «перевод строки»: буквально «подать бумагу на строку») и form feed (\\f, «прогон листа»). Оба названия остались от телетайпов и принтеров."
+    ]
   }
 }

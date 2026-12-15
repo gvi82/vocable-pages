@@ -244,30 +244,6 @@
         "note": "юридический термин"
       }
     ],
-    "confusables": [
-      {
-        "words": [
-          "exposure",
-          "shutter speed"
-        ],
-        "explanation": "Русское «выдержка» — это shutter speed. Exposure — экспозиция в целом, итог выдержки, диафрагмы и ISO. Исключение — сочетания long exposure и exposure time, где по-русски тоже говорят «выдержка»."
-      },
-      {
-        "words": [
-          "exposure",
-          "exposition",
-          "exhibition"
-        ],
-        "explanation": "Музейная экспозиция — exhibition или display. Exposition — книжное слово: подробное изложение, а также большая выставка. Exposure к выставкам отношения не имеет."
-      },
-      {
-        "words": [
-          "exposure",
-          "exposé"
-        ],
-        "explanation": "Exposure — сам факт разоблачения. Exposé /ekˈspəʊzeɪ/ — журналистская статья или фильм-разоблачение."
-      }
-    ],
     "false_friends": [
       {
         "word": "exposure",
@@ -282,62 +258,10 @@
       "century": "начало 17 века (глагол expose — около 15 века)",
       "explanation": "Глагол expose пришёл из старофранцузского exposer, где латинское exponere смешалось с poser «ставить». Существительное образовано в английском с суффиксом -ure, как pressure от press. Буквально «выставленность наружу»: под солнце, под свет объектива, под взгляды людей."
     },
-    "related": {
-      "harder": [
-        {
-          "word": "exposed",
-          "cefr": "C1",
-          "translation": "открытый, незащищённый; экспонированный"
-        },
-        {
-          "word": "overexposed",
-          "cefr": "C2",
-          "translation": "пересвеченный (фото); примелькавшийся"
-        },
-        {
-          "word": "exposé",
-          "cefr": "C2",
-          "translation": "разоблачительная статья или репортаж"
-        }
-      ],
-      "distant": [
-        {
-          "word": "position",
-          "translation": "положение, позиция"
-        },
-        {
-          "word": "deposit",
-          "translation": "депозит, вклад"
-        },
-        {
-          "word": "component",
-          "translation": "компонент"
-        },
-        {
-          "word": "exponent",
-          "translation": "показатель степени, экспонента"
-        }
-      ]
-    },
     "mnemonics": [
       "«Экс-ПОза»: человек разделся и встал в позу на морозе. Тут сразу три значения: воздействие холода, переохлаждение (die of exposure) и indecent exposure.",
       "«ЭКСПО»: тебя выставили на всемирной выставке Expo, и на тебя светят тысячи вспышек. Это и публичность, и экспозиция в кадре.",
       "Фотографу проще всего так: exposure — это сколько света «выставили» на матрицу. Всё остальное — тоже «выставить под что-то»: под солнце, под взгляды, под правду."
-    ],
-    "simple_examples": [
-      {
-        "text": "Avoid long exposure to the sun.",
-        "translation": "Избегай долгого пребывания на солнце."
-      },
-      {
-        "text": "This photo has the perfect exposure.",
-        "translation": "У этого снимка идеальная экспозиция."
-      },
-      {
-        "text": "Travel gives children exposure to other cultures.",
-        "translation": "Путешествия знакомят детей с другими культурами."
-      }
-    ],
-    "programmer_note": "В IT часто встречаются глагол expose и существительное exposure: expose a port (инструкция EXPOSE в Dockerfile), expose an API или endpoint, то есть сделать доступным снаружи. В безопасности exposure — нежелательная открытость: в OWASP Top 10 была категория «Sensitive Data Exposure», а секрет, случайно попавший в публичный репозиторий, называют credential exposure. Дальний родственник — exponent (показатель степени), от того же латинского exponere."
+    ]
   }
 }

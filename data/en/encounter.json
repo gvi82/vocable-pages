@@ -287,30 +287,6 @@
         "translation": "первое знакомство с"
       }
     ],
-    "confusables": [
-      {
-        "words": [
-          "encounter",
-          "meet"
-        ],
-        "explanation": "Meet — обычная встреча, часто договорённая (meet a friend for coffee). Encounter — неожиданная встреча, звучит книжно. О друзьях в кафе encounter не говорят."
-      },
-      {
-        "words": [
-          "encounter",
-          "face"
-        ],
-        "explanation": "Face a problem: проблема перед тобой, и с ней надо разбираться. Encounter a problem: просто наткнулся на неё по ходу дела."
-      },
-      {
-        "words": [
-          "encounter",
-          "come across",
-          "run into"
-        ],
-        "explanation": "Разговорные замены. Come across — случайно найти или наткнуться (come across an old photo). Run into — случайно встретить человека или нарваться на проблему (run into a bug)."
-      }
-    ],
     "etymology": {
       "source_language": "старофранцузский",
       "source_word": "encontrer",
@@ -318,45 +294,10 @@
       "century": "примерно 13–14 век",
       "explanation": "Из народной латыни (*incontrare) через старофранцузский. Изначально чаще значило «столкнуться с противником», отсюда значение «стычка». Тот же корень contra есть в counter, contrary, contrast."
     },
-    "related": {
-      "distant": [
-        {
-          "word": "counter",
-          "translation": "противо-, контр-; счётчик; прилавок"
-        },
-        {
-          "word": "contrary",
-          "translation": "противоположный"
-        },
-        {
-          "word": "contrast",
-          "translation": "контраст"
-        },
-        {
-          "word": "country",
-          "translation": "страна; сельская местность (буквально «земля, лежащая напротив»)"
-        }
-      ]
-    },
     "mnemonics": [
       "ин-КАУНТ-ер ≈ «Каунтер-Страйк»: забегаешь за угол и неожиданно сталкиваешься нос к носу с противником. Это и есть encounter.",
       "Внутри слова сидит counter — «против, контра». Encounter — пойти «в контру», столкнуться лоб в лоб.",
       "Внутри спрятан count (граф): ночью в замке ты неожиданно встречаешь графа Дракулу. Вот это encounter!"
-    ],
-    "simple_examples": [
-      {
-        "text": "We encountered a problem with the app.",
-        "translation": "Мы столкнулись с проблемой в приложении."
-      },
-      {
-        "text": "I had a strange encounter on the bus.",
-        "translation": "В автобусе со мной случилась странная встреча."
-      },
-      {
-        "text": "Many beginners encounter this error.",
-        "translation": "Многие новички сталкиваются с этой ошибкой."
-      }
-    ],
-    "programmer_note": "Классика сообщений об ошибках: «The server encountered an internal error or misconfiguration» (стандартная страница HTTP 500 в Apache), «An error was encountered», «unexpected token encountered». В документации часто встречается «If you encounter any issues, please open an issue on GitHub»."
+    ]
   }
 }

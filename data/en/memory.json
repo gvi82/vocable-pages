@@ -172,36 +172,6 @@
         "note": "IT"
       }
     ],
-    "confusables": [
-      {
-        "words": [
-          "memory",
-          "souvenir"
-        ],
-        "explanation": "«Взять на память» (предмет) — take something as a souvenir или as a keepsake, а не «for memory». Memory — это само воспоминание в голове, а не вещь."
-      },
-      {
-        "words": [
-          "memory",
-          "memoir"
-        ],
-        "explanation": "Memoirs — мемуары, книга воспоминаний о своей жизни. Memory — память или отдельное воспоминание."
-      },
-      {
-        "words": [
-          "memory",
-          "memorial"
-        ],
-        "explanation": "Memorial — памятник, мемориал (камень, здание). Memory — память о человеке: a memorial to the soldiers = памятник солдатам; in memory of the soldiers = в память о солдатах."
-      },
-      {
-        "words": [
-          "memory",
-          "remembrance"
-        ],
-        "explanation": "Remembrance — книжное и торжественное слово: память о погибших, поминовение (Remembrance Day). В обычной речи говорят memory."
-      }
-    ],
     "etymology": {
       "source_language": "латынь (через старофранцузский)",
       "source_word": "memoria (от memor)",
@@ -209,70 +179,10 @@
       "century": "примерно 13–14 век",
       "explanation": "Латинское memoria перешло в старофранцузский как memorie, а оттуда в среднеанглийский. От того же корня memor произошло и remember: латинское rememorari означало «снова вспоминать»."
     },
-    "related": {
-      "simpler": [
-        {
-          "word": "remember",
-          "cefr": "A1",
-          "translation": "помнить, вспоминать"
-        }
-      ],
-      "harder": [
-        {
-          "word": "memorable",
-          "cefr": "B2",
-          "translation": "запоминающийся"
-        },
-        {
-          "word": "memorize",
-          "cefr": "B2",
-          "translation": "запоминать, заучивать (брит. memorise)"
-        },
-        {
-          "word": "memorial",
-          "cefr": "C1",
-          "translation": "мемориал, памятник"
-        },
-        {
-          "word": "commemorate",
-          "cefr": "C2",
-          "translation": "чтить память, отмечать годовщину"
-        }
-      ],
-      "distant": [
-        {
-          "word": "memo",
-          "translation": "служебная записка (от memorandum — «то, что надо помнить»)"
-        },
-        {
-          "word": "memoir",
-          "translation": "мемуары"
-        },
-        {
-          "word": "remembrance",
-          "translation": "память, поминовение"
-        }
-      ]
-    },
     "mnemonics": [
       "«МЕМы + мОРе» → «мемори»: в памяти телефона целое море мемов, и памяти больше не осталось.",
       "«МЭ-МЭРИ»: бабушка Мэри помнит всё, у неё лучшая memory в деревне.",
       "Похоже на «мемуары»: мемуары пишут по памяти, из воспоминаний."
-    ],
-    "simple_examples": [
-      {
-        "text": "I have a bad memory.",
-        "translation": "У меня плохая память."
-      },
-      {
-        "text": "These photos bring back good memories.",
-        "translation": "Эти фото навевают хорошие воспоминания."
-      },
-      {
-        "text": "My phone is out of memory.",
-        "translation": "В моём телефоне закончилась память."
-      }
-    ],
-    "programmer_note": "Базовый IT-термин: memory leak (утечка памяти), memory allocation (выделение памяти), stack и heap memory, ошибка Out of memory / OutOfMemoryError. От того же корня через memo происходит memoization — кэширование результатов функции, то есть функция «помнит» уже вычисленные значения."
+    ]
   }
 }

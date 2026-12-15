@@ -305,29 +305,6 @@
         "note": "IT, управление проектами"
       }
     ],
-    "confusables": [
-      {
-        "words": [
-          "gather",
-          "collect"
-        ],
-        "explanation": "Collect — систематически собирать, в том числе как хобби (collect stamps), или забирать (collect a parcel). Gather — сводить в одно место разрозненное, особенно людей. Люди gather, марки collect."
-      },
-      {
-        "words": [
-          "gather",
-          "assemble"
-        ],
-        "explanation": "Assemble — формальнее (assemble in the hall). Ещё это «собирать механизм из деталей»: assemble a PC. Gather так не говорят."
-      },
-      {
-        "words": [
-          "gather",
-          "meet"
-        ],
-        "explanation": "Meet — встретиться, часто по договорённости. Gather — сойтись группой, иногда стихийно: толпа gathers, а не meets."
-      }
-    ],
     "etymology": {
       "source_language": "древнеанглийский",
       "source_word": "gaderian / gadrian",
@@ -335,45 +312,10 @@
       "century": "древнеанглийский период, до 12 века",
       "explanation": "Родственно слову together (древнеангл. tōgædere). Звук d перешёл в th перед -er примерно в 16 веке, как в father и mother."
     },
-    "related": {
-      "harder": [
-        {
-          "word": "gathering",
-          "cefr": "B2",
-          "translation": "встреча, собрание"
-        },
-        {
-          "word": "gatherer",
-          "cefr": "C1",
-          "translation": "собиратель (hunter-gatherer — охотник-собиратель)"
-        }
-      ],
-      "distant": [
-        {
-          "word": "together",
-          "translation": "вместе"
-        }
-      ]
-    },
     "mnemonics": [
       "gather ≈ to-GATHER ≈ together: собраться вместе. Слова и правда родственники.",
       "«Гэ́зэ» ≈ «газ»: зимой все соседи gather вокруг одной газовой плиты погреться.",
       "«Гэ́зэ» ≈ «газе-та»: журналист бегает по городу и gathers новости для газеты."
-    ],
-    "simple_examples": [
-      {
-        "text": "Many people gathered in the square.",
-        "translation": "Много людей собралось на площади."
-      },
-      {
-        "text": "She gathered her books and left.",
-        "translation": "Она собрала свои книги и ушла."
-      },
-      {
-        "text": "We gathered for dinner on Friday.",
-        "translation": "В пятницу мы собрались на ужин."
-      }
-    ],
-    "programmer_note": "В Python asyncio.gather() запускает несколько корутин параллельно и собирает их результаты в список. В параллельных вычислениях (MPI) операция gather собирает данные со всех процессов в один, обратная операция — scatter. Ещё часто встречаются data gathering и requirements gathering."
+    ]
   }
 }

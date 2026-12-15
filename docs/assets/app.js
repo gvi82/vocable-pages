@@ -84,6 +84,14 @@
     search.type = 'search';
     search.placeholder = 'Поиск: слово или перевод';
     search.setAttribute('aria-label', 'Поиск');
+    var clear = el('button', 'clear', '✕');
+    clear.type = 'button';
+    clear.title = 'Очистить';
+    clear.setAttribute('aria-label', 'Очистить поиск');
+    clear.hidden = true;
+    var searchBox = el('span', 'search');
+    searchBox.appendChild(search);
+    searchBox.appendChild(clear);
     var sort = el('select');
     sort.setAttribute('aria-label', 'Сортировка');
     [['alpha', 'по алфавиту'], ['new', 'новые сначала'], ['level', 'по уровню']].forEach(function (o) {
@@ -91,7 +99,7 @@
       opt.value = o[0];
       sort.appendChild(opt);
     });
-    controls.appendChild(search);
+    controls.appendChild(searchBox);
     controls.appendChild(sort);
     var count = el('p', 'count');
     var list = el('div', 'list');
@@ -171,7 +179,17 @@
       }
     }
 
-    search.addEventListener('input', function () { state.query = search.value; renderList(); });
+    function setQuery(v) {
+      search.value = v;
+      state.query = v;
+      clear.hidden = !v;
+      renderList();
+    }
+    search.addEventListener('input', function () { setQuery(search.value); });
+    search.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && search.value) { e.preventDefault(); setQuery(''); }
+    });
+    clear.addEventListener('click', function () { setQuery(''); search.focus(); });
     sort.addEventListener('change', function () { state.sort = sort.value; renderList(); });
 
     renderTabs();

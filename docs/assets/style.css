@@ -161,7 +161,22 @@ section {
 }
 .tabs button[aria-pressed="true"] { background: var(--accent); color: var(--bg); border-color: var(--accent); }
 .controls { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
-.controls input { flex: 1 1 12rem; min-width: 0; }
+.controls .search { position: relative; display: flex; flex: 1 1 12rem; min-width: 0; }
+.controls input { flex: 1 1 auto; min-width: 0; padding-right: 2.2rem; }
+.controls input::-webkit-search-cancel-button { -webkit-appearance: none; appearance: none; }
+.controls .clear {
+  position: absolute;
+  top: 0; right: 0; bottom: 0;
+  width: 2.2rem;
+  font: inherit;
+  color: var(--muted);
+  background: transparent;
+  border: 0;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.controls .clear:hover, .controls .clear:focus-visible { color: var(--text); }
+.controls .clear[hidden] { display: none; }
 .count { color: var(--muted); font-size: 0.9rem; margin: 4px 0; }
 .letter { margin: 1.2em 0 0.2em; color: var(--muted); font-size: 1rem; border-bottom: 0; }
 .empty { color: var(--muted); }

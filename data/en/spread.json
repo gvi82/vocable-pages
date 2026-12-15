@@ -293,29 +293,6 @@
         "note": "шутливое"
       }
     ],
-    "confusables": [
-      {
-        "words": [
-          "spread",
-          "distribute"
-        ],
-        "explanation": "distribute — целенаправленно раздавать или распределять между людьми (distribute leaflets, distribute files). spread — что-то расходится само (болезнь, слух) или распределяется по поверхности либо по времени."
-      },
-      {
-        "words": [
-          "spread",
-          "scatter"
-        ],
-        "explanation": "scatter — разбрасывать беспорядочно, в разные стороны (scatter seeds, scatter toys). spread — раскладывать ровно, слоем или широко (spread butter, spread a map)."
-      },
-      {
-        "words": [
-          "spread",
-          "spray"
-        ],
-        "explanation": "spray — распылять жидкость (spray paint). spread — намазывать или распространять. Слова звучат похоже, но spray всегда про брызги."
-      }
-    ],
     "false_friends": [
       {
         "word": "spread",
@@ -330,44 +307,10 @@
       "century": "древнеанглийский период, до 12 века",
       "explanation": "Германское слово, родственное нидерландскому spreiden и немецкому spreiten (расстилать). Исходное значение «расстилать» (ткань, сеть) позже расширилось до «распространяться» (о новостях, болезнях)."
     },
-    "related": {
-      "harder": [
-        {
-          "word": "widespread",
-          "cefr": "B2",
-          "translation": "широко распространённый"
-        },
-        {
-          "word": "spreadsheet",
-          "cefr": "B2",
-          "translation": "электронная таблица"
-        },
-        {
-          "word": "outspread",
-          "cefr": "C2",
-          "translation": "раскинутый, распростёртый"
-        }
-      ]
-    },
     "mnemonics": [
       "spread ≈ «с-бред»: один человек сказал бред — и бред распространился по всему интернету, как вирус. Spread rumours — распускать бред.",
       "spread ≈ «спред»: намазываешь спред на хлеб, и он расползается по всему бутерброду, с края до края.",
       "spread ≈ «спрей»: пшикнул спрей в углу — запах распространился по всей комнате."
-    ],
-    "simple_examples": [
-      {
-        "text": "Bad news spreads fast.",
-        "translation": "Плохие новости распространяются быстро."
-      },
-      {
-        "text": "He spread jam on his bread.",
-        "translation": "Он намазал джем на хлеб."
-      },
-      {
-        "text": "The cold spread through the whole office.",
-        "translation": "Простуда распространилась по всему офису."
-      }
-    ],
-    "programmer_note": "В JavaScript есть spread syntax (spread operator) — оператор ..., который «раскладывает» массив или объект на элементы: [...arr, 4], {...obj}. Spreadsheet — электронная таблица (Excel, Google Sheets). Также говорят spread the load across servers — распределить нагрузку по серверам."
+    ]
   }
 }

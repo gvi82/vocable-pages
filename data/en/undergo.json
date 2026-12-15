@@ -266,24 +266,6 @@
         "translation": "проходить обучение, подготовку"
       }
     ],
-    "confusables": [
-      {
-        "words": [
-          "undergo",
-          "undertake"
-        ],
-        "explanation": "Undergo — с тобой что-то происходит, ты проходишь процесс (undergo surgery). Undertake — ты сам берёшься за дело и делаешь его (undertake a project — взяться за проект). Undergo — пассивная роль, undertake — активная."
-      },
-      {
-        "words": [
-          "undergo",
-          "experience",
-          "go through",
-          "suffer"
-        ],
-        "explanation": "Experience — испытать ощущение или событие, нейтрально (experience pain, experience problems). Go through — разговорный аналог undergo, особенно про трудности. Suffer — подчёркивает страдание или ущерб. Undergo — формально и нейтрально: «подвергнуться процессу», без оценки."
-      }
-    ],
     "etymology": {
       "source_language": "древнеанглийский",
       "source_word": "undergān",
@@ -291,70 +273,10 @@
       "century": "древнеанглийский период, примерно до 11 века",
       "explanation": "Слово исконно английское: under + go. Идея — «пойти под что-то», то есть оказаться под действием чего-то, подвергнуться. Поэтому и формы как у go: underwent, undergone."
     },
-    "related": {
-      "simpler": [
-        {
-          "word": "go",
-          "cefr": "A1",
-          "translation": "идти"
-        },
-        {
-          "word": "under",
-          "cefr": "A1",
-          "translation": "под"
-        },
-        {
-          "word": "ongoing",
-          "cefr": "B2",
-          "translation": "продолжающийся, текущий"
-        },
-        {
-          "word": "outgoing",
-          "cefr": "B2",
-          "translation": "общительный; исходящий"
-        }
-      ],
-      "harder": [
-        {
-          "word": "forgo",
-          "cefr": "C2",
-          "translation": "отказаться (от чего-то)"
-        }
-      ],
-      "distant": [
-        {
-          "word": "undertake",
-          "translation": "предпринимать, браться за"
-        },
-        {
-          "word": "undermine",
-          "translation": "подрывать"
-        },
-        {
-          "word": "underground",
-          "translation": "подземный; андеграунд"
-        }
-      ]
-    },
     "mnemonics": [
       "«Андеграунд» + go: группа уходит в андеграунд и полностью меняется — undergoes a transformation.",
       "Under + go = «пойти под нож». В английском есть выражение go under the knife — лечь под нож хирурга. Undergo surgery — ровно это и есть.",
       "«Андер-ГОУ» ≈ «Андрей, го!»: Андрея зовут «Го!» в операционную, и он проходит операцию."
-    ],
-    "simple_examples": [
-      {
-        "text": "My grandfather underwent heart surgery last year.",
-        "translation": "Мой дедушка перенёс операцию на сердце в прошлом году."
-      },
-      {
-        "text": "The old bridge is undergoing repairs.",
-        "translation": "Старый мост сейчас ремонтируют."
-      },
-      {
-        "text": "The town underwent big changes after the war.",
-        "translation": "Город сильно изменился после войны."
-      }
-    ],
-    "programmer_note": "Undergo часто встречается в технической документации и changelog'ах: «All pull requests undergo code review», «The codebase underwent a major refactor», «The system is undergoing maintenance» (система на техобслуживании). На status-страницах сервисов это почти шаблонная фраза."
+    ]
   }
 }

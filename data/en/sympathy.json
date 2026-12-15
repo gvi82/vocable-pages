@@ -230,36 +230,6 @@
         "translation": "забастовка солидарности"
       }
     ],
-    "confusables": [
-      {
-        "words": [
-          "sympathy",
-          "empathy"
-        ],
-        "explanation": "sympathy — мне тебя жаль, я сочувствую со стороны. empathy — я ставлю себя на твоё место и чувствую то же, что ты (эмпатия)."
-      },
-      {
-        "words": [
-          "sympathy",
-          "pity"
-        ],
-        "explanation": "pity — жалость, часто сверху вниз, может звучать унизительно. sympathy теплее и уважительнее."
-      },
-      {
-        "words": [
-          "sympathy",
-          "compassion"
-        ],
-        "explanation": "compassion — глубокое сострадание и желание помочь, сильнее и книжнее, чем sympathy."
-      },
-      {
-        "words": [
-          "sympathy",
-          "liking"
-        ],
-        "explanation": "Если человек тебе просто нравится, это не sympathy, а I like him / I'm attracted to him / he's nice."
-      }
-    ],
     "false_friends": [
       {
         "word": "sympathy",
@@ -279,66 +249,10 @@
       "century": "примерно 16 век",
       "explanation": "Греческое sympatheia перешло в латынь как sympathia, оттуда (возможно, через французское sympathie) в английский. Корень path- — тот же, что в pathos, apathy, empathy."
     },
-    "related": {
-      "harder": [
-        {
-          "word": "sympathetic",
-          "cefr": "B2",
-          "translation": "сочувствующий, отзывчивый"
-        },
-        {
-          "word": "sympathize",
-          "cefr": "C1",
-          "translation": "сочувствовать; поддерживать"
-        },
-        {
-          "word": "unsympathetic",
-          "cefr": "C1",
-          "translation": "равнодушный, несочувствующий"
-        },
-        {
-          "word": "sympathizer",
-          "cefr": "C2",
-          "translation": "сторонник, сочувствующий"
-        }
-      ],
-      "distant": [
-        {
-          "word": "empathy",
-          "translation": "эмпатия"
-        },
-        {
-          "word": "apathy",
-          "translation": "апатия, безразличие"
-        },
-        {
-          "word": "pathetic",
-          "translation": "жалкий"
-        },
-        {
-          "word": "telepathy",
-          "translation": "телепатия"
-        }
-      ]
-    },
     "mnemonics": [
       "«СИМ-ПАФОС»: окончание -pathy звучит как «пафос», и это одно и то же греческое «чувство». С пафосом выражают соболезнования: «Примите мою глубочайшую sympathy!»",
       "«СИМ-ПАТИ»: у тебя на пати (party) украли сим-карту, и все гости по очереди подходят выразить тебе sympathy — сочувствие.",
       "Ловушка «симпатия»: представь симпатичного парня, который упал в лужу. Ты ему не симпатизируешь, ты ему сочувствуешь — это и есть sympathy."
-    ],
-    "simple_examples": [
-      {
-        "text": "I have no sympathy for lazy people.",
-        "translation": "Я не сочувствую лентяям."
-      },
-      {
-        "text": "She showed a lot of sympathy.",
-        "translation": "Она проявила большое сочувствие."
-      },
-      {
-        "text": "You have my sympathy.",
-        "translation": "Сочувствую тебе."
-      }
     ]
   }
 }
