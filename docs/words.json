@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T17:27:50Z",
+ "generated": "2026-12-15T17:53:45Z",
  "languages": [
   {
    "code": "en",
@@ -584,6 +584,17 @@
    "updated": "2026-11-28T17:47:58Z",
    "image": false,
    "brief": true,
+   "ru": []
+  },
+  {
+   "lang": "en",
+   "slug": "thus",
+   "word": "thus",
+   "translation": "таким образом; следовательно; так",
+   "cefr": "B2",
+   "created": "2026-12-15T17:53:44Z",
+   "updated": "2026-12-15T17:53:44Z",
+   "image": false,
    "ru": []
   },
   {

@@ -1,0 +1,177 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "thus",
+  "key": "thus",
+  "created": "2026-12-15T19:53:44.982043+02:00",
+  "updated": "2026-12-15T19:53:44.982043+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 1871,
+    "cache_read": 3333,
+    "output": 2633,
+    "cost_usd": 0.0683026
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 1871,
+    "cache_read": 3333,
+    "output": 2633,
+    "cost_usd": 0.0683026
+  },
+  "entry": {
+    "word": "thus",
+    "lang": "en",
+    "translation": "таким образом; следовательно; так",
+    "parts_of_speech": [
+      "наречие"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/ðʌs/"
+      },
+      {
+        "variant": "US",
+        "ipa": "/ðʌs/"
+      }
+    ],
+    "cefr": "B2",
+    "frequency": {
+      "label": "high",
+      "rank_approx": 1500,
+      "domains": [
+        "научные тексты",
+        "техническая документация",
+        "новости",
+        "официальная речь"
+      ],
+      "note": "Часто встречается в письменной речи, особенно в академической и технической. В разговоре звучит книжно, там обычно говорят so."
+    },
+    "meanings": [
+      {
+        "part_of_speech": "наречие",
+        "cefr": "B2",
+        "translation": "следовательно; поэтому; таким образом",
+        "explanation": "Вводит вывод или результат того, что сказано раньше. Часто стоит в начале предложения, после and или перед формой на -ing.",
+        "style": "формальное, книжное",
+        "examples": [
+          {
+            "text": "The function has no side effects and is thus easy to test.",
+            "translation": "У функции нет побочных эффектов, и поэтому её легко тестировать."
+          },
+          {
+            "text": "We added a cache, thus reducing the load on the database.",
+            "translation": "Мы добавили кэш и тем самым снизили нагрузку на базу данных."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "so",
+            "cefr": "A1",
+            "note": "самый частый вариант в живой речи",
+            "example": {
+              "text": "The function has no side effects, so it is easy to test.",
+              "translation": "У функции нет побочных эффектов, поэтому её легко тестировать."
+            }
+          },
+          {
+            "word": "as a result",
+            "cefr": "B1",
+            "note": "подчёркивает следствие",
+            "example": {
+              "text": "We added a cache. As a result, the database load went down.",
+              "translation": "Мы добавили кэш. В результате нагрузка на базу данных снизилась."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "наречие",
+        "cefr": "C1",
+        "translation": "так; таким способом; вот так",
+        "explanation": "Описывает, каким образом что-то делается. Часто это способ, который только что показан или о котором пойдёт речь дальше.",
+        "style": "формальное, книжное",
+        "examples": [
+          {
+            "text": "Hold the pen thus, between two fingers.",
+            "translation": "Держите ручку вот так, между двумя пальцами."
+          },
+          {
+            "text": "The variable is declared thus: let count = 0.",
+            "translation": "Переменная объявляется так: let count = 0."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "like this",
+            "cefr": "A2",
+            "note": "разговорный вариант",
+            "example": {
+              "text": "Hold the pen like this, between two fingers.",
+              "translation": "Держите ручку вот так, между двумя пальцами."
+            }
+          },
+          {
+            "word": "in this way",
+            "cefr": "B1",
+            "note": "нейтральный вариант",
+            "example": {
+              "text": "The variable is declared in this way: let count = 0.",
+              "translation": "Переменная объявляется таким образом: let count = 0."
+            }
+          }
+        ]
+      }
+    ],
+    "other_meanings": [
+      {
+        "part_of_speech": "наречие",
+        "cefr": "C1",
+        "translation": "до такой степени; настолько",
+        "note": "почти только в сочетаниях thus far, thus much; книжное"
+      }
+    ],
+    "grammar": [
+      "Это наречие, а не союз. Два предложения не стоит соединять одной запятой с thus: пишут «…; thus …», «…. Thus, …» или «…, and thus …».",
+      "Часто используется конструкция «thus + -ing» для результата: …, thus saving time (…, тем самым экономя время).",
+      "Обычно стоит в начале предложения (Thus, …) или перед смысловым глаголом (It thus becomes clear…).",
+      "Формы степеней сравнения не имеет."
+    ],
+    "collocations": [
+      {
+        "text": "thus far",
+        "translation": "до сих пор; пока что",
+        "note": "формальный синоним so far: Thus far, no bugs have been found."
+      },
+      {
+        "text": "and thus",
+        "translation": "и поэтому; и тем самым"
+      },
+      {
+        "text": "thus making / thus reducing / thus allowing",
+        "translation": "тем самым делая / снижая / позволяя",
+        "note": "типичные сочетания в технических текстах"
+      },
+      {
+        "text": "it was ever thus",
+        "translation": "так было всегда",
+        "note": "британское, книжное, с оттенком иронии"
+      }
+    ],
+    "etymology": {
+      "source_language": "древнеанглийский",
+      "source_word": "þus",
+      "literal": "так, таким образом",
+      "century": "до 12 века (было уже в древнеанглийском)",
+      "explanation": "Исконно германское слово, родственное this и that. Похожее слово есть в древнесаксонском (thus). Более древнее происхождение до конца не ясно.",
+      "uncertain": true
+    },
+    "mnemonics": [
+      "thus ← this (A1): «этот» → «этим способом» → «таким образом». Thus по происхождению родня this и that.",
+      "Звучит как «зас» → «засов»: задвинул засов, следовательно (thus), дверь заперта.",
+      "«Зас...унул» хотфикс сразу в прод, таким образом (thus) всё и упало."
+    ]
+  }
+}
