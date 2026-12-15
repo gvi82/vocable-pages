@@ -1,0 +1,245 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "restrain",
+  "key": "restrain",
+  "created": "2026-12-15T23:24:36.39266+02:00",
+  "updated": "2026-12-15T23:24:36.39266+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 5205,
+    "output": 2994,
+    "cost_usd": 0.10152800000000001
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 5205,
+    "output": 2994,
+    "cost_usd": 0.10152800000000001
+  },
+  "entry": {
+    "word": "restrain",
+    "lang": "en",
+    "translation": "сдерживать; удерживать; ограничивать",
+    "parts_of_speech": [
+      "глагол"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/rɪˈstreɪn/"
+      },
+      {
+        "variant": "US",
+        "ipa": "/rɪˈstreɪn/"
+      }
+    ],
+    "cefr": "C1",
+    "frequency": {
+      "label": "medium",
+      "domains": [
+        "новости",
+        "право",
+        "экономика",
+        "художественная литература"
+      ],
+      "note": "Чаще в письменной речи. Производные restraint и restrained тоже частые."
+    },
+    "forms": {
+      "title": "Формы глагола",
+      "items": [
+        {
+          "label": "Infinitive",
+          "value": "restrain"
+        },
+        {
+          "label": "Past Simple",
+          "value": "restrained"
+        },
+        {
+          "label": "Past Participle",
+          "value": "restrained"
+        },
+        {
+          "label": "-ing форма",
+          "value": "restraining"
+        }
+      ],
+      "type": "правильный",
+      "notes": [
+        "Согласная не удваивается: restrained, restraining."
+      ]
+    },
+    "meanings": [
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "сдерживать (себя, чувства, порыв)",
+        "explanation": "Не дать себе или другому сделать то, что очень хочется: рассмеяться, разозлиться, вмешаться.",
+        "examples": [
+          {
+            "text": "She could hardly restrain her anger.",
+            "translation": "Она едва сдерживала гнев."
+          },
+          {
+            "text": "I restrained myself from commenting on his code.",
+            "translation": "Я удержался от комментариев к его коду."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "control",
+            "cefr": "B1",
+            "note": "контролировать эмоции",
+            "example": {
+              "text": "She could hardly control her anger.",
+              "translation": "Она едва контролировала свой гнев."
+            }
+          },
+          {
+            "word": "hold back",
+            "cefr": "B2",
+            "note": "фразовый глагол, разговорнее",
+            "example": {
+              "text": "She could hardly hold back her anger.",
+              "translation": "Она едва сдерживала гнев."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "удерживать (физически), не давать двигаться",
+        "explanation": "Силой держать человека или животное, чтобы он не напал, не убежал или не навредил себе. Часто о полиции, охране, врачах.",
+        "examples": [
+          {
+            "text": "Two officers restrained the man.",
+            "translation": "Двое полицейских удерживали мужчину."
+          },
+          {
+            "text": "He had to be restrained by his friends.",
+            "translation": "Друзьям пришлось его удерживать."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "hold",
+            "cefr": "A2",
+            "note": "просто «держать»",
+            "example": {
+              "text": "Two officers held the man.",
+              "translation": "Двое полицейских держали мужчину."
+            }
+          },
+          {
+            "word": "stop",
+            "cefr": "A1",
+            "note": "остановить, без оттенка силы",
+            "example": {
+              "text": "His friends stopped him.",
+              "translation": "Друзья его остановили."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "ограничивать, сдерживать (рост, расходы)",
+        "explanation": "Не давать чему-то расти или выходить за пределы: цены, инфляцию, расходы, зарплаты.",
+        "style": "формальное; экономика, новости",
+        "examples": [
+          {
+            "text": "The government wants to restrain spending.",
+            "translation": "Правительство хочет ограничить расходы."
+          },
+          {
+            "text": "High rates restrain economic growth.",
+            "translation": "Высокие ставки сдерживают экономический рост."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "limit",
+            "cefr": "B1",
+            "example": {
+              "text": "The government wants to limit spending.",
+              "translation": "Правительство хочет ограничить расходы."
+            }
+          },
+          {
+            "word": "keep down",
+            "cefr": "B2",
+            "note": "держать на низком уровне",
+            "example": {
+              "text": "The government wants to keep spending down.",
+              "translation": "Правительство хочет держать расходы на низком уровне."
+            }
+          }
+        ]
+      }
+    ],
+    "other_meanings": [
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C2",
+        "translation": "запрещать (по суду)",
+        "note": "право: restraining order — судебный запрет приближаться"
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C2",
+        "translation": "пристёгивать, фиксировать",
+        "note": "ремнём безопасности, в автокресле"
+      }
+    ],
+    "grammar": [
+      "Переходный глагол: restrain somebody / something.",
+      "restrain somebody / oneself from doing something — удержать кого-то / себя от того, чтобы сделать что-то: restrain myself from laughing.",
+      "Часто в пассиве: He had to be restrained.",
+      "Производные: restraint (сущ.) — сдержанность, ограничение; restrained (прил.) — сдержанный."
+    ],
+    "collocations": [
+      {
+        "text": "restrain oneself",
+        "translation": "сдержаться, взять себя в руки"
+      },
+      {
+        "text": "restrain somebody from doing something",
+        "translation": "удержать кого-то от чего-то"
+      },
+      {
+        "text": "physically restrain",
+        "translation": "удерживать силой"
+      },
+      {
+        "text": "restraining order",
+        "translation": "судебный запрет (на приближение)",
+        "note": "юридический термин"
+      },
+      {
+        "text": "restrain spending / inflation",
+        "translation": "сдерживать расходы / инфляцию"
+      },
+      {
+        "text": "can barely restrain",
+        "translation": "едва сдерживать",
+        "note": "can barely restrain a smile — едва сдержать улыбку"
+      }
+    ],
+    "etymology": {
+      "source_language": "старофранцузский ← латынь",
+      "source_word": "restreindre ← restringere",
+      "literal": "стянуть назад, затянуть (re- «назад» + stringere «туго стягивать»)",
+      "century": "примерно 14 век",
+      "explanation": "Тот же латинский корень stringere, что в strict, restrict и constrain. Отсюда и программистское constraint: ограничение в БД, например NOT NULL constraint. restrain «стягивает назад», constraint «стягивает вместе»."
+    },
+    "mnemonics": [
+      "restrain ← restrict (B2): ограничивать → сдерживать. Корень у слов общий, смысл почти тот же.",
+      "IT-мостик: constraint в БД не даёт записать неправильные данные, а restrain не даёт человеку сделать лишнее. Корень тот же, «стягивать».",
+      "«Рестрейн» ≈ «ресторан»: охранник ресторана держит за руки буйного гостя, а тот изо всех сил сдерживается, чтобы не швырнуть тарелку."
+    ]
+  }
+}

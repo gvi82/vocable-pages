@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T17:53:45Z",
+ "generated": "2026-12-15T21:24:36Z",
  "languages": [
   {
    "code": "en",
@@ -468,6 +468,17 @@
    "cefr": "C1",
    "created": "2026-12-12T15:22:58Z",
    "updated": "2026-12-12T15:22:58Z",
+   "image": false,
+   "ru": []
+  },
+  {
+   "lang": "en",
+   "slug": "restrain",
+   "word": "restrain",
+   "translation": "сдерживать; удерживать; ограничивать",
+   "cefr": "C1",
+   "created": "2026-12-15T21:24:36Z",
+   "updated": "2026-12-15T21:24:36Z",
    "image": false,
    "ru": []
   },
