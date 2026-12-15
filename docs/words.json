@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T21:24:36Z",
+ "generated": "2026-12-15T21:48:07Z",
  "languages": [
   {
    "code": "en",
@@ -402,6 +402,17 @@
    "cefr": "B1",
    "created": "2026-11-28T20:28:01Z",
    "updated": "2026-11-28T20:28:01Z",
+   "image": false,
+   "ru": []
+  },
+  {
+   "lang": "en",
+   "slug": "outlook",
+   "word": "outlook",
+   "translation": "взгляд на жизнь; перспективы; прогноз",
+   "cefr": "B2",
+   "created": "2026-12-15T21:48:06Z",
+   "updated": "2026-12-15T21:48:06Z",
    "image": false,
    "ru": []
   },

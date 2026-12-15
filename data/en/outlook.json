@@ -1,0 +1,202 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "outlook",
+  "key": "outlook",
+  "created": "2026-12-15T23:48:06.955084+02:00",
+  "updated": "2026-12-15T23:48:06.955084+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 1871,
+    "cache_read": 3333,
+    "output": 2867,
+    "cost_usd": 0.07298260000000001
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 1871,
+    "cache_read": 3333,
+    "output": 2867,
+    "cost_usd": 0.07298260000000001
+  },
+  "entry": {
+    "word": "outlook",
+    "lang": "en",
+    "translation": "взгляд на жизнь; перспективы; прогноз",
+    "parts_of_speech": [
+      "существительное"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/ˈaʊtlʊk/"
+      },
+      {
+        "variant": "US",
+        "ipa": "/ˈaʊtlʊk/"
+      }
+    ],
+    "cefr": "B2",
+    "frequency": {
+      "label": "medium",
+      "domains": [
+        "новости",
+        "экономика",
+        "психология",
+        "разговор",
+        "IT"
+      ],
+      "note": "В IT-среде чаще всего встречается как название почтового клиента Microsoft Outlook"
+    },
+    "meanings": [
+      {
+        "part_of_speech": "существительное",
+        "cefr": "B2",
+        "translation": "взгляд на жизнь, мировоззрение, отношение",
+        "explanation": "Общее отношение человека к жизни или к чему-то: оптимистичное, пессимистичное, широкое. Обычно с on: outlook on life.",
+        "examples": [
+          {
+            "text": "She has a very positive outlook on life.",
+            "translation": "У неё очень позитивный взгляд на жизнь."
+          },
+          {
+            "text": "Travel changed his whole outlook.",
+            "translation": "Путешествия изменили всё его мировоззрение."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "attitude",
+            "cefr": "B1",
+            "note": "отношение, настрой",
+            "example": {
+              "text": "She has a very positive attitude to life.",
+              "translation": "У неё очень позитивное отношение к жизни."
+            }
+          },
+          {
+            "word": "view",
+            "cefr": "B1",
+            "note": "взгляд, мнение",
+            "example": {
+              "text": "Travel changed his whole view of life.",
+              "translation": "Путешествия изменили весь его взгляд на жизнь."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "B2",
+        "translation": "перспективы, прогноз",
+        "explanation": "То, что, вероятно, произойдёт в будущем: в экономике, бизнесе, погоде, здоровье. Обычно с for: the outlook for the economy. Частое слово в новостях и отчётах.",
+        "style": "чаще формальное, новостное",
+        "examples": [
+          {
+            "text": "The economic outlook for next year is good.",
+            "translation": "Экономические перспективы на следующий год хорошие."
+          },
+          {
+            "text": "The weather outlook for the weekend is rainy.",
+            "translation": "Прогноз погоды на выходные — дожди."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "future",
+            "cefr": "A2",
+            "note": "будущее; проще, но менее точно",
+            "example": {
+              "text": "The future of the economy looks good.",
+              "translation": "Будущее экономики выглядит хорошим."
+            }
+          },
+          {
+            "word": "forecast",
+            "cefr": "B1",
+            "note": "о погоде",
+            "example": {
+              "text": "The weather forecast for the weekend is rainy.",
+              "translation": "Прогноз погоды на выходные — дожди."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "имя собственное",
+        "cefr": "B1",
+        "translation": "Outlook — почтовый клиент и календарь Microsoft",
+        "explanation": "Название программы Microsoft для почты, календаря и контактов. Пишется с заглавной буквы. Очень частое слово в офисной и IT-среде.",
+        "examples": [
+          {
+            "text": "I'll send you a meeting invite in Outlook.",
+            "translation": "Я пришлю тебе приглашение на встречу в Outlook."
+          },
+          {
+            "text": "Outlook keeps crashing after the update.",
+            "translation": "После обновления Outlook постоянно падает."
+          }
+        ]
+      }
+    ],
+    "other_meanings": [
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C1",
+        "translation": "вид (из окна, с места)",
+        "note": "книжное: a house with a pleasant outlook — дом с приятным видом"
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C2",
+        "translation": "смотровая площадка, наблюдательный пункт",
+        "note": "редкое; место, откуда смотрят вдаль"
+      }
+    ],
+    "grammar": [
+      "Исчисляемое, но обычно в единственном числе: an outlook, the outlook.",
+      "outlook on/to life — взгляд на жизнь; outlook for something — перспективы для чего-то.",
+      "Ударение на первый слог: OUTlook. Не путать с фразовым глаголом look out (/lʊk ˈaʊt/) — «осторожно!»."
+    ],
+    "collocations": [
+      {
+        "text": "outlook on life",
+        "translation": "взгляд на жизнь"
+      },
+      {
+        "text": "a positive / optimistic outlook",
+        "translation": "позитивный / оптимистичный настрой"
+      },
+      {
+        "text": "the economic outlook",
+        "translation": "экономические перспективы"
+      },
+      {
+        "text": "the outlook for something",
+        "translation": "перспективы чего-то",
+        "note": "the outlook for the industry — перспективы отрасли"
+      },
+      {
+        "text": "a bleak outlook",
+        "translation": "мрачные перспективы"
+      },
+      {
+        "text": "broaden your outlook",
+        "translation": "расширить кругозор"
+      }
+    ],
+    "etymology": {
+      "source_language": "английский",
+      "source_word": "out + look",
+      "literal": "взгляд наружу",
+      "century": "примерно 17 век",
+      "explanation": "Сначала значило «наблюдение, дозор», потом «вид, открывающийся взгляду». Отсюда переносно «взгляд вперёд» → перспективы, и «взгляд на мир» → мировоззрение."
+    },
+    "mnemonics": [
+      "outlook ← out (A1) + look (A1): «смотреть наружу» → взгляд на мир и взгляд в будущее.",
+      "«Аут-лук»: оптимист смотрит на мир через колечко лука — у него свой взгляд на жизнь, а пессимист плачет от того же лука.",
+      "Outlook в офисе — «окно наружу»: через почту ты видишь, что тебя ждёт, то есть свои перспективы на неделю."
+    ]
+  }
+}
