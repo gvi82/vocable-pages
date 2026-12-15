@@ -1,0 +1,245 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "spot",
+  "key": "spot",
+  "created": "2026-12-15T19:11:15.376669+02:00",
+  "updated": "2026-12-15T19:11:15.376669+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 1871,
+    "cache_read": 3333,
+    "output": 3947,
+    "cost_usd": 0.09458259999999999
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 1871,
+    "cache_read": 3333,
+    "output": 3947,
+    "cost_usd": 0.09458259999999999
+  },
+  "entry": {
+    "word": "spot",
+    "lang": "en",
+    "translation": "заметить; место; пятно",
+    "parts_of_speech": [
+      "глагол",
+      "существительное",
+      "прилагательное"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/spɒt/"
+      },
+      {
+        "variant": "US",
+        "ipa": "/spɑːt/"
+      }
+    ],
+    "cefr": "B1",
+    "frequency": {
+      "label": "high",
+      "rank_approx": 2000,
+      "domains": [
+        "разговор",
+        "новости",
+        "спорт",
+        "IT",
+        "финансы"
+      ],
+      "note": "Глагол «заметить» и существительное «место» встречаются примерно одинаково часто"
+    },
+    "forms": {
+      "title": "Формы глагола",
+      "items": [
+        {
+          "label": "Infinitive",
+          "value": "spot"
+        },
+        {
+          "label": "Past Simple",
+          "value": "spotted"
+        },
+        {
+          "label": "Past Participle",
+          "value": "spotted"
+        },
+        {
+          "label": "-ing форма",
+          "value": "spotting"
+        }
+      ],
+      "type": "правильный",
+      "notes": [
+        "Конечная t удваивается: spot → spotted, spotting"
+      ]
+    },
+    "meanings": [
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B1",
+        "translation": "заметить, увидеть, обнаружить",
+        "explanation": "Увидеть или найти что-то, что трудно заметить или что легко пропустить: ошибку, человека в толпе, разницу.",
+        "examples": [
+          {
+            "text": "I spotted a bug in your pull request.",
+            "translation": "Я заметил баг в твоём пул-реквесте."
+          },
+          {
+            "text": "Can you spot the difference?",
+            "translation": "Можешь найти отличие?"
+          }
+        ],
+        "simpler": [
+          {
+            "word": "see",
+            "cefr": "A1",
+            "note": "просто «увидеть», без оттенка «трудно заметить»",
+            "example": {
+              "text": "I saw a bug in your pull request.",
+              "translation": "Я увидел баг в твоём пул-реквесте."
+            }
+          },
+          {
+            "word": "find",
+            "cefr": "A1",
+            "note": "«найти», когда искали",
+            "example": {
+              "text": "Can you find the difference?",
+              "translation": "Можешь найти отличие?"
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "B1",
+        "translation": "место",
+        "explanation": "Конкретное место, точка на местности, часто приятная или удобная.",
+        "style": "чуть разговорнее, чем place",
+        "examples": [
+          {
+            "text": "This is a nice spot for a picnic.",
+            "translation": "Это хорошее место для пикника."
+          },
+          {
+            "text": "We finally found a parking spot.",
+            "translation": "Мы наконец нашли место для парковки."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "place",
+            "cefr": "A1",
+            "note": "самое общее слово для места",
+            "example": {
+              "text": "This is a nice place for a picnic.",
+              "translation": "Это хорошее место для пикника."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "B1",
+        "translation": "пятно; пятнышко, точка",
+        "explanation": "Небольшое пятно грязи или краски, а также круглые пятна в узоре или окраске животного.",
+        "examples": [
+          {
+            "text": "There's a spot of coffee on your shirt.",
+            "translation": "У тебя на рубашке пятно от кофе."
+          },
+          {
+            "text": "The dog has black spots.",
+            "translation": "У собаки чёрные пятна."
+          }
+        ]
+      }
+    ],
+    "other_meanings": [
+      {
+        "part_of_speech": "существительное",
+        "cefr": "B1",
+        "translation": "прыщ, прыщик",
+        "note": "британское; в американском чаще pimple, zit"
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "B2",
+        "translation": "место (в команде, рейтинге, программе); слот",
+        "note": "a spot on the team, top spot, a TV spot — рекламный ролик"
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C1",
+        "translation": "немного, чуточку",
+        "note": "a spot of lunch/trouble — британское разговорное"
+      },
+      {
+        "part_of_speech": "прилагательное",
+        "cefr": "C1",
+        "translation": "спотовый, с немедленной поставкой",
+        "note": "финансы: spot price; облака: AWS Spot Instances — дешёвые прерываемые виртуальные машины"
+      }
+    ],
+    "grammar": [
+      "Глагол переходный: spot something / somebody",
+      "spot somebody doing something — заметить, как кто-то что-то делает: I spotted him leaving.",
+      "spot that… / spot what/where…: She spotted that the test was failing.",
+      "Часто в пассиве: The singer was spotted in a café. — Певицу заметили в кафе.",
+      "В значениях «место», «пятно» существительное исчисляемое: a spot, two spots"
+    ],
+    "collocations": [
+      {
+        "text": "on the spot",
+        "translation": "сразу, тут же; на месте",
+        "note": "He was hired on the spot. — Его наняли сразу."
+      },
+      {
+        "text": "spot on",
+        "translation": "в точку, абсолютно верно",
+        "note": "британское разговорное"
+      },
+      {
+        "text": "blind spot",
+        "translation": "слепая зона; слабое место",
+        "note": "и про машину, и про знания"
+      },
+      {
+        "text": "have a soft spot for",
+        "translation": "питать слабость к",
+        "note": "I have a soft spot for old games."
+      },
+      {
+        "text": "hit the spot",
+        "translation": "то, что надо",
+        "note": "про еду или напиток, разговорное"
+      },
+      {
+        "text": "in a tight spot",
+        "translation": "в трудном положении",
+        "note": "разговорное"
+      },
+      {
+        "text": "spot check",
+        "translation": "выборочная проверка",
+        "note": "тоже есть в код-ревью и QA"
+      }
+    ],
+    "etymology": {
+      "source_language": "среднеанглийский, вероятно, из германских языков",
+      "source_word": "spot (ср. средненидерл. spotte)",
+      "literal": "пятнышко, крапинка",
+      "century": "примерно 12–13 век",
+      "explanation": "Сначала слово значило «пятно», потом «место», как точку на карте. Глагол «пометить пятном» примерно в 18 веке получил значение «опознать, приметить», то есть мысленно поставить метку.",
+      "uncertain": true
+    },
+    "mnemonics": [
+      "spot → «с-пот»: огромное пятно пота на футболке — все сразу его заметили (spot).",
+      "spot → «споткнулся»: споткнулся на ровном месте (spot), посмотрел вниз и заметил (spot) пятно (spot) на полу."
+    ]
+  }
+}

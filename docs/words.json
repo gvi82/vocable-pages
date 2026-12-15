@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T17:08:03Z",
+ "generated": "2026-12-15T17:11:15Z",
  "languages": [
   {
    "code": "en",
@@ -540,6 +540,17 @@
    "ru": [
     "трава"
    ]
+  },
+  {
+   "lang": "en",
+   "slug": "spot",
+   "word": "spot",
+   "translation": "заметить; место; пятно",
+   "cefr": "B1",
+   "created": "2026-12-15T17:11:15Z",
+   "updated": "2026-12-15T17:11:15Z",
+   "image": false,
+   "ru": []
   },
   {
    "lang": "en",
