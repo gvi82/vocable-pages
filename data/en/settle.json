@@ -1,0 +1,274 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "settle",
+  "key": "settle",
+  "created": "2026-12-15T19:08:03.167122+02:00",
+  "updated": "2026-12-15T19:08:03.167122+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 5204,
+    "output": 4070,
+    "cost_usd": 0.12304
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 5204,
+    "output": 4070,
+    "cost_usd": 0.12304
+  },
+  "entry": {
+    "word": "settle",
+    "lang": "en",
+    "translation": "уладить; поселиться; рассчитаться",
+    "parts_of_speech": [
+      "глагол"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/ˈsetl/"
+      },
+      {
+        "variant": "US",
+        "ipa": "/ˈsetl/",
+        "note": "t часто звучит как мягкое быстрое [ɾ], почти «сэдл»"
+      }
+    ],
+    "cefr": "B1",
+    "frequency": {
+      "label": "high",
+      "rank_approx": 2500,
+      "domains": [
+        "разговор",
+        "новости",
+        "право",
+        "финансы",
+        "IT (JavaScript)"
+      ],
+      "note": "очень часто во фразовых глаголах: settle down, settle in, settle for"
+    },
+    "forms": {
+      "title": "Формы глагола",
+      "items": [
+        {
+          "label": "Infinitive",
+          "value": "settle"
+        },
+        {
+          "label": "Past Simple",
+          "value": "settled"
+        },
+        {
+          "label": "Past Participle",
+          "value": "settled"
+        },
+        {
+          "label": "-ing форма",
+          "value": "settling"
+        }
+      ],
+      "type": "правильный",
+      "notes": [
+        "перед -ing конечная e выпадает: settle → settling",
+        "в прошедшем времени добавляется только -d: settled"
+      ]
+    },
+    "meanings": [
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B2",
+        "translation": "уладить, разрешить (спор, вопрос)",
+        "explanation": "Положить конец спору, конфликту или неясности, чтобы вопрос был окончательно закрыт. Часто в юридическом и деловом контексте.",
+        "examples": [
+          {
+            "text": "They settled the argument quickly.",
+            "translation": "Они быстро уладили спор."
+          },
+          {
+            "text": "The company settled the case out of court.",
+            "translation": "Компания урегулировала дело во внесудебном порядке."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "solve",
+            "cefr": "A2",
+            "note": "решить проблему",
+            "example": {
+              "text": "They solved the argument quickly.",
+              "translation": "Они быстро решили спор."
+            }
+          },
+          {
+            "word": "sort out",
+            "cefr": "B1",
+            "note": "разговорное «разрулить»",
+            "example": {
+              "text": "They sorted out the argument quickly.",
+              "translation": "Они быстро разрулили спор."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B1",
+        "translation": "поселиться, обосноваться",
+        "explanation": "Переехать куда-то, чтобы жить там постоянно, а не временно.",
+        "examples": [
+          {
+            "text": "My parents settled in Canada in 1995.",
+            "translation": "Мои родители поселились в Канаде в 1995 году."
+          },
+          {
+            "text": "He wants to settle near the sea.",
+            "translation": "Он хочет обосноваться у моря."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "move to",
+            "cefr": "A1",
+            "note": "просто «переехать», без оттенка постоянства",
+            "example": {
+              "text": "My parents moved to Canada in 1995.",
+              "translation": "Мои родители переехали в Канаду в 1995 году."
+            }
+          },
+          {
+            "word": "live",
+            "cefr": "A1",
+            "note": "жить",
+            "example": {
+              "text": "He wants to live near the sea.",
+              "translation": "Он хочет жить у моря."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B2",
+        "translation": "завершиться (о промисе — выполниться или отклониться)",
+        "explanation": "В JavaScript промис считается settled, когда он больше не pending: либо fulfilled, либо rejected. Отсюда Promise.allSettled().",
+        "style": "техническое (IT)",
+        "examples": [
+          {
+            "text": "Promise.allSettled() waits until all promises are settled.",
+            "translation": "Promise.allSettled() ждёт, пока все промисы завершатся."
+          },
+          {
+            "text": "Once a promise is settled, its state cannot change.",
+            "translation": "Когда промис завершён, его состояние уже не меняется."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "finish",
+            "cefr": "A1",
+            "note": "просто «закончиться», без уточнения результата",
+            "example": {
+              "text": "Promise.allSettled() waits until all promises finish.",
+              "translation": "Promise.allSettled() ждёт, пока все промисы закончатся."
+            }
+          }
+        ]
+      }
+    ],
+    "other_meanings": [
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B2",
+        "translation": "оплатить, рассчитаться (по счёту, долгу)",
+        "note": "settle the bill, settle a debt"
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B1",
+        "translation": "успокоиться; остепениться",
+        "note": "обычно settle down"
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B2",
+        "translation": "освоиться, устроиться на новом месте",
+        "note": "settle in / settle into a new job"
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B2",
+        "translation": "выбрать, остановиться на чём-то",
+        "note": "settle on a name, settle on React"
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B2",
+        "translation": "удобно устроиться, усесться",
+        "note": "settle into an armchair"
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "осесть, опуститься (о пыли, осадке)",
+        "note": "the dust settled"
+      }
+    ],
+    "grammar": [
+      "Бывает переходным (settle a dispute) и непереходным (they settled in Spain).",
+      "settle in/into + место, работа: освоиться (She settled into her new job).",
+      "settle on/upon + вариант: выбрать после раздумий.",
+      "settle for + что-то: согласиться на меньшее, чем хотелось (I settled for a cheaper laptop).",
+      "settle with + человек: рассчитаться с кем-то или договориться с кем-то.",
+      "Причастие settled часто употребляется как прилагательное: a settled life — размеренная, устоявшаяся жизнь."
+    ],
+    "collocations": [
+      {
+        "text": "settle down",
+        "translation": "успокоиться; остепениться, осесть",
+        "note": "часто о том, чтобы завести семью и дом"
+      },
+      {
+        "text": "settle for something",
+        "translation": "довольствоваться, согласиться на что-то",
+        "note": "don't settle for less — не соглашайся на меньшее"
+      },
+      {
+        "text": "settle the bill",
+        "translation": "оплатить счёт"
+      },
+      {
+        "text": "settle a dispute",
+        "translation": "урегулировать спор"
+      },
+      {
+        "text": "settle out of court",
+        "translation": "урегулировать дело без суда",
+        "note": "юридическое"
+      },
+      {
+        "text": "settle a score",
+        "translation": "свести счёты",
+        "note": "также settle old scores"
+      },
+      {
+        "text": "That settles it!",
+        "translation": "Решено!; Вопрос закрыт!",
+        "note": "разговорное"
+      }
+    ],
+    "etymology": {
+      "source_language": "древнеанглийский",
+      "source_word": "setlan",
+      "literal": "усаживать, помещать на место",
+      "century": "древнеанглийский период (до 12 века)",
+      "explanation": "Глагол образован от существительного setl «сиденье, место». Того же древнего корня, что sit и seat. Исходная идея — «посадить на место так, чтобы больше не двигалось». Отсюда «поселиться», «уладить» (вопрос «сел» и больше не шатается) и «завершиться» (о промисе)."
+    },
+    "mnemonics": [
+      "settle ← set (A1) «поставить, поместить»: поставить окончательно → поселиться, закрепить, уладить.",
+      "settle — «сел тут»: человек пришёл, сел тут и поселился навсегда. Промис тоже «сел» и больше не меняется.",
+      "settle — «седло»: ковбой слез с седла и осел на ранчо, а все споры с соседями уладил за одним столом."
+    ]
+  }
+}

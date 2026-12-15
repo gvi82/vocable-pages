@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T20:44:34Z",
+ "generated": "2026-12-15T17:08:03Z",
  "languages": [
   {
    "code": "en",
@@ -491,6 +491,17 @@
    "cefr": "B2",
    "created": "2026-11-28T17:43:29Z",
    "updated": "2026-11-28T17:43:29Z",
+   "image": false,
+   "ru": []
+  },
+  {
+   "lang": "en",
+   "slug": "settle",
+   "word": "settle",
+   "translation": "уладить; поселиться; рассчитаться",
+   "cefr": "B1",
+   "created": "2026-12-15T17:08:03Z",
+   "updated": "2026-12-15T17:08:03Z",
    "image": false,
    "ru": []
   },
