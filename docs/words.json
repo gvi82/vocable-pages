@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T22:53:27Z",
+ "generated": "2026-12-17T23:05:04Z",
  "languages": [
   {
    "code": "en",
@@ -638,6 +638,17 @@
    "cefr": "B2",
    "created": "2026-12-15T17:53:44Z",
    "updated": "2026-12-15T17:53:44Z",
+   "image": false,
+   "ru": []
+  },
+  {
+   "lang": "en",
+   "slug": "treatment",
+   "word": "treatment",
+   "translation": "лечение; обращение; обработка",
+   "cefr": "B1",
+   "created": "2026-12-17T23:05:04Z",
+   "updated": "2026-12-17T23:05:04Z",
    "image": false,
    "ru": []
   },

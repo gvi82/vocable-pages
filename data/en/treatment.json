@@ -1,0 +1,205 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "treatment",
+  "key": "treatment",
+  "created": "2026-12-18T01:05:04.621912+02:00",
+  "updated": "2026-12-18T01:05:04.621912+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 1872,
+    "cache_read": 3333,
+    "output": 3423,
+    "cost_usd": 0.0841106
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 1872,
+    "cache_read": 3333,
+    "output": 3423,
+    "cost_usd": 0.0841106
+  },
+  "entry": {
+    "word": "treatment",
+    "lang": "en",
+    "translation": "лечение; обращение; обработка",
+    "parts_of_speech": [
+      "существительное"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/ˈtriːtmənt/"
+      },
+      {
+        "variant": "US",
+        "ipa": "/ˈtriːtmənt/"
+      }
+    ],
+    "cefr": "B1",
+    "frequency": {
+      "label": "high",
+      "rank_approx": 1800,
+      "domains": [
+        "медицина",
+        "новости",
+        "наука",
+        "IT (A/B-тесты)",
+        "юриспруденция"
+      ]
+    },
+    "meanings": [
+      {
+        "part_of_speech": "существительное",
+        "cefr": "B1",
+        "translation": "лечение",
+        "explanation": "Медицинская помощь: лекарства, процедуры, операции, которыми лечат болезнь или травму.",
+        "examples": [
+          {
+            "text": "She is receiving treatment for cancer.",
+            "translation": "Она проходит лечение от рака."
+          },
+          {
+            "text": "The treatment worked very quickly.",
+            "translation": "Лечение подействовало очень быстро."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "medicine",
+            "cefr": "A2",
+            "note": "только про лекарства, а не про лечение в целом",
+            "example": {
+              "text": "The medicine worked very quickly.",
+              "translation": "Лекарство подействовало очень быстро."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "B2",
+        "translation": "обращение (с кем-то), отношение",
+        "explanation": "То, как с человеком или животным обходятся: хорошо, плохо, честно, несправедливо.",
+        "examples": [
+          {
+            "text": "The workers complained about unfair treatment.",
+            "translation": "Рабочие жаловались на несправедливое обращение."
+          },
+          {
+            "text": "I don't want any special treatment.",
+            "translation": "Мне не нужно никакого особого отношения."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "behaviour",
+            "cefr": "B1",
+            "note": "с акцентом на поведение того, кто обращается",
+            "example": {
+              "text": "The workers complained about the boss's unfair behaviour.",
+              "translation": "Рабочие жаловались на несправедливое поведение начальника."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C1",
+        "translation": "тестовый вариант (в A/B-тесте, эксперименте)",
+        "explanation": "Группа или версия, к которой применили изменение, — в отличие от контрольной (control). Пришло из клинических испытаний; в IT так называют новый вариант фичи в A/B-тесте.",
+        "style": "специальное: продуктовая аналитика, наука",
+        "examples": [
+          {
+            "text": "Users in the treatment group clicked 5% more.",
+            "translation": "Пользователи тестовой группы кликали на 5% больше."
+          },
+          {
+            "text": "We compared the control and the treatment.",
+            "translation": "Мы сравнили контрольный и тестовый варианты."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "new version",
+            "cefr": "B1",
+            "note": "разговорно, без научного оттенка",
+            "example": {
+              "text": "Users who saw the new version clicked 5% more.",
+              "translation": "Пользователи, видевшие новую версию, кликали на 5% больше."
+            }
+          }
+        ]
+      }
+    ],
+    "other_meanings": [
+      {
+        "part_of_speech": "существительное",
+        "cefr": "B2",
+        "translation": "обработка",
+        "note": "химическая или техническая: воды, дерева, отходов"
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C1",
+        "translation": "трактовка, освещение (темы)",
+        "note": "как тема подана в книге, фильме, статье"
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "B2",
+        "translation": "процедура (косметическая, спа)",
+        "note": "beauty treatments, массаж, уход за лицом"
+      }
+    ],
+    "grammar": [
+      "Исчисляемое и неисчисляемое: treatment (лечение вообще) и treatments (отдельные виды лечения или процедуры).",
+      "treatment for + болезнь: treatment for diabetes.",
+      "treatment of + кто/что: the treatment of patients, the treatment of prisoners.",
+      "Глаголы: receive / undergo / get treatment (проходить лечение), respond to treatment (поддаваться лечению).",
+      "under treatment: находиться на лечении.",
+      "Образовано от глагола treat + суффикс -ment."
+    ],
+    "collocations": [
+      {
+        "text": "medical treatment",
+        "translation": "медицинское лечение"
+      },
+      {
+        "text": "undergo treatment",
+        "translation": "проходить лечение",
+        "note": "более формально, чем receive / get"
+      },
+      {
+        "text": "special / preferential treatment",
+        "translation": "особое / льготное отношение"
+      },
+      {
+        "text": "the silent treatment",
+        "translation": "бойкот, игнор",
+        "note": "когда с человеком демонстративно не разговаривают"
+      },
+      {
+        "text": "give somebody the VIP / full treatment",
+        "translation": "принять кого-то по высшему разряду"
+      },
+      {
+        "text": "water treatment",
+        "translation": "очистка воды"
+      }
+    ],
+    "etymology": {
+      "source_language": "старофранцузский (из латыни)",
+      "source_word": "traitier ← лат. tractare",
+      "literal": "обращаться, обходиться с чем-то; таскать, трогать",
+      "century": "примерно 16 век",
+      "explanation": "Латинское tractare — от trahere «тянуть». Отсюда же tractor и русское «трактовать». Сначала глагол treat пришёл через французский, затем от него образовали treatment."
+    },
+    "mnemonics": [
+      "Тот же корень, что у «трактовать» (лат. tractare): treatment — и «трактовка» темы, и то, как с человеком «обходятся».",
+      "«ТРИ-Т-МЕНТа»: три мента ведут задержанного — это обращение (treatment), а после такого обращения ему нужно лечение (treatment).",
+      "В A/B-тесте control — это «контроль», а treatment — группа, которую «лечат» новой фичей."
+    ]
+  }
+}
