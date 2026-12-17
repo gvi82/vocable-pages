@@ -1,0 +1,266 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "fulfill",
+  "key": "fulfill",
+  "created": "2026-12-18T00:53:26.274996+02:00",
+  "updated": "2026-12-18T00:53:26.274996+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 1872,
+    "cache_read": 3333,
+    "output": 4242,
+    "cost_usd": 0.1004906
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 1872,
+    "cache_read": 3333,
+    "output": 4242,
+    "cost_usd": 0.1004906
+  },
+  "entry": {
+    "word": "fulfill",
+    "lang": "en",
+    "translation": "выполнять; осуществлять; удовлетворять (требованиям)",
+    "parts_of_speech": [
+      "глагол"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/fʊlˈfɪl/",
+        "note": "в британском написании fulfil"
+      },
+      {
+        "variant": "US",
+        "ipa": "/fʊlˈfɪl/",
+        "note": "в американском написании fulfill"
+      }
+    ],
+    "cefr": "B2",
+    "frequency": {
+      "label": "medium",
+      "domains": [
+        "деловой язык",
+        "новости",
+        "официальные документы",
+        "IT",
+        "психология и саморазвитие"
+      ],
+      "note": "Входит в Oxford 3000. Существительное fulfillment частотно в e-commerce: order fulfillment."
+    },
+    "forms": {
+      "title": "Формы глагола",
+      "items": [
+        {
+          "label": "Infinitive",
+          "value": "fulfill (UK: fulfil)"
+        },
+        {
+          "label": "Past Simple",
+          "value": "fulfilled"
+        },
+        {
+          "label": "Past Participle",
+          "value": "fulfilled"
+        },
+        {
+          "label": "-ing форма",
+          "value": "fulfilling"
+        },
+        {
+          "label": "3-е лицо ед. ч.",
+          "value": "fulfills (UK: fulfils)"
+        }
+      ],
+      "type": "правильный",
+      "notes": [
+        "Британское написание fulfil, fulfils с одной l, американское fulfill, fulfills с двумя.",
+        "В fulfilled и fulfilling l удваивается в обоих вариантах.",
+        "Существительное тоже различается: fulfilment (UK) и fulfillment (US)."
+      ]
+    },
+    "meanings": [
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B2",
+        "translation": "выполнять (обещание, обязанность, обязательство)",
+        "explanation": "Сделать то, что обещал или что от тебя требуется. Звучит формальнее, чем keep или do.",
+        "style": "нейтральное, ближе к формальному",
+        "examples": [
+          {
+            "text": "He always fulfills his promises.",
+            "translation": "Он всегда выполняет свои обещания."
+          },
+          {
+            "text": "Both sides must fulfill the contract.",
+            "translation": "Обе стороны должны выполнить договор."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "keep (a promise)",
+            "cefr": "A2",
+            "note": "только про обещания",
+            "example": {
+              "text": "He always keeps his promises.",
+              "translation": "Он всегда держит свои обещания."
+            }
+          },
+          {
+            "word": "do",
+            "cefr": "A1",
+            "note": "про обязанности и работу",
+            "example": {
+              "text": "Both sides must do what the contract says.",
+              "translation": "Обе стороны должны делать то, что сказано в договоре."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B2",
+        "translation": "удовлетворять (требованиям, условиям); выполнять (заказ, запрос); IT: разрешаться (о Promise)",
+        "explanation": "Соответствовать требованиям или обработать заказ либо запрос. В IT: в JavaScript у Promise есть состояния pending, fulfilled и rejected. Fulfilled означает, что промис успешно завершился со значением. В e-commerce order fulfillment означает обработку и доставку заказов.",
+        "examples": [
+          {
+            "text": "The promise is fulfilled when the data arrives.",
+            "translation": "Промис разрешается (успешно завершается), когда приходят данные."
+          },
+          {
+            "text": "Your code doesn't fulfill the requirements.",
+            "translation": "Твой код не удовлетворяет требованиям."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "complete",
+            "cefr": "B1",
+            "note": "про заказы и запросы",
+            "example": {
+              "text": "We complete most orders in two days.",
+              "translation": "Мы выполняем большинство заказов за 2 дня."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B2",
+        "translation": "осуществлять, реализовывать (мечту, амбиции, потенциал)",
+        "explanation": "Добиться того, о чём мечтал, или полностью раскрыть свои способности.",
+        "examples": [
+          {
+            "text": "She finally fulfilled her dream of visiting Japan.",
+            "translation": "Она наконец осуществила мечту побывать в Японии."
+          },
+          {
+            "text": "He never fulfilled his potential.",
+            "translation": "Он так и не раскрыл свой потенциал."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "come true",
+            "cefr": "B1",
+            "note": "про мечту; мечта становится подлежащим",
+            "example": {
+              "text": "Her dream of visiting Japan finally came true.",
+              "translation": "Её мечта побывать в Японии наконец сбылась."
+            }
+          },
+          {
+            "word": "reach",
+            "cefr": "A2",
+            "note": "про цель или потенциал",
+            "example": {
+              "text": "He never reached his potential.",
+              "translation": "Он так и не достиг своего потенциала."
+            }
+          }
+        ]
+      }
+    ],
+    "other_meanings": [
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B2",
+        "translation": "выполнять (роль, функцию)",
+        "note": "fulfill a role / a function"
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B2",
+        "translation": "удовлетворять (потребность)",
+        "note": "fulfill a need / a demand"
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "реализовать себя, найти удовлетворение",
+        "note": "fulfill oneself; работа, которая наполняет жизнь смыслом"
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "сбываться (о пророчестве, предсказании)",
+        "note": "чаще в пассиве: the prophecy was fulfilled"
+      }
+    ],
+    "grammar": [
+      "Переходный глагол: всегда с дополнением (fulfill a promise, fulfill requirements).",
+      "Часто употребляется в пассиве: The conditions were fulfilled.",
+      "Возвратная конструкция fulfill oneself означает «реализовать себя».",
+      "Прилагательное fulfilled значит «довольный жизнью, реализованный»: I feel fulfilled.",
+      "Прилагательное fulfilling значит «приносящий удовлетворение»: a fulfilling job.",
+      "Существительное fulfillment (US) / fulfilment (UK) значит «выполнение, осуществление; удовлетворение»."
+    ],
+    "collocations": [
+      {
+        "text": "fulfill a promise / an obligation",
+        "translation": "выполнить обещание / обязательство"
+      },
+      {
+        "text": "fulfill the requirements / criteria",
+        "translation": "удовлетворять требованиям / критериям"
+      },
+      {
+        "text": "fulfill your potential",
+        "translation": "раскрыть свой потенциал"
+      },
+      {
+        "text": "fulfill a dream / an ambition",
+        "translation": "осуществить мечту / амбиции"
+      },
+      {
+        "text": "order fulfillment",
+        "translation": "обработка и выполнение заказов",
+        "note": "термин из e-commerce и логистики"
+      },
+      {
+        "text": "a self-fulfilling prophecy",
+        "translation": "самосбывающееся пророчество",
+        "note": "ожидание, которое само вызывает ожидаемый результат"
+      },
+      {
+        "text": "a fulfilling job / life",
+        "translation": "работа / жизнь, приносящая удовлетворение"
+      }
+    ],
+    "etymology": {
+      "source_language": "древнеанглийский",
+      "source_word": "fullfyllan",
+      "literal": "наполнить доверху (full «полный» + fyllan «наполнять»)",
+      "century": "примерно 11 век",
+      "explanation": "Сначала слово значило «наполнить до краёв». Потом значение стало переносным: «наполнить» обещание или мечту делом, то есть выполнить или осуществить их."
+    },
+    "mnemonics": [
+      "fulfill ← full (A1) + fill (A2): «заполнить полностью». Выполнить обещание значит заполнить его делом до краёв, без пустот.",
+      "«Фул-ФИЛ»: друг Фил обещал залить бак до полного и выполнил обещание: бак full, Фил доволен.",
+      "Представь промис в JS как пустой стакан со статусом pending. Пришли данные, стакан налили до краёв (full + fill), и статус стал fulfilled."
+    ]
+  }
+}
