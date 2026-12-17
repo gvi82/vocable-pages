@@ -1,0 +1,261 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "pursue",
+  "key": "pursue",
+  "created": "2026-12-18T00:49:42.916357+02:00",
+  "updated": "2026-12-18T00:49:42.916357+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 5205,
+    "output": 3656,
+    "cost_usd": 0.11476800000000001
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 5205,
+    "output": 3656,
+    "cost_usd": 0.11476800000000001
+  },
+  "entry": {
+    "word": "pursue",
+    "lang": "en",
+    "translation": "добиваться; заниматься (чем-то); преследовать",
+    "parts_of_speech": [
+      "глагол"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/pəˈsjuː/"
+      },
+      {
+        "variant": "US",
+        "ipa": "/pərˈsuː/"
+      }
+    ],
+    "cefr": "B2",
+    "frequency": {
+      "label": "high",
+      "rank_approx": 2500,
+      "domains": [
+        "новости",
+        "деловая речь",
+        "образование и карьера",
+        "юриспруденция",
+        "политика"
+      ],
+      "note": "В письменной речи встречается заметно чаще, чем в разговорной"
+    },
+    "forms": {
+      "title": "Формы глагола",
+      "items": [
+        {
+          "label": "Infinitive",
+          "value": "pursue"
+        },
+        {
+          "label": "Past Simple",
+          "value": "pursued"
+        },
+        {
+          "label": "Past Participle",
+          "value": "pursued"
+        },
+        {
+          "label": "-ing форма",
+          "value": "pursuing"
+        }
+      ],
+      "type": "правильный",
+      "notes": [
+        "Немая e в конце выпадает перед -ing и -ed: pursue → pursuing, pursued"
+      ]
+    },
+    "meanings": [
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B2",
+        "translation": "добиваться, стремиться к (цели, мечте, карьере)",
+        "explanation": "Долго и целенаправленно идти к цели. Самое частое значение, особенно в связке с career, goal, dream, degree.",
+        "examples": [
+          {
+            "text": "She left her job to pursue her dream.",
+            "translation": "Она ушла с работы, чтобы осуществить свою мечту."
+          },
+          {
+            "text": "He wants to pursue a career in data science.",
+            "translation": "Он хочет построить карьеру в data science."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "work towards",
+            "cefr": "B1",
+            "note": "подчёркивает постепенные усилия",
+            "example": {
+              "text": "She left her job to work towards her dream.",
+              "translation": "Она ушла с работы, чтобы идти к своей мечте."
+            }
+          },
+          {
+            "word": "go after",
+            "cefr": "B1",
+            "note": "разговорнее, энергичнее",
+            "example": {
+              "text": "She left her job to go after her dream.",
+              "translation": "Она ушла с работы, чтобы добиваться своей мечты."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B2",
+        "translation": "заниматься, продолжать (дело, расследование, учёбу); проводить (политику)",
+        "explanation": "Продолжать что-то делать или разбираться в вопросе, не бросая. Типичны сочетания: pursue the matter, pursue an investigation, pursue a policy, pursue an idea.",
+        "style": "скорее формальное",
+        "examples": [
+          {
+            "text": "The team decided not to pursue this approach.",
+            "translation": "Команда решила не развивать этот подход."
+          },
+          {
+            "text": "Police are pursuing several lines of inquiry.",
+            "translation": "Полиция отрабатывает несколько версий."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "continue with",
+            "cefr": "A2",
+            "note": "просто «продолжать»",
+            "example": {
+              "text": "The team decided not to continue with this approach.",
+              "translation": "Команда решила не продолжать этот подход."
+            }
+          },
+          {
+            "word": "follow up",
+            "cefr": "B1",
+            "note": "разбираться дальше, довести до конца",
+            "example": {
+              "text": "I'll follow up on this matter tomorrow.",
+              "translation": "Я займусь этим вопросом завтра."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "преследовать, гнаться",
+        "explanation": "Буквально гнаться за кем-то, чтобы поймать. Чаще в новостях и художественных текстах, чем в разговоре.",
+        "style": "книжное, новостное",
+        "examples": [
+          {
+            "text": "The police pursued the stolen car for miles.",
+            "translation": "Полиция много миль преследовала угнанную машину."
+          },
+          {
+            "text": "He was pursued by reporters everywhere.",
+            "translation": "Его повсюду преследовали журналисты."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "chase",
+            "cefr": "B1",
+            "note": "обычное разговорное «гнаться»",
+            "example": {
+              "text": "The police chased the stolen car for miles.",
+              "translation": "Полиция много миль гналась за угнанной машиной."
+            }
+          },
+          {
+            "word": "follow",
+            "cefr": "A2",
+            "note": "мягче: просто «следовать за»",
+            "example": {
+              "text": "He was followed by reporters everywhere.",
+              "translation": "За ним повсюду ходили журналисты."
+            }
+          }
+        ]
+      }
+    ],
+    "other_meanings": [
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "добиваться (чьей-то любви), ухаживать",
+        "note": "pursue a woman / a man — настойчиво ухаживать"
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "заниматься (хобби, интересами)",
+        "note": "pursue interests / hobbies — уделять время увлечениям"
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C2",
+        "translation": "преследовать (о неудачах, проблемах)",
+        "note": "переносно: be pursued by bad luck — неудачи преследуют"
+      }
+    ],
+    "grammar": [
+      "Переходный глагол, дополнение идёт сразу, без предлога: pursue a goal (не pursue for a goal).",
+      "Пассив употребляется: The suspect was pursued by police.",
+      "Существительное — pursuit: in pursuit of something (в погоне за, в стремлении к); the pursuit of happiness.",
+      "pursue a career in + сфера: pursue a career in IT.",
+      "Связанное слово: pursuer — преследователь."
+    ],
+    "collocations": [
+      {
+        "text": "pursue a career (in)",
+        "translation": "строить карьеру (в)"
+      },
+      {
+        "text": "pursue a goal / a dream",
+        "translation": "добиваться цели / мечты"
+      },
+      {
+        "text": "pursue a degree",
+        "translation": "учиться на степень",
+        "note": "pursue a master's degree — учиться в магистратуре"
+      },
+      {
+        "text": "pursue the matter",
+        "translation": "продолжать разбираться в вопросе",
+        "note": "часто с отрицанием: I won't pursue the matter — не буду развивать эту тему"
+      },
+      {
+        "text": "pursue legal action",
+        "translation": "обратиться в суд, начать судебное преследование"
+      },
+      {
+        "text": "pursue a policy",
+        "translation": "проводить политику"
+      },
+      {
+        "text": "in pursuit of",
+        "translation": "в погоне за; в стремлении к",
+        "note": "in pursuit of perfection — в погоне за совершенством"
+      }
+    ],
+    "etymology": {
+      "source_language": "англо-нормандский (старофранцузский), из латыни",
+      "source_word": "pursuer, poursuir ← лат. prosequi",
+      "literal": "pro- «вперёд» + sequi «следовать» — «следовать вперёд, за кем-то»",
+      "century": "примерно 14 век",
+      "explanation": "Тот же латинский корень sequi, что в sequence и consequence, а prosequi дало ещё и prosecute (преследовать в суде). Отсюда юридический оттенок: pursue legal action."
+    },
+    "mnemonics": [
+      "pursue ≈ «пёр к Сью»: упрямый парень пёр через весь город к девушке Сью — добивался её и гнался за ней. Добиваться и преследовать одновременно.",
+      "Корень как в sequence: pursue — «идти следом» за целью шаг за шагом, как цикл while (!goal) { tryAgain(); }.",
+      "«Пёрсью» — как «прёшь»: упорно прёшь к цели, пока не добьёшься."
+    ]
+  }
+}
