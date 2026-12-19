@@ -1,0 +1,210 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "comprehensive",
+  "key": "comprehensive",
+  "created": "2026-12-19T22:00:27.51857+02:00",
+  "updated": "2026-12-19T22:00:27.51857+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 1874,
+    "cache_read": 3333,
+    "output": 3295,
+    "cost_usd": 0.0815666
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 1874,
+    "cache_read": 3333,
+    "output": 3295,
+    "cost_usd": 0.0815666
+  },
+  "entry": {
+    "word": "comprehensive",
+    "lang": "en",
+    "translation": "всеобъемлющий; исчерпывающий; полный",
+    "parts_of_speech": [
+      "прилагательное",
+      "существительное"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/ˌkɒmprɪˈhensɪv/"
+      },
+      {
+        "variant": "US",
+        "ipa": "/ˌkɑːmprɪˈhensɪv/"
+      }
+    ],
+    "cefr": "B2",
+    "frequency": {
+      "label": "medium",
+      "rank_approx": 4000,
+      "domains": [
+        "официальные документы",
+        "новости",
+        "наука",
+        "IT",
+        "бизнес",
+        "страхование"
+      ],
+      "note": "Типично для письменной и формальной речи. В разговоре чаще говорят complete или full."
+    },
+    "meanings": [
+      {
+        "part_of_speech": "прилагательное",
+        "cefr": "B2",
+        "translation": "всеобъемлющий, исчерпывающий, полный",
+        "explanation": "Охватывает всё или почти всё, что нужно, ничего важного не упущено. Так говорят о руководствах, списках, обзорах, исследованиях, а в IT — о документации и тестах.",
+        "style": "нейтральное, чаще письменное",
+        "examples": [
+          {
+            "text": "This is a comprehensive guide to Python.",
+            "translation": "Это исчерпывающее руководство по Python."
+          },
+          {
+            "text": "We need comprehensive tests before the release.",
+            "translation": "Перед релизом нам нужны полноценные тесты."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "complete",
+            "cefr": "B1",
+            "note": "полный, законченный",
+            "example": {
+              "text": "This is a complete guide to Python.",
+              "translation": "Это полное руководство по Python."
+            }
+          },
+          {
+            "word": "full",
+            "cefr": "A2",
+            "note": "полный, самое простое слово",
+            "example": {
+              "text": "We need full tests before the release.",
+              "translation": "Перед релизом нам нужны полные тесты."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "прилагательное",
+        "cefr": "C1",
+        "translation": "убедительный, разгромный (о победе или поражении)",
+        "explanation": "Победа с большим отрывом, без шансов для соперника. Типично для британских спортивных новостей.",
+        "style": "в основном британское, спортивная журналистика",
+        "examples": [
+          {
+            "text": "It was a comprehensive win for the home team.",
+            "translation": "Это была убедительная победа хозяев поля."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "easy",
+            "cefr": "A1",
+            "note": "лёгкая, без борьбы",
+            "example": {
+              "text": "It was an easy win for the home team.",
+              "translation": "Это была лёгкая победа хозяев поля."
+            }
+          },
+          {
+            "word": "clear",
+            "cefr": "A2",
+            "note": "явная, бесспорная",
+            "example": {
+              "text": "It was a clear win for the home team.",
+              "translation": "Это была явная победа хозяев поля."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "прилагательное",
+        "cefr": "C1",
+        "translation": "полный (о страховке), с полным покрытием; ≈ каско",
+        "explanation": "Страховка, которая покрывает почти все риски, в том числе ущерб собственной машине.",
+        "style": "термин страхования",
+        "examples": [
+          {
+            "text": "I have comprehensive insurance on my car.",
+            "translation": "У меня на машину полная страховка."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "full",
+            "cefr": "A2",
+            "note": "в британском варианте также full cover",
+            "example": {
+              "text": "I have full insurance on my car.",
+              "translation": "У меня на машину полная страховка."
+            }
+          }
+        ]
+      }
+    ],
+    "other_meanings": [
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C1",
+        "translation": "общеобразовательная школа",
+        "note": "британское; сокращение от comprehensive school, государственная школа без отбора учеников по способностям"
+      }
+    ],
+    "grammar": [
+      "Обычно стоит перед существительным: a comprehensive review, comprehensive documentation.",
+      "Имеет степени сравнения: more comprehensive, the most comprehensive.",
+      "Не путай с comprehensible (понятный). Оба слова от comprehend, но comprehensive значит «охватывающий всё», а comprehensible — «доступный для понимания».",
+      "Однокоренные слова: наречие comprehensively (полностью, наголову: comprehensively beaten), существительное comprehensiveness (полнота)."
+    ],
+    "collocations": [
+      {
+        "text": "comprehensive guide",
+        "translation": "исчерпывающее руководство"
+      },
+      {
+        "text": "comprehensive overview",
+        "translation": "подробный, всесторонний обзор"
+      },
+      {
+        "text": "comprehensive list",
+        "translation": "полный список"
+      },
+      {
+        "text": "comprehensive documentation",
+        "translation": "полная документация",
+        "note": "частое сочетание в IT"
+      },
+      {
+        "text": "comprehensive test suite",
+        "translation": "полный набор тестов",
+        "note": "IT"
+      },
+      {
+        "text": "comprehensive insurance / coverage",
+        "translation": "полная страховка / полное покрытие"
+      },
+      {
+        "text": "comprehensive school",
+        "translation": "общеобразовательная школа",
+        "note": "британское"
+      }
+    ],
+    "etymology": {
+      "source_language": "латынь (поздняя)",
+      "source_word": "comprehensivus ← comprehendere",
+      "literal": "охватывающий, схватывающий целиком (com- «вместе, полностью» + prehendere «хватать»)",
+      "century": "примерно 17 век",
+      "explanation": "От того же глагола comprehendere пришло comprehend: «понять» значит «охватить умом». А comprehensive — это то, что охватывает всё целиком."
+    },
+    "mnemonics": [
+      "«Комп рехнулся» — compre-hensive: компьютер рехнулся, потому что запустил всеобъемлющую проверку всего диска сразу.",
+      "com- (полностью) + prehend (хватать): comprehensive guide «схватил» всю тему целиком, от и до."
+    ]
+  }
+}

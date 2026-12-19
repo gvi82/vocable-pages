@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T19:54:29Z",
+ "generated": "2026-12-19T20:00:27Z",
  "languages": [
   {
    "code": "en",
@@ -88,6 +88,17 @@
    "cefr": "B2",
    "created": "2026-12-02T19:59:11Z",
    "updated": "2026-12-02T19:59:11Z",
+   "image": false,
+   "ru": []
+  },
+  {
+   "lang": "en",
+   "slug": "comprehensive",
+   "word": "comprehensive",
+   "translation": "всеобъемлющий; исчерпывающий; полный",
+   "cefr": "B2",
+   "created": "2026-12-19T20:00:27Z",
+   "updated": "2026-12-19T20:00:27Z",
    "image": false,
    "ru": []
   },
