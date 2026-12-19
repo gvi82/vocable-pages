@@ -1,0 +1,173 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "merely",
+  "key": "merely",
+  "created": "2026-12-19T18:59:03.776846+02:00",
+  "updated": "2026-12-19T18:59:03.776846+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 5204,
+    "output": 2408,
+    "cost_usd": 0.0898
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 5204,
+    "output": 2408,
+    "cost_usd": 0.0898
+  },
+  "entry": {
+    "word": "merely",
+    "lang": "en",
+    "translation": "просто; всего лишь; только",
+    "parts_of_speech": [
+      "наречие"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/ˈmɪəli/"
+      },
+      {
+        "variant": "US",
+        "ipa": "/ˈmɪrli/"
+      }
+    ],
+    "cefr": "B2",
+    "frequency": {
+      "label": "high",
+      "rank_approx": 3000,
+      "domains": [
+        "книги",
+        "новости",
+        "научные и деловые тексты",
+        "документация"
+      ],
+      "note": "Чуть более книжное, чем just и only: в разговоре чаще говорят just."
+    },
+    "meanings": [
+      {
+        "part_of_speech": "наречие",
+        "cefr": "B2",
+        "translation": "просто, всего лишь, лишь",
+        "explanation": "Подчёркивает, что что-то меньше, проще или незначительнее, чем можно подумать: «это всего лишь X, не более того».",
+        "style": "нейтральное, ближе к письменному",
+        "examples": [
+          {
+            "text": "This function merely returns a copy of the list.",
+            "translation": "Эта функция просто возвращает копию списка."
+          },
+          {
+            "text": "I was merely asking a question.",
+            "translation": "Я всего лишь задал вопрос."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "just",
+            "cefr": "A2",
+            "note": "самый частый разговорный вариант",
+            "example": {
+              "text": "I was just asking a question.",
+              "translation": "Я просто задал вопрос."
+            }
+          },
+          {
+            "word": "only",
+            "cefr": "A1",
+            "note": "чуть сильнее подчёркивает ограничение",
+            "example": {
+              "text": "This function only returns a copy of the list.",
+              "translation": "Эта функция только возвращает копию списка."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "наречие",
+        "cefr": "B2",
+        "translation": "не только… но и (в конструкции not merely… but)",
+        "explanation": "Говорит, что одного факта мало, есть ещё что-то важнее или сверх того.",
+        "style": "формальное, письменное",
+        "examples": [
+          {
+            "text": "It's not merely a bug, but a security risk.",
+            "translation": "Это не просто баг, а угроза безопасности."
+          },
+          {
+            "text": "She is not merely smart, but also kind.",
+            "translation": "Она не только умная, но и добрая."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "not only… but also",
+            "cefr": "B1",
+            "note": "тот же смысл, привычнее",
+            "example": {
+              "text": "It's not only a bug, but also a security risk.",
+              "translation": "Это не только баг, но и угроза безопасности."
+            }
+          },
+          {
+            "word": "not just",
+            "cefr": "A2",
+            "note": "разговорный вариант",
+            "example": {
+              "text": "It's not just a bug, it's a security risk.",
+              "translation": "Это не просто баг, это угроза безопасности."
+            }
+          }
+        ]
+      }
+    ],
+    "grammar": [
+      "Обычно стоит перед смысловым глаголом (It merely shows…) или после be (It is merely a test).",
+      "Может стоять перед существительным, числом или придаточным: merely a child, merely 5 minutes, merely because…",
+      "Устойчивая конструкция not merely… but (also) — «не только… но и».",
+      "Родственное прилагательное mere — только перед существительным: a mere child, a mere 10 dollars (нельзя сказать «the child is mere»)."
+    ],
+    "collocations": [
+      {
+        "text": "not merely… but (also)",
+        "translation": "не только… но и"
+      },
+      {
+        "text": "merely because",
+        "translation": "просто потому что"
+      },
+      {
+        "text": "merely a matter of time",
+        "translation": "лишь вопрос времени"
+      },
+      {
+        "text": "merely by doing something",
+        "translation": "просто сделав что-то, одним лишь тем, что…",
+        "note": "merely by clicking a button — одним нажатием кнопки"
+      },
+      {
+        "text": "merely a suggestion",
+        "translation": "всего лишь предложение"
+      },
+      {
+        "text": "merely to",
+        "translation": "лишь для того, чтобы",
+        "note": "I said it merely to help — я сказал это лишь чтобы помочь"
+      }
+    ],
+    "etymology": {
+      "source_language": "латынь (через старофранцузский)",
+      "source_word": "merus",
+      "literal": "чистый, неразбавленный (о вине)",
+      "century": "примерно 15 век",
+      "explanation": "Латинское merus → старофранцузское mier → английское mere «чистый, сплошной». Сначала merely значило «целиком, исключительно» (ничего, кроме этого), а отсюда к 16–17 веку развилось «всего лишь»."
+    },
+    "mnemonics": [
+      "«Мели, Емеля» — merely звучит похоже на «мерли/мели»: всё, что он болтает, — merely слова, всего лишь болтовня.",
+      "«Мы не умерли, мы merely устали» — не умерли, а всего лишь устали.",
+      "Латинское merus — «неразбавленное вино»: merely — «чистое X, без всего лишнего», то есть просто X и только."
+    ]
+  }
+}

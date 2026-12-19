@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T23:05:04Z",
+ "generated": "2026-12-19T16:59:03Z",
  "languages": [
   {
    "code": "en",
@@ -371,6 +371,17 @@
    "ru": [
     "воспоминания"
    ]
+  },
+  {
+   "lang": "en",
+   "slug": "merely",
+   "word": "merely",
+   "translation": "просто; всего лишь; только",
+   "cefr": "B2",
+   "created": "2026-12-19T16:59:03Z",
+   "updated": "2026-12-19T16:59:03Z",
+   "image": false,
+   "ru": []
   },
   {
    "lang": "en",
