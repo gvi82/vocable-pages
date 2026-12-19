@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T16:59:03Z",
+ "generated": "2026-12-19T19:43:33Z",
  "languages": [
   {
    "code": "en",
@@ -649,6 +649,17 @@
    "cefr": "B2",
    "created": "2026-12-15T17:53:44Z",
    "updated": "2026-12-15T17:53:44Z",
+   "image": false,
+   "ru": []
+  },
+  {
+   "lang": "en",
+   "slug": "treat",
+   "word": "treat",
+   "translation": "обращаться (с кем-то); лечить; угощение",
+   "cefr": "B1",
+   "created": "2026-12-19T19:43:33Z",
+   "updated": "2026-12-19T19:43:33Z",
    "image": false,
    "ru": []
   },

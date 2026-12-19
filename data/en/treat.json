@@ -1,0 +1,218 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "treat",
+  "key": "treat",
+  "created": "2026-12-19T21:43:33.300907+02:00",
+  "updated": "2026-12-19T21:43:33.300907+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 5204,
+    "output": 3078,
+    "cost_usd": 0.10320000000000001
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 5204,
+    "output": 3078,
+    "cost_usd": 0.10320000000000001
+  },
+  "entry": {
+    "word": "treat",
+    "lang": "en",
+    "translation": "обращаться (с кем-то); лечить; угощение",
+    "parts_of_speech": [
+      "глагол",
+      "существительное"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/triːt/"
+      },
+      {
+        "variant": "US",
+        "ipa": "/triːt/"
+      }
+    ],
+    "cefr": "B1",
+    "frequency": {
+      "label": "high",
+      "rank_approx": 1200,
+      "domains": [
+        "разговор",
+        "медицина",
+        "новости",
+        "IT"
+      ],
+      "note": "Глагол намного частотнее существительного"
+    },
+    "forms": {
+      "title": "Формы глагола",
+      "items": [
+        {
+          "label": "Infinitive",
+          "value": "treat"
+        },
+        {
+          "label": "Past Simple",
+          "value": "treated"
+        },
+        {
+          "label": "Past Participle",
+          "value": "treated"
+        },
+        {
+          "label": "-ing форма",
+          "value": "treating"
+        }
+      ],
+      "type": "правильный",
+      "notes": [
+        "Согласная не удваивается: treated, treating"
+      ]
+    },
+    "meanings": [
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B1",
+        "translation": "обращаться (с кем-то), относиться; рассматривать как",
+        "explanation": "Как вы ведёте себя с человеком или вещью. С as/like: считать чем-то, воспринимать как что-то. В IT: «treat warnings as errors» — считать предупреждения ошибками.",
+        "examples": [
+          {
+            "text": "She treats her employees very well.",
+            "translation": "Она очень хорошо обращается со своими сотрудниками."
+          },
+          {
+            "text": "The compiler treats warnings as errors.",
+            "translation": "Компилятор считает предупреждения ошибками."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "be good/nice/bad to",
+            "cefr": "A2",
+            "note": "Для «хорошо/плохо обращаться»",
+            "example": {
+              "text": "She is very good to her employees.",
+              "translation": "Она очень хорошо относится к своим сотрудникам."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B1",
+        "translation": "лечить",
+        "explanation": "Медицинская помощь человеку или лечение болезни. Предлог for — от чего лечат.",
+        "examples": [
+          {
+            "text": "The doctor treated him for a broken arm.",
+            "translation": "Врач лечил ему сломанную руку."
+          },
+          {
+            "text": "This disease is easy to treat.",
+            "translation": "Эту болезнь легко лечить."
+          }
+        ]
+      },
+      {
+        "part_of_speech": "существительное / глагол",
+        "cefr": "B1",
+        "translation": "угощение, удовольствие; угощать",
+        "explanation": "Существительное: что-то приятное и особенное (вкусность, поход куда-то). Глагол treat somebody (to something): угостить, заплатить за кого-то.",
+        "style": "чаще разговорное",
+        "examples": [
+          {
+            "text": "Ice cream is a special treat for the kids.",
+            "translation": "Мороженое — особое лакомство для детей."
+          },
+          {
+            "text": "Put your money away, it's my treat.",
+            "translation": "Убери деньги, я угощаю."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "pay (for)",
+            "cefr": "A2",
+            "note": "Для «угощать, платить за кого-то»",
+            "example": {
+              "text": "Put your money away, I'll pay.",
+              "translation": "Убери деньги, я заплачу."
+            }
+          }
+        ]
+      }
+    ],
+    "other_meanings": [
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "обрабатывать (веществом)",
+        "note": "Химия, производство: treated wood — обработанная древесина"
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "рассматривать, освещать (тему)",
+        "note": "Книжное: о книге, статье, докладе"
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B2",
+        "translation": "побаловать себя",
+        "note": "treat yourself / treat oneself to something"
+      }
+    ],
+    "grammar": [
+      "Переходный глагол: treat somebody/something + наречие: treat someone badly (не bad).",
+      "treat somebody as / like something: относиться как к кому-то (treat me like a child).",
+      "treat somebody for something: лечить от чего-то (treated for cancer).",
+      "treat somebody/yourself to something: угостить, побаловать чем-то (I treated myself to a new laptop).",
+      "Существительное treat исчисляемое: a treat, treats.",
+      "Существительное от глагола: treatment (обращение; лечение)."
+    ],
+    "collocations": [
+      {
+        "text": "treat someone like a child",
+        "translation": "обращаться с кем-то как с ребёнком"
+      },
+      {
+        "text": "treat with respect",
+        "translation": "относиться с уважением"
+      },
+      {
+        "text": "my treat",
+        "translation": "я угощаю"
+      },
+      {
+        "text": "treat yourself",
+        "translation": "побалуй себя"
+      },
+      {
+        "text": "trick or treat",
+        "translation": "«сладость или гадость»",
+        "note": "Фраза детей на Хэллоуин"
+      },
+      {
+        "text": "work a treat",
+        "translation": "сработать отлично",
+        "note": "Британское разговорное"
+      }
+    ],
+    "etymology": {
+      "source_language": "старофранцузский ← латынь",
+      "source_word": "traitier ← tractare",
+      "literal": "таскать, обращаться с чем-то, обсуждать",
+      "century": "примерно 13–14 век",
+      "explanation": "Латинское tractare происходит от trahere («тянуть»). Отсюда же русские «трактовать», «трактат» и «трактор»: treat — это как вы «трактуете» человека, то есть как с ним обращаетесь."
+    },
+    "mnemonics": [
+      "Связь с русским «трактовать» (тот же латинский корень): как ты человека трактуешь, так с ним и обращаешься.",
+      "«ТРИ-т»: врач лечит (treat) пациента, натирая его мазью: «Три сильнее!»",
+      "«ТРИ» пирожных: бабушка угощает (treat) внука, и каждый раз ровно три."
+    ]
+  }
+}
