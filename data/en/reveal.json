@@ -1,0 +1,238 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "reveal",
+  "key": "reveal",
+  "created": "2026-12-19T21:54:29.23683+02:00",
+  "updated": "2026-12-19T21:54:29.23683+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 1871,
+    "cache_read": 3333,
+    "output": 3646,
+    "cost_usd": 0.08856259999999999
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 1871,
+    "cache_read": 3333,
+    "output": 3646,
+    "cost_usd": 0.08856259999999999
+  },
+  "entry": {
+    "word": "reveal",
+    "lang": "en",
+    "translation": "раскрывать; показывать; обнаруживать",
+    "parts_of_speech": [
+      "глагол",
+      "существительное"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/rɪˈviːl/"
+      },
+      {
+        "variant": "US",
+        "ipa": "/rɪˈviːl/"
+      }
+    ],
+    "cefr": "B2",
+    "frequency": {
+      "label": "high",
+      "rank_approx": 2000,
+      "domains": [
+        "новости",
+        "наука и исследования",
+        "литература",
+        "разговор",
+        "IT (интерфейсы)"
+      ],
+      "note": "Особенно часто встречается в новостях и научных текстах: «study reveals…», «report reveals…»"
+    },
+    "forms": {
+      "title": "Формы глагола",
+      "items": [
+        {
+          "label": "Infinitive",
+          "value": "reveal"
+        },
+        {
+          "label": "Past Simple",
+          "value": "revealed"
+        },
+        {
+          "label": "Past Participle",
+          "value": "revealed"
+        },
+        {
+          "label": "-ing форма",
+          "value": "revealing"
+        }
+      ],
+      "type": "правильный",
+      "notes": [
+        "Согласная l не удваивается ни в британском, ни в американском варианте: revealed, revealing (перед l стоит долгий гласный ea)"
+      ]
+    },
+    "meanings": [
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B2",
+        "translation": "раскрывать, сообщать, разглашать (секрет, информацию)",
+        "explanation": "Так говорят, когда делают известным то, что раньше было тайной или неизвестным. Часто про новости, исследования и секреты.",
+        "examples": [
+          {
+            "text": "She refused to reveal her name.",
+            "translation": "Она отказалась назвать своё имя."
+          },
+          {
+            "text": "The study revealed that most users skip the docs.",
+            "translation": "Исследование показало, что большинство пользователей не читают документацию."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "tell",
+            "cefr": "A1",
+            "note": "про секрет или информацию, которую сообщает человек",
+            "example": {
+              "text": "She refused to tell her name.",
+              "translation": "Она отказалась назвать своё имя."
+            }
+          },
+          {
+            "word": "show",
+            "cefr": "A1",
+            "note": "про исследования, данные, отчёты",
+            "example": {
+              "text": "The study showed that most users skip the docs.",
+              "translation": "Исследование показало, что большинство пользователей не читают документацию."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B2",
+        "translation": "показывать, открывать взгляду, обнажать",
+        "explanation": "Сделать видимым то, что было скрыто или закрыто: убрать покрывало, открыть занавес, раздвинуть облака.",
+        "examples": [
+          {
+            "text": "He opened the box to reveal a new phone.",
+            "translation": "Он открыл коробку, и там оказался новый телефон."
+          },
+          {
+            "text": "Her smile revealed perfect white teeth.",
+            "translation": "Её улыбка обнажила идеально белые зубы."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "show",
+            "cefr": "A1",
+            "example": {
+              "text": "Her smile showed perfect white teeth.",
+              "translation": "Её улыбка показала идеально белые зубы."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B2",
+        "translation": "показать (скрытое в интерфейсе); показать файл в файловом менеджере",
+        "explanation": "В IT: команда, которая делает скрытый элемент видимым. «Reveal in Finder / Reveal in File Explorer» в VS Code и других редакторах открывает папку с файлом; «Reveal password» показывает пароль вместо точек.",
+        "examples": [
+          {
+            "text": "Right-click the file and choose \"Reveal in Finder\".",
+            "translation": "Щёлкни по файлу правой кнопкой и выбери «Показать в Finder»."
+          },
+          {
+            "text": "Click the eye icon to reveal the password.",
+            "translation": "Нажми на иконку с глазом, чтобы показать пароль."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "show",
+            "cefr": "A1",
+            "note": "в интерфейсах часто пишут именно Show: «Show password»",
+            "example": {
+              "text": "Click the eye icon to show the password.",
+              "translation": "Нажми на иконку с глазом, чтобы показать пароль."
+            }
+          }
+        ]
+      }
+    ],
+    "other_meanings": [
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C1",
+        "translation": "раскрытие, большая развязка, момент «вот оно!»",
+        "note": "разговорное; кино, ТВ, шоу: the big reveal, gender reveal party"
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "открывать (о боге, высших силах); являть",
+        "note": "религия: revealed truth — откровение"
+      }
+    ],
+    "grammar": [
+      "Переходный глагол: всегда нужен объект — reveal something (reveal the truth).",
+      "Кому раскрыть — с предлогом to: reveal a secret to somebody.",
+      "Часто с придаточным: reveal that… / reveal what/who/how… (The report revealed how the bug appeared).",
+      "Пассив с инфинитивом: be revealed to be / as — оказаться (He was revealed to be a spy — Выяснилось, что он шпион).",
+      "Однокоренные: revelation — откровение, открытие; revealing — откровенный (о платье или словах), показательный."
+    ],
+    "collocations": [
+      {
+        "text": "reveal a secret",
+        "translation": "раскрыть секрет"
+      },
+      {
+        "text": "reveal the truth",
+        "translation": "раскрыть правду"
+      },
+      {
+        "text": "reveal someone's identity",
+        "translation": "раскрыть чью-то личность",
+        "note": "часто в новостях и детективах"
+      },
+      {
+        "text": "studies reveal that…",
+        "translation": "исследования показывают, что…",
+        "note": "типично для научных и новостных текстов"
+      },
+      {
+        "text": "refuse to reveal",
+        "translation": "отказаться сообщить, не раскрывать"
+      },
+      {
+        "text": "the big reveal",
+        "translation": "главная развязка, кульминационный момент раскрытия",
+        "note": "разговорное, о кино, шоу, презентациях"
+      },
+      {
+        "text": "Reveal in Finder / Reveal in File Explorer",
+        "translation": "Показать в Finder / в Проводнике",
+        "note": "IT, команда в редакторах кода"
+      }
+    ],
+    "etymology": {
+      "source_language": "латынь через старофранцузский",
+      "source_word": "revelare",
+      "literal": "снять покров, откинуть вуаль (re- «назад» + velum «покрывало, вуаль»)",
+      "century": "примерно 14 век",
+      "explanation": "Латинское revelare → старофранцузское reveler → английское reveal. Тот же корень velum дал английское veil и через французское voile русское «вуаль». Буквально reveal значит «откинуть вуаль»."
+    },
+    "mnemonics": [
+      "re-VEAL ≈ «снять ВУАЛЬ»: невеста откидывает вуаль, и все наконец видят её лицо. Это не просто созвучие, а реальное родство слов.",
+      "«ри-ВИЛ» ≈ «РЕВЕЛ»: малыш так громко ревел, что сам всё раскрыл: «Это я разбил вазу!»",
+      "Программистская картинка: в VS Code нажимаешь «Reveal in Finder», и папка «откидывает вуаль» и показывает, где лежит файл."
+    ]
+  }
+}

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T19:43:33Z",
+ "generated": "2026-12-19T19:54:29Z",
  "languages": [
   {
    "code": "en",
@@ -536,6 +536,17 @@
    "updated": "2026-11-27T20:24:59Z",
    "image": false,
    "brief": true,
+   "ru": []
+  },
+  {
+   "lang": "en",
+   "slug": "reveal",
+   "word": "reveal",
+   "translation": "раскрывать; показывать; обнаруживать",
+   "cefr": "B2",
+   "created": "2026-12-19T19:54:29Z",
+   "updated": "2026-12-19T19:54:29Z",
+   "image": false,
    "ru": []
   },
   {
