@@ -1,0 +1,140 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "subsequently",
+  "key": "subsequently",
+  "created": "2026-12-20T21:32:50.08298+02:00",
+  "updated": "2026-12-20T21:32:50.08298+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 1872,
+    "cache_read": 3333,
+    "output": 2496,
+    "cost_usd": 0.0655706
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 1872,
+    "cache_read": 3333,
+    "output": 2496,
+    "cost_usd": 0.0655706
+  },
+  "entry": {
+    "word": "subsequently",
+    "lang": "en",
+    "translation": "впоследствии; затем; позже",
+    "parts_of_speech": [
+      "наречие"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/ˈsʌbsɪkwəntli/"
+      },
+      {
+        "variant": "US",
+        "ipa": "/ˈsʌbsəkwəntli/"
+      }
+    ],
+    "cefr": "B2",
+    "frequency": {
+      "label": "medium",
+      "rank_approx": 6000,
+      "domains": [
+        "новости",
+        "академические тексты",
+        "техническая документация",
+        "юридические и официальные тексты"
+      ],
+      "note": "В разговорной речи встречается редко: там говорят later или then"
+    },
+    "meanings": [
+      {
+        "part_of_speech": "наречие",
+        "cefr": "B2",
+        "translation": "впоследствии, затем, позже, после этого",
+        "explanation": "Показывает, что действие произошло после того, о котором уже сказано. Типично для новостей, отчётов, документации и описаний инцидентов: «сначала было X, впоследствии Y».",
+        "style": "формальное, книжное",
+        "examples": [
+          {
+            "text": "He was arrested and subsequently released.",
+            "translation": "Его арестовали, а затем отпустили."
+          },
+          {
+            "text": "The bug was reported in May and subsequently fixed.",
+            "translation": "О баге сообщили в мае, и впоследствии его исправили."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "later",
+            "cefr": "A2",
+            "note": "самый простой и нейтральный вариант",
+            "example": {
+              "text": "He was arrested and later released.",
+              "translation": "Его арестовали, а позже отпустили."
+            }
+          },
+          {
+            "word": "afterwards",
+            "cefr": "B1",
+            "note": "«после этого», тоже нейтральное",
+            "example": {
+              "text": "The bug was reported in May and fixed afterwards.",
+              "translation": "О баге сообщили в мае и после этого исправили."
+            }
+          }
+        ]
+      }
+    ],
+    "grammar": [
+      "Обычно стоит перед смысловым глаголом или после be/вспомогательного глагола: was subsequently fixed, has subsequently changed.",
+      "Может стоять в начале предложения, часто с запятой: Subsequently, the service was restarted.",
+      "Часто используется с пассивом: was subsequently released / deleted / confirmed.",
+      "Образовано от прилагательного subsequent («последующий») + -ly; subsequent to = after (формально): subsequent to the update — после обновления.",
+      "Не путай с consequently («следовательно, в результате»): subsequently говорит о порядке во времени, а не о причине."
+    ],
+    "collocations": [
+      {
+        "text": "was subsequently arrested",
+        "translation": "был впоследствии арестован",
+        "note": "типичная фраза в новостях"
+      },
+      {
+        "text": "was subsequently released",
+        "translation": "был затем освобождён / выпущен",
+        "note": "о людях или о продукте, версии"
+      },
+      {
+        "text": "was subsequently published",
+        "translation": "был впоследствии опубликован"
+      },
+      {
+        "text": "was subsequently found / discovered",
+        "translation": "впоследствии выяснилось / было обнаружено",
+        "note": "часто в постмортемах инцидентов"
+      },
+      {
+        "text": "and subsequently",
+        "translation": "и впоследствии, а затем"
+      },
+      {
+        "text": "subsequently changed / renamed",
+        "translation": "впоследствии изменён / переименован",
+        "note": "в документации и changelog"
+      }
+    ],
+    "etymology": {
+      "source_language": "латинский (через старофранцузский)",
+      "source_word": "subsequens (от subsequi)",
+      "literal": "следующий сразу за (sub- «под, вплотную» + sequi «следовать»)",
+      "century": "примерно 16–17 век (прилагательное subsequent — около 15 века)",
+      "explanation": "Тот же корень sequi «следовать», что в sequence, sequel, consequence и даже second («следующий за первым»)."
+    },
+    "mnemonics": [
+      "«саб-СИКВЕН-тли» → «сиквел»: сиквел фильма выходит впоследствии, после первой части.",
+      "sequence в коде — последовательность: шаги идут один за другим, и каждый следующий выполняется subsequently."
+    ]
+  }
+}
