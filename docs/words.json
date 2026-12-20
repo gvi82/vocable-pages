@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T20:00:27Z",
+ "generated": "2026-12-20T18:44:14Z",
  "languages": [
   {
    "code": "en",
@@ -13,6 +13,17 @@
   }
  ],
  "words": [
+  {
+   "lang": "en",
+   "slug": "acquisition",
+   "word": "acquisition",
+   "translation": "приобретение; поглощение (компании); получение",
+   "cefr": "C1",
+   "created": "2026-12-20T18:44:14Z",
+   "updated": "2026-12-20T18:44:14Z",
+   "image": false,
+   "ru": []
+  },
   {
    "lang": "en",
    "slug": "admit",

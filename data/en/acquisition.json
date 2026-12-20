@@ -1,0 +1,215 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "acquisition",
+  "key": "acquisition",
+  "created": "2026-12-20T20:44:14.607863+02:00",
+  "updated": "2026-12-20T20:44:14.607863+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 5206,
+    "output": 3291,
+    "cost_usd": 0.10747599999999999
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 5206,
+    "output": 3291,
+    "cost_usd": 0.10747599999999999
+  },
+  "entry": {
+    "word": "acquisition",
+    "lang": "en",
+    "translation": "приобретение; поглощение (компании); получение",
+    "parts_of_speech": [
+      "существительное"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/ˌækwɪˈzɪʃn/"
+      },
+      {
+        "variant": "US",
+        "ipa": "/ˌækwəˈzɪʃn/"
+      }
+    ],
+    "cefr": "C1",
+    "frequency": {
+      "label": "medium",
+      "rank_approx": 5000,
+      "domains": [
+        "бизнес",
+        "новости",
+        "наука",
+        "IT"
+      ],
+      "note": "особенно часто в деловых новостях о сделках между компаниями"
+    },
+    "meanings": [
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C1",
+        "translation": "поглощение, покупка компании",
+        "explanation": "Когда одна компания покупает другую или контрольную долю в ней. Самое частое значение в новостях.",
+        "style": "деловое",
+        "examples": [
+          {
+            "text": "The acquisition of the startup cost $2 billion.",
+            "translation": "Покупка стартапа обошлась в 2 миллиарда долларов."
+          },
+          {
+            "text": "Microsoft announced a new acquisition today.",
+            "translation": "Сегодня Microsoft объявила о новом поглощении."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "deal",
+            "cefr": "B1",
+            "note": "сделка вообще, без уточнения, кто кого купил",
+            "example": {
+              "text": "Microsoft announced a new deal today.",
+              "translation": "Сегодня Microsoft объявила о новой сделке."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C1",
+        "translation": "приобретение, освоение (знаний, навыков)",
+        "explanation": "Процесс, в ходе которого человек получает знания или умения. Классический термин — language acquisition (усвоение языка).",
+        "style": "научное, книжное",
+        "examples": [
+          {
+            "text": "Children are fast at language acquisition.",
+            "translation": "Дети быстро усваивают язык."
+          },
+          {
+            "text": "The course focuses on skill acquisition.",
+            "translation": "Курс нацелен на приобретение навыков."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "learning",
+            "cefr": "A2",
+            "note": "обычное «изучение», без научного оттенка",
+            "example": {
+              "text": "Children are fast at language learning.",
+              "translation": "Дети быстро учат язык."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C1",
+        "translation": "захват (ресурса, блокировки); сбор (данных)",
+        "explanation": "В программировании — получение ресурса: блокировки, соединения, памяти. Отсюда идиома C++ RAII — Resource Acquisition Is Initialization. Также data acquisition — сбор данных с датчиков и приборов.",
+        "style": "технический",
+        "examples": [
+          {
+            "text": "Lock acquisition can block the thread.",
+            "translation": "Захват блокировки может заблокировать поток."
+          },
+          {
+            "text": "We built a data acquisition system for the sensors.",
+            "translation": "Мы сделали систему сбора данных с датчиков."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "getting",
+            "cefr": "A2",
+            "note": "разговорно, в обсуждениях кода",
+            "example": {
+              "text": "Getting the lock can block the thread.",
+              "translation": "Получение блокировки может заблокировать поток."
+            }
+          },
+          {
+            "word": "collection",
+            "cefr": "B1",
+            "note": "только про данные",
+            "example": {
+              "text": "We built a data collection system for the sensors.",
+              "translation": "Мы сделали систему сбора данных с датчиков."
+            }
+          }
+        ]
+      }
+    ],
+    "other_meanings": [
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C1",
+        "translation": "приобретение, покупка (вещь)",
+        "note": "то, что купили или получили: новая картина в музее, новый игрок в команде"
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C1",
+        "translation": "привлечение (клиентов)",
+        "note": "маркетинг: customer acquisition, user acquisition"
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C2",
+        "translation": "обнаружение, захват (цели)",
+        "note": "военное и радиолокация: target acquisition"
+      }
+    ],
+    "grammar": [
+      "Как процесс — неисчисляемое (language acquisition); как сделка или купленная вещь — исчисляемое (an acquisition, two acquisitions).",
+      "Что приобретают — с предлогом of: the acquisition of Twitter.",
+      "Кто приобретает — с by: the acquisition of GitHub by Microsoft.",
+      "Глагол — acquire (приобретать, захватывать); прилагательное acquisitive — жадный до приобретений."
+    ],
+    "collocations": [
+      {
+        "text": "mergers and acquisitions (M&A)",
+        "translation": "слияния и поглощения",
+        "note": "устойчивый деловой термин"
+      },
+      {
+        "text": "make an acquisition",
+        "translation": "совершить покупку (компании)"
+      },
+      {
+        "text": "language acquisition",
+        "translation": "усвоение языка",
+        "note": "лингвистика"
+      },
+      {
+        "text": "data acquisition",
+        "translation": "сбор данных",
+        "note": "техника, IT"
+      },
+      {
+        "text": "customer acquisition cost",
+        "translation": "стоимость привлечения клиента",
+        "note": "маркетинг, CAC"
+      },
+      {
+        "text": "the latest acquisition",
+        "translation": "последнее приобретение",
+        "note": "часто с иронией: про новую машину или вещь"
+      }
+    ],
+    "etymology": {
+      "source_language": "латынь",
+      "source_word": "acquisitio (от acquirere)",
+      "literal": "ad- «к» + quaerere «искать» — «доискаться, добыть»",
+      "century": "примерно конец 14 века",
+      "explanation": "Пришло через старофранцузское acquisicion. Тот же корень quaerere — в словах question и quest: «искать» → «найти и получить»."
+    },
+    "mnemonics": [
+      "acquisition ← acquire (B2): приобретать → приобретение. В коде: lock.acquire() — захват блокировки, acquisition — сам захват.",
+      "«а-кви-ЗИ-шн» → «КВИЗ»: гендиректор выиграл телевизионный квиз и в качестве приза получил целую компанию. Вот это поглощение!",
+      "Тот же корень, что у question и quest — «поиск»: искал, искал и наконец приобрёл."
+    ]
+  }
+}
