@@ -103,6 +103,9 @@ table.ans td.num { text-align: right; white-space: nowrap; }
 .cell.pale { color: var(--fg); text-shadow: none; }
 .cell.sel { border-color: var(--fg); outline: 2px solid var(--fg); z-index: 1; }
 .legend { display: flex; flex-wrap: wrap; gap: 4px 12px; margin: 6px 0; font-size: 13px; }
+.legend button.lg { font: inherit; color: var(--fg); background: none; border: 1px solid transparent; border-radius: 12px; padding: 2px 8px; margin: 0 -8px; cursor: pointer; }
+.legend button.lg.on { border-color: var(--fg); font-weight: 600; }
+.legend button.lg.dim { opacity: 0.5; }
 @media (prefers-color-scheme: dark) {
   :root {
     --bg: var(--tg-theme-bg-color, #17212b);
@@ -2751,23 +2754,43 @@ let chartGradSeq = 0;
 
 // One cell: values = [left, top, own] (chartPartValue results), each part
 // stacked by action frequency like the hold'em grid; grey when null.
-function chartCellSvg(values, colors, cls) {
+// Action indices of one kind ("fold"/"call"/"raise"/"all-in"; check counts as
+// call) at the node; empty when kind is null or the node has none.
+function chartFocusKind(name) { const k = solverKind(name); return k === "check" ? "call" : k; }
+function chartFocusIdx(node, kind) {
+  const idx = [];
+  if (!kind || !node || !node.actions) return idx;
+  node.actions.forEach((a, k) => { if (chartFocusKind(a) === kind) idx.push(k); });
+  return idx;
+}
+// True when the part v ({freq}, may be null) plays the actions idx with at least 0.5% of its total.
+function chartPartHas(v, idx) {
+  if (!v || !idx || !idx.length) return false;
+  const sum = v.freq.reduce((s, x) => s + x, 0);
+  if (!(sum > 0)) return false;
+  return idx.reduce((s, k) => s + (v.freq[k] || 0), 0) / sum >= 0.005;
+}
+
+function chartCellSvg(values, colors, cls, focus) {
   const defs = svg("defs");
   const el = svg("svg", { viewBox: "0 0 100 100", preserveAspectRatio: "none", class: cls || null }, defs);
   values.forEach((v, p) => {
     const sh = PART_SHAPES[p];
     const shape = svg(sh.tag, Object.assign({ "data-part": CHART_PARTS[p], class: "cpart" }, sh.attrs));
-    if (!v) {
+    if (!v || (focus && focus.length && !chartPartHas(v, focus))) {
       shape.classList.add("grey");
     } else {
       const sum = v.freq.reduce((s, x) => s + x, 0);
-      if (v.strength != null && !chartContrast) shape.setAttribute("fill-opacity", v.strength);
+      // With a focus only the chosen actions keep their color, the rest is grey, at full strength.
+      const focusOn = !!(focus && focus.length);
+      if (v.strength != null && !chartContrast && !focusOn) shape.setAttribute("fill-opacity", v.strength);
       const stops = [];
       let acc = 0;
       v.freq.forEach((f, k) => {
         const a = acc / sum * 100, b = (acc + f) / sum * 100;
         acc += f;
-        if (b > a) stops.push([colors[k], a], [colors[k], b]);
+        const c = focusOn && !focus.includes(k) ? "var(--c-none)" : colors[k];
+        if (b > a) stops.push([c, a], [c, b]);
       });
       if (stops.length === 2) {
         shape.style.fill = stops[0][0];
@@ -2861,7 +2884,7 @@ function chartCellValues(chart, node, base, third) {
 }
 
 // The 13×13 grid with rank labels: row card on the left, column card on top.
-function chartGridEl(chart, node, third, onTap, selected) {
+function chartGridEl(chart, node, third, onTap, selected, focus) {
   const colors = actionColors(node.actions.map((a) => chartAction(a)));
   const grid = h("div", { class: "cgrid" }, h("span"));
   for (let j = 0; j < 13; j++) grid.append(h("span", { class: "lbl" }, RANKS[j]));
@@ -2872,7 +2895,7 @@ function chartGridEl(chart, node, third, onTap, selected) {
       const cls = gridClass(i, j);
       const cell = h("button", { class: "ccell" + (base === selected ? " sel" : ""), "aria-label": cls, "data-base": base,
         onclick: () => onTap(base, cell) });
-      cell.append(chartCellSvg(chartCellValues(chart, node, base, third), colors));
+      cell.append(chartCellSvg(chartCellValues(chart, node, base, third), colors, null, focus));
       grid.append(cell);
     }
   }
@@ -2883,7 +2906,7 @@ function chartGridEl(chart, node, third, onTap, selected) {
 // the grid (same columns as the grid); tapping one picks that third card.
 // With base null (no cell selected) each cell is the strategy of all hands
 // containing that rank (chartRangeTotals), all three parts equal.
-function chartThirdRowEl(chart, node, base, third, onPick) {
+function chartThirdRowEl(chart, node, base, third, onPick, focus) {
   const colors = actionColors(node.actions.map((a) => chartAction(a)));
   const row = h("div", { class: "cgrid crow" }, h("span"));
   for (let k = 0; k < 13; k++) row.append(h("span", { class: "lbl" }, RANKS[k]));
@@ -2894,9 +2917,9 @@ function chartThirdRowEl(chart, node, base, third, onPick) {
     if (base == null) {
       const t = chartRangeTotals(chart, node, k);
       const v = t ? { freq: t.freq, strength: null } : null;
-      cell.append(chartCellSvg([v, v, v], colors));
+      cell.append(chartCellSvg([v, v, v], colors, null, focus));
     } else {
-      cell.append(chartCellSvg(chartCellValues(chart, node, base, k), colors));
+      cell.append(chartCellSvg(chartCellValues(chart, node, base, k), colors, null, focus));
     }
     row.append(cell);
   }
@@ -2951,13 +2974,13 @@ function chartExampleSpans(text) {
 
 // The tapped cell drawn large with each part's numbers, then per part its
 // hands and actions; with "any", the per-third-card table.
-function chartDetail(chart, node, base, third) {
+function chartDetail(chart, node, base, third, focus) {
   const colors = actionColors(node.actions.map((a) => chartAction(a)));
   const i = Math.floor(base / 13), j = base % 13;
   const cls = gridClass(i, j);
   const parts = chartPartTriples(chart, base, third);
   const values = parts.map((ts) => chartPartValue(node, chart, ts));
-  const big = chartCellSvg(values, colors, "cbig");
+  const big = chartCellSvg(values, colors, "cbig", focus);
   values.forEach((v, p) => {
     let lines;
     if (!parts[p].length) lines = ["нет руки"];
@@ -3184,14 +3207,14 @@ function showCharts(token) {
   });
 }
 
-// "#chart=<id>&path=<node>&view=<earlier node>&third=<rank>&cell=<class>&q=<search>", all but chart optional.
+// "#chart=<id>&path=<node>&view=<earlier node>&third=<rank>&cell=<class>&q=<search>&act=<fold|call|raise|all-in>", all but chart optional.
 function chartHashState(hash) {
   const q = new URLSearchParams(hash.slice(1));
   const third = RANKS.indexOf((q.get("third") || "").toUpperCase());
   const cell = q.get("cell");
   let base = null;
   for (let b = 0; b < 169 && cell; b++) if (gridClass(Math.floor(b / 13), b % 13) === cell) base = b;
-  return { id: q.get("chart") || "", path: q.get("path") || "", view: q.has("view") ? q.get("view") : null, third: third >= 0 && q.get("third") ? third : null, cell: base, q: q.get("q") || "" };
+  return { id: q.get("chart") || "", path: q.get("path") || "", view: q.has("view") ? q.get("view") : null, third: third >= 0 && q.get("third") ? third : null, cell: base, q: q.get("q") || "", act: ["fold", "call", "raise", "all-in"].includes(q.get("act")) ? q.get("act") : null };
 }
 function chartHash(st) {
   const q = new URLSearchParams();
@@ -3201,6 +3224,7 @@ function chartHash(st) {
   if (st.third != null) q.set("third", RANKS[st.third]);
   if (st.cell != null) q.set("cell", gridClass(Math.floor(st.cell / 13), st.cell % 13));
   if (st.q) q.set("q", st.q);
+  if (st.act) q.set("act", st.act);
   return "#" + q.toString();
 }
 
@@ -3222,6 +3246,8 @@ async function showChart(token, st) {
   const nav = h("div");
   const thirdBox = h("div", { class: "muted small" });
   const legend = h("div", { class: "legend" });
+  const focusHint = h("div", { class: "small muted" });
+  const focusOf = (nd) => { const f = chartFocusIdx(nd, st.act); return f.length ? f : null; };
   const search = h("input", { type: "text", class: "csearch", placeholder: "Рука, например Kh9h5c", autocomplete: "off", autocapitalize: "off", spellcheck: "false" });
   const found = h("div");
   const gridBox = h("div");
@@ -3240,6 +3266,7 @@ async function showChart(token, st) {
     nav,
     thirdBox,
     legend,
+    focusHint,
     contrastBox,
     h("div", { class: "row" }, search), found,
     gridBox,
@@ -3299,7 +3326,7 @@ async function showChart(token, st) {
     }
     nav.append(
       h("p", { class: "small" }, h("b", {}, "Ходит " + posName(sn.seat, n)), " · линия доходит до узла: " + reachPct(sn.reach)),
-      sn.rare ? h("p", { class: "muted small" }, "Мало данных: линия редкая, цифры — только ориентир.") : null,
+      ...(sn.rare ? [h("p", { class: "muted small" }, "Мало данных: линия редкая, цифры — только ориентир.")] : []),
       chartTotalsEl(sn, colors, "Весь диапазон: ", chartRangeTotals(chart, sn, null)));
     if (!viewing) nav.append(h("div", { class: "muted small" }, "Дальше по линии:"), acts);
   };
@@ -3396,7 +3423,7 @@ async function showChart(token, st) {
       ? "Третья карта (все руки с этой картой; нажмите — таблица с этой картой, ещё раз — любая):"
       : gridClass(Math.floor(st.cell / 13), st.cell % 13) + " + третья карта (нажмите — таблица с этой картой, ещё раз — любая):";
     thirdRow.append(h("div", { class: "muted small", style: "margin-top:8px" }, cap),
-      chartThirdRowEl(chart, shown(), st.cell, st.third, (k) => { st.third = st.third === k ? null : k; save(); drawAll(); }));
+      chartThirdRowEl(chart, shown(), st.cell, st.third, (k) => { st.third = st.third === k ? null : k; save(); drawAll(); }, focusOf(shown())));
   };
 
   const drawDetail = () => {
@@ -3406,7 +3433,7 @@ async function showChart(token, st) {
       return;
     }
     const sn = shown();
-    const box = chartDetail(chart, sn, st.cell, st.third);
+    const box = chartDetail(chart, sn, st.cell, st.third, focusOf(sn));
     box.append(chartCopyEl(() => chartCellText(chart, sn, st, chartLine(chart, sn.path))));
     detail.append(box);
   };
@@ -3417,8 +3444,18 @@ async function showChart(token, st) {
     drawThird();
     const sn = shown();
     const colors = actionColors(sn.actions.map((a) => chartAction(a)));
-    clear(legend).append(...sn.actions.map((a, k) =>
-      h("span", {}, h("span", { class: "sw", style: "background:" + colors[k] }), chartActionLabel(a))));
+    const focus = focusOf(sn);
+    clear(legend).append(...sn.actions.map((a, k) => {
+      const kind = chartFocusKind(a);
+      const on = !!focus && focus.includes(k);
+      return h("button", { class: "lg" + (on ? " on" : "") + (focus && !on ? " dim" : ""), "aria-pressed": on ? "true" : "false",
+        onclick: () => { st.act = st.act === kind ? null : kind; save(); drawAll(); } },
+        h("span", { class: "sw", style: "background:" + colors[k] }), chartActionLabel(a));
+    }));
+    if (focus) {
+      const label = focus.length > 1 ? "Рейз" : chartActionLabel(sn.actions[focus[0]]);
+      focusHint.textContent = "Только «" + label + "»: цветная часть клетки — как часто его играют, без него клетка серая. Нажмите ещё раз — все действия.";
+    } else focusHint.textContent = "";
     const grid = chartGridEl(chart, sn, st.third, (base, cell) => {
       if (selectedCell) selectedCell.classList.remove("sel");
       selectedCell = cell;
@@ -3428,7 +3465,7 @@ async function showChart(token, st) {
       drawThirdRow();
       drawDetail();
       thirdRow.scrollIntoView({ block: "nearest", behavior: "smooth" });
-    }, st.cell);
+    }, st.cell, focus);
     selectedCell = grid.querySelector(".ccell.sel");
     clear(gridBox).append(grid);
     drawThirdRow();
