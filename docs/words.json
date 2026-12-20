@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T19:32:50Z",
+ "generated": "2026-12-20T19:32:55Z",
  "languages": [
   {
    "code": "en",
@@ -99,6 +99,17 @@
    "cefr": "B2",
    "created": "2026-12-02T19:59:11Z",
    "updated": "2026-12-02T19:59:11Z",
+   "image": false,
+   "ru": []
+  },
+  {
+   "lang": "en",
+   "slug": "capable",
+   "word": "capable",
+   "translation": "способный; умелый; в состоянии",
+   "cefr": "B1",
+   "created": "2026-12-20T19:32:54Z",
+   "updated": "2026-12-20T19:32:54Z",
    "image": false,
    "ru": []
   },

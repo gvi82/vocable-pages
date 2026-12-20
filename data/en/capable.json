@@ -1,0 +1,202 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "capable",
+  "key": "capable",
+  "created": "2026-12-20T21:32:54.225853+02:00",
+  "updated": "2026-12-20T21:32:54.225853+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 1871,
+    "cache_read": 3333,
+    "output": 3460,
+    "cost_usd": 0.08484259999999999
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 1871,
+    "cache_read": 3333,
+    "output": 3460,
+    "cost_usd": 0.08484259999999999
+  },
+  "entry": {
+    "word": "capable",
+    "lang": "en",
+    "translation": "способный; умелый; в состоянии",
+    "parts_of_speech": [
+      "прилагательное"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/ˈkeɪpəbl/"
+      },
+      {
+        "variant": "US",
+        "ipa": "/ˈkeɪpəbl/"
+      }
+    ],
+    "cefr": "B1",
+    "frequency": {
+      "label": "high",
+      "domains": [
+        "разговор",
+        "новости",
+        "работа и HR",
+        "IT и техника"
+      ],
+      "note": "Входит в Oxford 3000. Чаще всего встречается в конструкции capable of."
+    },
+    "meanings": [
+      {
+        "part_of_speech": "прилагательное",
+        "cefr": "B1",
+        "translation": "способный (на что-то), в состоянии (сделать что-то)",
+        "explanation": "Говорят, что у человека, машины или системы есть возможность или сила что-то сделать. Почти всегда идёт с of + существительное или -ing.",
+        "examples": [
+          {
+            "text": "The server is capable of handling 10000 requests per second.",
+            "translation": "Сервер способен обрабатывать 10000 запросов в секунду."
+          },
+          {
+            "text": "She is capable of doing this job alone.",
+            "translation": "Она в состоянии сделать эту работу сама."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "able to",
+            "cefr": "A2",
+            "note": "то же значение, но после него идёт инфинитив, а не of + -ing",
+            "example": {
+              "text": "The server is able to handle 10000 requests per second.",
+              "translation": "Сервер может обрабатывать 10000 запросов в секунду."
+            }
+          },
+          {
+            "word": "can",
+            "cefr": "A1",
+            "note": "самый простой вариант",
+            "example": {
+              "text": "She can do this job alone.",
+              "translation": "Она может сделать эту работу сама."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "прилагательное",
+        "cefr": "B2",
+        "translation": "умелый, толковый, компетентный",
+        "explanation": "Без of означает человека, который хорошо справляется со своей работой. Это похвала, но сдержанная: не «гений», а «надёжный профессионал».",
+        "examples": [
+          {
+            "text": "She's a very capable developer.",
+            "translation": "Она очень толковый разработчик."
+          },
+          {
+            "text": "We need a capable person to lead the team.",
+            "translation": "Нам нужен грамотный человек, чтобы руководить командой."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "good",
+            "cefr": "A1",
+            "note": "проще и менее точно",
+            "example": {
+              "text": "She's a very good developer.",
+              "translation": "Она очень хороший разработчик."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "прилагательное",
+        "cefr": "B2",
+        "translation": "поддерживающий (технологию), с поддержкой (в составных словах)",
+        "explanation": "В технических текстах слово присоединяется через дефис к названию технологии и означает, что устройство или программа её поддерживает.",
+        "style": "технический",
+        "examples": [
+          {
+            "text": "You need a 5G-capable phone.",
+            "translation": "Вам нужен телефон с поддержкой 5G."
+          },
+          {
+            "text": "Is this router IPv6-capable?",
+            "translation": "Этот роутер поддерживает IPv6?"
+          }
+        ],
+        "simpler": [
+          {
+            "word": "with … support",
+            "cefr": "A2",
+            "note": "описательно, через предлог with",
+            "example": {
+              "text": "You need a phone with 5G support.",
+              "translation": "Вам нужен телефон с поддержкой 5G."
+            }
+          }
+        ]
+      }
+    ],
+    "other_meanings": [
+      {
+        "part_of_speech": "прилагательное",
+        "cefr": "B2",
+        "translation": "способный (на плохой поступок)",
+        "note": "capable of lying, capable of violence: «от него можно этого ожидать»"
+      },
+      {
+        "part_of_speech": "прилагательное",
+        "cefr": "C2",
+        "translation": "допускающий (толкование и т. п.)",
+        "note": "книжное: capable of two interpretations"
+      }
+    ],
+    "grammar": [
+      "Конструкция: capable of + существительное или -ing (capable of running). Частая ошибка: «capable to do». Так не говорят, нужно capable of doing или able to do.",
+      "Степени сравнения: more capable, most capable.",
+      "Антоним: incapable (неспособный). Существительное: capability (возможность, функционал; в IT часто во множественном числе: capabilities). Наречие: capably (умело).",
+      "Перед существительным обычно стоит в значении «умелый» (a capable manager), после глагола-связки чаще с of (he is capable of it)."
+    ],
+    "collocations": [
+      {
+        "text": "perfectly capable of",
+        "translation": "вполне способен",
+        "note": "часто с оттенком «не надо мне помогать»: I'm perfectly capable of doing it myself."
+      },
+      {
+        "text": "in capable hands",
+        "translation": "в надёжных руках"
+      },
+      {
+        "text": "highly capable",
+        "translation": "очень способный, высококвалифицированный"
+      },
+      {
+        "text": "capable of handling",
+        "translation": "способный справиться (с нагрузкой, задачей)",
+        "note": "частое сочетание в IT и технике"
+      },
+      {
+        "text": "I'll leave it in your capable hands",
+        "translation": "оставляю это на вас (полагаюсь на вас)",
+        "note": "вежливая фраза при передаче задачи"
+      }
+    ],
+    "etymology": {
+      "source_language": "латынь (через французский)",
+      "source_word": "capabilis ← capere",
+      "literal": "способный вместить, взять",
+      "century": "примерно 16 век",
+      "explanation": "Позднелатинское capabilis от capere «брать, вмещать» попало в английский через французское capable. Сначала слово значило «вмещающий, способный принять в себя», потом стало значить «способный сделать». Тот же корень у capacity (ёмкость, мощность) и capture (захват)."
+    },
+    "mnemonics": [
+      "capable ← able (A2): «способный, может» → cap + able: «вполне способен». Корни разные, но смысл и окончание совпадают, поэтому легко запомнить.",
+      "«Кэп» + «бл»: Кэп (капитан) способен на всё. Капитан в фуражке один чинит упавший прод в 3 часа ночи.",
+      "capacity (ёмкость) и capable из одного корня: чем больше у сервера capacity, тем больше он capable of handling."
+    ]
+  }
+}
