@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T19:32:55Z",
+ "generated": "2026-12-22T21:30:39Z",
  "languages": [
   {
    "code": "en",
@@ -659,6 +659,17 @@
    "cefr": "B1",
    "created": "2026-11-27T11:32:39Z",
    "updated": "2026-11-27T11:32:39Z",
+   "image": false,
+   "ru": []
+  },
+  {
+   "lang": "en",
+   "slug": "steady",
+   "word": "steady",
+   "translation": "устойчивый; равномерный; постоянный",
+   "cefr": "B2",
+   "created": "2026-12-22T21:30:39Z",
+   "updated": "2026-12-22T21:30:39Z",
    "image": false,
    "ru": []
   },

@@ -1,0 +1,245 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "steady",
+  "key": "steady",
+  "created": "2026-12-22T23:30:39.29562+02:00",
+  "updated": "2026-12-22T23:30:39.29562+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 5248,
+    "output": 3468,
+    "cost_usd": 0.111352
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 5248,
+    "output": 3468,
+    "cost_usd": 0.111352
+  },
+  "entry": {
+    "word": "steady",
+    "lang": "en",
+    "translation": "устойчивый; равномерный; постоянный",
+    "parts_of_speech": [
+      "прилагательное",
+      "глагол",
+      "наречие",
+      "междометие"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/ˈstedi/",
+        "note": "одинаково для всех частей речи; ea читается как /e/, как в ready"
+      },
+      {
+        "variant": "US",
+        "ipa": "/ˈstedi/",
+        "note": "d между гласными звучит коротко и мягко"
+      }
+    ],
+    "cefr": "B2",
+    "frequency": {
+      "label": "medium",
+      "rank_approx": 3500,
+      "domains": [
+        "новости",
+        "экономика",
+        "работа",
+        "разговор",
+        "спорт"
+      ],
+      "note": "ранг приблизительный; чаще всего встречается как прилагательное"
+    },
+    "forms": {
+      "title": "Формы глагола",
+      "items": [
+        {
+          "label": "Infinitive",
+          "value": "steady"
+        },
+        {
+          "label": "Past Simple",
+          "value": "steadied"
+        },
+        {
+          "label": "Past Participle",
+          "value": "steadied"
+        },
+        {
+          "label": "-ing форма",
+          "value": "steadying"
+        }
+      ],
+      "type": "правильный",
+      "notes": [
+        "y после согласной меняется на i: steady → steadied, steadies",
+        "Перед -ing буква y сохраняется: steadying"
+      ]
+    },
+    "meanings": [
+      {
+        "part_of_speech": "прилагательное",
+        "cefr": "B2",
+        "translation": "равномерный, стабильный, постепенный",
+        "explanation": "О росте, темпе, прогрессе или потоке, которые идут ровно, без скачков и остановок.",
+        "examples": [
+          {
+            "text": "She is making steady progress in English.",
+            "translation": "Она стабильно продвигается в английском."
+          },
+          {
+            "text": "The server gets a steady flow of requests.",
+            "translation": "На сервер идёт равномерный поток запросов."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "regular",
+            "cefr": "A2",
+            "note": "подчёркивает регулярность, а не плавность",
+            "example": {
+              "text": "She is making regular progress in English.",
+              "translation": "Она регулярно продвигается в английском."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "прилагательное",
+        "cefr": "B2",
+        "translation": "устойчивый, неподвижный, твёрдый",
+        "explanation": "О предмете, руке или голосе, которые не качаются и не дрожат.",
+        "examples": [
+          {
+            "text": "Hold the ladder steady, please.",
+            "translation": "Держи лестницу ровно, пожалуйста."
+          },
+          {
+            "text": "You need steady hands for this job.",
+            "translation": "Для этой работы нужны твёрдые руки."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "still",
+            "cefr": "B1",
+            "note": "«неподвижно»; подходит, когда предмет не должен двигаться",
+            "example": {
+              "text": "Hold the ladder still, please.",
+              "translation": "Держи лестницу неподвижно, пожалуйста."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "прилагательное",
+        "cefr": "B2",
+        "translation": "постоянный, надёжный (о работе, доходе, отношениях)",
+        "explanation": "О том, что длится долго и на что можно рассчитывать.",
+        "examples": [
+          {
+            "text": "He finally found a steady job.",
+            "translation": "Он наконец нашёл постоянную работу."
+          },
+          {
+            "text": "Freelancers don't always have a steady income.",
+            "translation": "У фрилансеров не всегда есть стабильный доход."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "regular",
+            "cefr": "A2",
+            "note": "почти то же самое о работе и доходе",
+            "example": {
+              "text": "He finally found a regular job.",
+              "translation": "Он наконец нашёл постоянную работу."
+            }
+          }
+        ]
+      }
+    ],
+    "other_meanings": [
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "придать устойчивость, удержать",
+        "note": "steady the boat; steady yourself — удержать равновесие"
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "успокоить; стабилизироваться",
+        "note": "о нервах, голосе, ценах"
+      },
+      {
+        "part_of_speech": "прилагательное",
+        "cefr": "C1",
+        "translation": "уравновешенный, надёжный",
+        "note": "о человеке"
+      },
+      {
+        "part_of_speech": "междометие",
+        "cefr": "C1",
+        "translation": "осторожно! спокойно!",
+        "note": "разговорное, чаще британское: Steady on!"
+      }
+    ],
+    "grammar": [
+      "Степени сравнения: steady → steadier → steadiest.",
+      "Наречие — steadily: Prices are rising steadily.",
+      "Конструкция hold / keep + предмет + steady: Keep the camera steady.",
+      "Глагол бывает переходным (steady the ladder) и непереходным (prices steadied).",
+      "В выражении go steady форма steady работает как наречие, -ly не добавляется."
+    ],
+    "collocations": [
+      {
+        "text": "steady growth",
+        "translation": "стабильный рост"
+      },
+      {
+        "text": "at a steady pace",
+        "translation": "в ровном темпе"
+      },
+      {
+        "text": "steady state",
+        "translation": "установившийся режим",
+        "note": "термин из техники и IT: система работает стабильно после запуска или прогрева"
+      },
+      {
+        "text": "slow and steady wins the race",
+        "translation": "тише едешь — дальше будешь",
+        "note": "пословица"
+      },
+      {
+        "text": "ready, steady, go!",
+        "translation": "на старт, внимание, марш!",
+        "note": "британский вариант; в США — ready, set, go!"
+      },
+      {
+        "text": "steady your nerves",
+        "translation": "успокоить нервы"
+      },
+      {
+        "text": "go steady (with somebody)",
+        "translation": "встречаться (с кем-то) всерьёз",
+        "note": "звучит старомодно"
+      }
+    ],
+    "etymology": {
+      "source_language": "английский (древнеанглийский корень)",
+      "source_word": "stead (др.-англ. stede) + суффикс -y",
+      "literal": "«стоящий на своём месте»",
+      "century": "примерно 16 век",
+      "explanation": "Stead значило «место». Этот же корень есть в instead («вместо», буквально «на месте») и homestead («усадьба»). Он дальний родственник английского stand и русского «стоять»."
+    },
+    "mnemonics": [
+      "steady ← instead (A2): instead — буквально «на месте» кого-то, а steady — то, что крепко стоит на своём месте, то есть устойчивое.",
+      "Стедикам (Steadicam) — стабилизатор для камеры: оператор бежит, а картинка steady, ровная и без тряски.",
+      "«Стадо» звучит похоже на steady: огромное стадо коров идёт ровным шагом, не ускоряясь и не останавливаясь, — at a steady pace."
+    ]
+  }
+}
