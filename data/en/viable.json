@@ -1,0 +1,188 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "viable",
+  "key": "viable",
+  "created": "2026-12-22T23:36:16.744495+02:00",
+  "updated": "2026-12-22T23:36:16.744495+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 1915,
+    "cache_read": 3333,
+    "output": 1987,
+    "cost_usd": 0.0557346
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 1915,
+    "cache_read": 3333,
+    "output": 1987,
+    "cost_usd": 0.0557346
+  },
+  "entry": {
+    "word": "viable",
+    "lang": "en",
+    "translation": "жизнеспособный; осуществимый; реальный (о варианте)",
+    "parts_of_speech": [
+      "прилагательное"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/ˈvaɪəbl/"
+      },
+      {
+        "variant": "US",
+        "ipa": "/ˈvaɪəbl/"
+      }
+    ],
+    "cefr": "C1",
+    "frequency": {
+      "label": "medium",
+      "rank_approx": 5000,
+      "domains": [
+        "бизнес",
+        "новости",
+        "IT и стартапы",
+        "политика",
+        "биология и медицина"
+      ]
+    },
+    "meanings": [
+      {
+        "part_of_speech": "прилагательное",
+        "cefr": "C1",
+        "translation": "осуществимый, реальный, рабочий (о плане, варианте)",
+        "explanation": "Так говорят о плане, решении или варианте, который действительно может сработать на практике.",
+        "examples": [
+          {
+            "text": "We need a viable plan.",
+            "translation": "Нам нужен реальный план."
+          },
+          {
+            "text": "Working from home is a viable option for me.",
+            "translation": "Работа из дома для меня — вполне реальный вариант."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "possible",
+            "cefr": "A1",
+            "note": "более общее: «возможный», но не обязательно удачный",
+            "example": {
+              "text": "Working from home is a possible option for me.",
+              "translation": "Работа из дома для меня — возможный вариант."
+            }
+          },
+          {
+            "word": "realistic",
+            "cefr": "B2",
+            "note": "ближе по смыслу: план, который реально выполнить",
+            "example": {
+              "text": "We need a realistic plan.",
+              "translation": "Нам нужен реалистичный план."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "прилагательное",
+        "cefr": "C1",
+        "translation": "жизнеспособный, рентабельный (о бизнесе, продукте)",
+        "explanation": "О компании, продукте или проекте, который может существовать и окупать себя. В IT и стартапах — в термине MVP (minimum viable product): минимальная версия продукта, которую уже можно дать пользователям.",
+        "examples": [
+          {
+            "text": "We built a minimum viable product in two months.",
+            "translation": "Мы сделали минимально жизнеспособный продукт за 2 месяца."
+          },
+          {
+            "text": "The small shop is no longer viable.",
+            "translation": "Этот маленький магазин больше не окупается."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "make money",
+            "cefr": "A2",
+            "note": "разговорнее; только о прибыли; в термине MVP не заменяет viable",
+            "example": {
+              "text": "The small shop no longer makes money.",
+              "translation": "Этот маленький магазин больше не приносит денег."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "прилагательное",
+        "cefr": "C2",
+        "translation": "жизнеспособный (о клетках, семенах, плоде)",
+        "explanation": "О живом организме, который способен выжить и развиваться, или о семенах, которые могут прорасти.",
+        "style": "научное, медицинское",
+        "examples": [
+          {
+            "text": "These old seeds are still viable.",
+            "translation": "Эти старые семена всё ещё способны прорасти."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "alive",
+            "cefr": "A2",
+            "note": "проще и шире: «живой»; ставится после глагола, не перед существительным",
+            "example": {
+              "text": "These old seeds are still alive.",
+              "translation": "Эти старые семена всё ещё живые."
+            }
+          }
+        ]
+      }
+    ],
+    "grammar": [
+      "Стоит и перед существительным (a viable option), и после глагола-связки (the plan is viable).",
+      "Степени сравнения — с more и most: more viable, the most viable.",
+      "Часто сочетается с наречиями сферы: commercially, economically, financially, technically viable.",
+      "Предлог for указывает, для кого или чего это подходит: viable for small companies.",
+      "Антоним — unviable или non-viable; существительное — viability (жизнеспособность); наречие — viably (редко)."
+    ],
+    "collocations": [
+      {
+        "text": "a viable option",
+        "translation": "реальный вариант"
+      },
+      {
+        "text": "a viable alternative (to something)",
+        "translation": "реальная альтернатива (чему-либо)"
+      },
+      {
+        "text": "a viable solution",
+        "translation": "рабочее решение"
+      },
+      {
+        "text": "minimum viable product (MVP)",
+        "translation": "минимально жизнеспособный продукт",
+        "note": "термин из IT и стартапов"
+      },
+      {
+        "text": "commercially viable",
+        "translation": "коммерчески выгодный"
+      },
+      {
+        "text": "economically viable",
+        "translation": "экономически оправданный, рентабельный"
+      }
+    ],
+    "etymology": {
+      "source_language": "французский",
+      "source_word": "viable",
+      "literal": "способный жить",
+      "century": "примерно начало 19 века",
+      "explanation": "Французское viable образовано от vie («жизнь»), а оно — от латинского vita («жизнь»). Того же латинского корня vital и «витамин». Сначала слово говорили о новорождённых, способных выжить, а позже — о планах и бизнесе."
+    },
+    "mnemonics": [
+      "MVP — minimum viable product: первая версия продукта ещё сырая, но уже «живёт» и работает. Значит, viable — жизнеспособный.",
+      "viable звучит как «вай, а был!»: все думали, что стартап умер, а он жив — «Вай, а был же при смерти!» Жизнеспособный оказался.",
+      "vi- как в слове «витамин» (от латинского vita — «жизнь»): план наелся витаминов и стал жизнеспособным."
+    ]
+  }
+}
