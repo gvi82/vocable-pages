@@ -1,0 +1,180 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "envision",
+  "key": "envision",
+  "created": "2026-12-22T23:34:41.402699+02:00",
+  "updated": "2026-12-22T23:34:41.402699+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 1915,
+    "cache_read": 3333,
+    "output": 1802,
+    "cost_usd": 0.05203460000000001
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 1915,
+    "cache_read": 3333,
+    "output": 1802,
+    "cost_usd": 0.05203460000000001
+  },
+  "entry": {
+    "word": "envision",
+    "lang": "en",
+    "translation": "представлять себе; предвидеть; мысленно видеть",
+    "parts_of_speech": [
+      "глагол"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/ɪnˈvɪʒn/"
+      },
+      {
+        "variant": "US",
+        "ipa": "/ɪnˈvɪʒn/",
+        "note": "также /enˈvɪʒn/"
+      }
+    ],
+    "cefr": "C1",
+    "frequency": {
+      "label": "medium",
+      "rank_approx": 6000,
+      "domains": [
+        "бизнес",
+        "новости",
+        "планирование",
+        "дизайн и IT-продукты"
+      ],
+      "note": "Чаще в американском английском; в британском в том же смысле обычно говорят envisage."
+    },
+    "forms": {
+      "title": "Формы глагола",
+      "items": [
+        {
+          "label": "Infinitive",
+          "value": "envision"
+        },
+        {
+          "label": "Past Simple",
+          "value": "envisioned"
+        },
+        {
+          "label": "Past Participle",
+          "value": "envisioned"
+        },
+        {
+          "label": "-ing форма",
+          "value": "envisioning"
+        }
+      ],
+      "type": "правильный",
+      "notes": [
+        "Согласная n не удваивается, потому что последний слог безударный: envisioned, envisioning."
+      ]
+    },
+    "meanings": [
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "представлять себе (будущее), видеть в планах",
+        "explanation": "Когда человек или компания мысленно рисует, каким что-то станет или должно стать: проект, продукт, карьера, общество.",
+        "style": "скорее формальное",
+        "examples": [
+          {
+            "text": "We envision a world without passwords.",
+            "translation": "Мы представляем себе мир без паролей."
+          },
+          {
+            "text": "The app works just as we envisioned.",
+            "translation": "Приложение работает именно так, как мы и задумывали."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "imagine",
+            "cefr": "A2",
+            "note": "нейтральное и самое частое; не обязательно о планах",
+            "example": {
+              "text": "We imagine a world without passwords.",
+              "translation": "Мы представляем себе мир без паролей."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "предвидеть, ожидать",
+        "explanation": "Когда считают, что что-то вероятно произойдёт. Часто о сроках, проблемах и результатах.",
+        "style": "формальное",
+        "examples": [
+          {
+            "text": "We don't envision any problems with the release.",
+            "translation": "Мы не предвидим никаких проблем с релизом."
+          },
+          {
+            "text": "They envision finishing the work by May.",
+            "translation": "Они рассчитывают закончить работу к маю."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "expect",
+            "cefr": "B1",
+            "note": "проще и естественнее в разговоре",
+            "example": {
+              "text": "We don't expect any problems with the release.",
+              "translation": "Мы не ожидаем никаких проблем с релизом."
+            }
+          }
+        ]
+      }
+    ],
+    "grammar": [
+      "Переходный глагол, дополнение идёт без предлога: envision a future, envision a solution.",
+      "После него ставится -ing форма, а не инфинитив: envision working abroad, а не envision to work abroad.",
+      "Можно указать, кто выполняет действие: envision somebody doing something (I can't envision him leaving).",
+      "Конструкция envision A as B — «видеть A в роли B»: She envisioned the site as a place for learning.",
+      "Возможны придаточные с that и how: We envision that demand will grow.",
+      "Обычно употребляется в Simple, а не в Continuous: We envision, а не We are envisioning."
+    ],
+    "collocations": [
+      {
+        "text": "envision a future",
+        "translation": "представлять себе будущее"
+      },
+      {
+        "text": "envision a world where...",
+        "translation": "представлять себе мир, где...",
+        "note": "типично для миссий компаний и презентаций"
+      },
+      {
+        "text": "as originally envisioned",
+        "translation": "как было задумано изначально"
+      },
+      {
+        "text": "envision yourself doing something",
+        "translation": "представлять себя за каким-то занятием"
+      },
+      {
+        "text": "it's hard to envision",
+        "translation": "трудно себе представить"
+      }
+    ],
+    "etymology": {
+      "source_language": "английский, корень из латыни",
+      "source_word": "en- + vision (лат. visio)",
+      "literal": "«поместить в видение»",
+      "century": "примерно 19 век, широко употребляется с 20 века",
+      "explanation": "Слово vision пришло через французский от латинского videre — «видеть». От того же корня video, visit и visible."
+    },
+    "mnemonics": [
+      "envision ← vision (B2): видение → мысленно увидеть, представить себе.",
+      "Созвучие с «телевижн» (television): включаешь телевизор у себя в голове и смотришь передачу о своём будущем.",
+      "Созвучие с «ин-вижн»: тимлид уходит «в вижн», закрывает глаза и видит готовый продукт, хотя в репозитории только первый commit."
+    ]
+  }
+}

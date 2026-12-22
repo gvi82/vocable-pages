@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T21:30:39Z",
+ "generated": "2026-12-22T21:34:41Z",
  "languages": [
   {
    "code": "en",
@@ -244,6 +244,17 @@
    "cefr": "B2",
    "created": "2026-11-27T20:03:34Z",
    "updated": "2026-11-27T20:03:34Z",
+   "image": false,
+   "ru": []
+  },
+  {
+   "lang": "en",
+   "slug": "envision",
+   "word": "envision",
+   "translation": "представлять себе; предвидеть; мысленно видеть",
+   "cefr": "C1",
+   "created": "2026-12-22T21:34:41Z",
+   "updated": "2026-12-22T21:34:41Z",
    "image": false,
    "ru": []
   },
