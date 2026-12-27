@@ -1,0 +1,202 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "offence",
+  "key": "offence",
+  "created": "2026-12-28T00:10:48.716316+02:00",
+  "updated": "2026-12-28T00:10:48.716316+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 1915,
+    "cache_read": 3333,
+    "output": 1851,
+    "cost_usd": 0.0530146
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 1915,
+    "cache_read": 3333,
+    "output": 1851,
+    "cost_usd": 0.0530146
+  },
+  "entry": {
+    "word": "offence",
+    "lang": "en",
+    "translation": "правонарушение; обида; нападение (в спорте)",
+    "parts_of_speech": [
+      "существительное"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/əˈfens/",
+        "note": "значения «правонарушение» и «обида»"
+      },
+      {
+        "variant": "US",
+        "ipa": "/əˈfens/",
+        "note": "значения «правонарушение» и «обида»; в США пишется offense"
+      },
+      {
+        "variant": "US",
+        "ipa": "/ˈɔːfens/",
+        "note": "спортивное значение «нападение»: ударение на 1-й слог"
+      }
+    ],
+    "cefr": "B2",
+    "frequency": {
+      "label": "medium",
+      "rank_approx": 4000,
+      "domains": [
+        "право",
+        "новости",
+        "разговор",
+        "спорт (США)"
+      ],
+      "note": "Ранг приблизительный, для обоих написаний: offence и offense"
+    },
+    "meanings": [
+      {
+        "part_of_speech": "существительное",
+        "cefr": "B2",
+        "translation": "правонарушение, преступление",
+        "explanation": "Любое нарушение закона: от неправильной парковки до тяжкого преступления. Часто встречается в новостях и официальных текстах.",
+        "style": "официальное",
+        "examples": [
+          {
+            "text": "Driving without a licence is an offence.",
+            "translation": "Водить машину без прав — правонарушение."
+          },
+          {
+            "text": "It was his first offence.",
+            "translation": "Это было его первое правонарушение."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "crime",
+            "cefr": "A2",
+            "note": "обычно о более серьёзных преступлениях; о мелких нарушениях так говорят реже",
+            "example": {
+              "text": "It was his first crime.",
+              "translation": "Это было его первое преступление."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "B2",
+        "translation": "обида, оскорбление",
+        "explanation": "Когда чьи-то слова или поступки задевают человека. Чаще всего встречается в готовых сочетаниях: take offence, cause offence, no offence.",
+        "examples": [
+          {
+            "text": "No offence, but this code is hard to read.",
+            "translation": "Без обид, но этот код трудно читать."
+          },
+          {
+            "text": "She took offence at his joke.",
+            "translation": "Она обиделась на его шутку."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "be upset",
+            "cefr": "B1",
+            "note": "вместо take offence; шире: «расстроиться», не только из-за обиды",
+            "example": {
+              "text": "She was upset by his joke.",
+              "translation": "Его шутка её расстроила."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C1",
+        "translation": "нападение, атака (в спорте)",
+        "explanation": "Игроки или действия команды, цель которых — набрать очки. Противоположность — defense. Значение в основном американское, поэтому обычно пишется offense.",
+        "style": "американское, спортивное",
+        "examples": [
+          {
+            "text": "Their offense is strong, but their defense is weak.",
+            "translation": "Нападение у них сильное, а защита слабая."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "attack",
+            "cefr": "B1",
+            "note": "обычный вариант в британском английском, например о футболе",
+            "example": {
+              "text": "Their attack is strong, but their defence is weak.",
+              "translation": "Нападение у них сильное, а защита слабая."
+            }
+          }
+        ]
+      }
+    ],
+    "other_meanings": [
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C2",
+        "translation": "наступление, нападение",
+        "note": "военное дело, обычно в противопоставлении с defence"
+      }
+    ],
+    "grammar": [
+      "Британское написание — offence, американское — offense. Прилагательное в обоих вариантах пишется через s: offensive.",
+      "В значении «правонарушение» исчисляемое: an offence, two offences.",
+      "В значении «обида» неисчисляемое: take offence, cause offence — без артикля.",
+      "Предлог at: take offence at something — обидеться на что-то.",
+      "Предлог against: an offence against somebody / something — преступление против кого-то или чего-то.",
+      "О совершении правонарушения говорят commit an offence, а не make или do an offence."
+    ],
+    "collocations": [
+      {
+        "text": "commit an offence",
+        "translation": "совершить правонарушение",
+        "note": "тот же глагол commit, что и в Git"
+      },
+      {
+        "text": "a criminal offence",
+        "translation": "уголовное преступление"
+      },
+      {
+        "text": "a minor offence",
+        "translation": "мелкое правонарушение"
+      },
+      {
+        "text": "take offence (at something)",
+        "translation": "обидеться (на что-то)"
+      },
+      {
+        "text": "cause offence",
+        "translation": "обидеть, задеть"
+      },
+      {
+        "text": "no offence",
+        "translation": "без обид; не в обиду будет сказано",
+        "note": "разговорное, часто перед критикой: No offence, but..."
+      },
+      {
+        "text": "none taken",
+        "translation": "я не обиделся",
+        "note": "стандартный ответ на no offence"
+      }
+    ],
+    "etymology": {
+      "source_language": "латинский (через старофранцузский)",
+      "source_word": "offendere → offensa",
+      "literal": "ударять, натыкаться на что-то",
+      "century": "примерно 14 век",
+      "explanation": "От латинского offendere «ударять, наталкиваться» образован и глагол offend. Образ помогает связать значения: удар по закону — правонарушение, удар по чувствам — обида, удар по сопернику — нападение."
+    },
+    "mnemonics": [
+      "offence ← offend (B2): обижать, нарушать закон → обида, правонарушение. Уровень близкий, но глагол того же корня помогает запомнить оба значения.",
+      "Созвучие «о, фэнс!» (fence — забор): перелез через чужой забор — вот и правонарушение, а хозяин ещё и обиделся.",
+      "Пара offence — defence: нападение и защита. Окончание одинаковое, смысл противоположный."
+    ]
+  }
+}
