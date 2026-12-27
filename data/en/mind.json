@@ -1,0 +1,211 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "mind",
+  "key": "mind",
+  "created": "2026-12-27T23:31:06.662092+02:00",
+  "updated": "2026-12-27T23:31:06.662092+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 1915,
+    "cache_read": 3333,
+    "output": 2183,
+    "cost_usd": 0.05965460000000001
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 1915,
+    "cache_read": 3333,
+    "output": 2183,
+    "cost_usd": 0.05965460000000001
+  },
+  "entry": {
+    "word": "mind",
+    "lang": "en",
+    "translation": "ум, разум; возражать, быть против",
+    "parts_of_speech": [
+      "существительное",
+      "глагол"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/maɪnd/",
+        "note": "одинаково для существительного и глагола"
+      },
+      {
+        "variant": "US",
+        "ipa": "/maɪnd/",
+        "note": "одинаково для существительного и глагола"
+      }
+    ],
+    "cefr": "A2",
+    "frequency": {
+      "label": "very_high",
+      "rank_approx": 500,
+      "domains": [
+        "разговор",
+        "художественная литература",
+        "психология",
+        "новости"
+      ],
+      "note": "очень часто встречается в составе устойчивых выражений"
+    },
+    "forms": {
+      "title": "Формы глагола",
+      "items": [
+        {
+          "label": "Infinitive",
+          "value": "mind"
+        },
+        {
+          "label": "Past Simple",
+          "value": "minded"
+        },
+        {
+          "label": "Past Participle",
+          "value": "minded"
+        },
+        {
+          "label": "-ing форма",
+          "value": "minding"
+        }
+      ],
+      "type": "правильный",
+      "notes": [
+        "Окончание -ed после d читается как отдельный слог: minded /ˈmaɪndɪd/"
+      ]
+    },
+    "meanings": [
+      {
+        "part_of_speech": "существительное",
+        "cefr": "A2",
+        "translation": "ум, разум, мысли, голова (как место, где мы думаем)",
+        "explanation": "О мышлении, памяти и внимании человека. По-русски часто переводится словом «голова»: «в голове», «из головы». Не путать с brain — это физический орган.",
+        "examples": [
+          {
+            "text": "Her mind was full of new ideas.",
+            "translation": "Её голова была полна новых идей."
+          },
+          {
+            "text": "I can't get that song out of my mind.",
+            "translation": "Не могу выбросить эту песню из головы."
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "A2",
+        "translation": "возражать, быть против",
+        "explanation": "Обычно в вопросах и отрицаниях: вежливые просьбы (Would you mind...?) и ответы «я не против», «мне всё равно».",
+        "examples": [
+          {
+            "text": "Do you mind if I open the window?",
+            "translation": "Вы не против, если я открою окно?"
+          },
+          {
+            "text": "I don't mind working from home.",
+            "translation": "Я не против работать из дома."
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B1",
+        "translation": "остерегаться, быть осторожным с чем-то",
+        "explanation": "Предупреждение об опасности или препятствии, обычно в повелительной форме. Знаменитое объявление в лондонском метро — Mind the gap.",
+        "style": "преимущественно британское",
+        "examples": [
+          {
+            "text": "Mind the step!",
+            "translation": "Осторожно, ступенька!"
+          },
+          {
+            "text": "Mind your head, the door is low.",
+            "translation": "Береги голову, дверь низкая."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "be careful",
+            "cefr": "A2",
+            "note": "нейтрально и понятно везде; с предметом нужен предлог: be careful of / with",
+            "example": {
+              "text": "Be careful of the step!",
+              "translation": "Осторожно, ступенька!"
+            }
+          }
+        ]
+      }
+    ],
+    "other_meanings": [
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B2",
+        "translation": "присматривать за кем-то или чем-то",
+        "note": "британское: mind the baby, mind my bag"
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "B2",
+        "translation": "умный человек, мыслитель",
+        "note": "the best minds — лучшие умы"
+      }
+    ],
+    "grammar": [
+      "После глагола mind ставится -ing, а не инфинитив: Would you mind waiting? (не to wait).",
+      "Do you mind if I + Present Simple, но Would you mind if I + Past Simple: Would you mind if I sat here?",
+      "На вопрос Do you mind...? согласие выражают отрицанием: No, not at all. Ответ Yes формально значит «да, я против».",
+      "В значении «возражать» глагол обычно не употребляется в Continuous: I don't mind, а не I'm not minding.",
+      "Существительное исчисляемое, множественное число — minds. Обычно нужно притяжательное слово: in my mind, change your mind.",
+      "Если передумали несколько человек, говорят во множественном числе: They changed their minds."
+    ],
+    "collocations": [
+      {
+        "text": "change your mind",
+        "translation": "передумать",
+        "note": "без предлога: I changed my mind"
+      },
+      {
+        "text": "make up your mind",
+        "translation": "решиться, принять решение"
+      },
+      {
+        "text": "keep / bear in mind",
+        "translation": "иметь в виду, помнить",
+        "note": "часто в документации: Keep in mind that..."
+      },
+      {
+        "text": "never mind",
+        "translation": "ничего страшного; неважно, забудь",
+        "note": "разговорное"
+      },
+      {
+        "text": "have something in mind",
+        "translation": "иметь что-то на примете, задумать"
+      },
+      {
+        "text": "cross someone's mind",
+        "translation": "прийти кому-то в голову"
+      },
+      {
+        "text": "mind your own business",
+        "translation": "не лезь не в своё дело",
+        "note": "звучит грубо"
+      }
+    ],
+    "etymology": {
+      "source_language": "древнеанглийский",
+      "source_word": "gemynd",
+      "literal": "память, мысль",
+      "century": "до 12 века; глагол — примерно 14 век",
+      "explanation": "Восходит к индоевропейскому корню *men- «думать». От него же латинское mens (отсюда mental, «менталитет») и русские «память» и «мнить». Старый смысл «память» сохранился в keep in mind и remind."
+    },
+    "mnemonics": [
+      "remind ← mind: remind (напоминать) = re + mind, то есть «снова вернуть в ум».",
+      "Mind звучит почти как «майнд» — вспомни «майним»: в голове работает майнинг-ферма, которая добывает не биткоины, а мысли.",
+      "Never mind — альбом Nirvana Nevermind: «неважно, забей». А I don't mind — «мой ум не против»."
+    ]
+  }
+}
