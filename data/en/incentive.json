@@ -1,0 +1,182 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "incentive",
+  "key": "incentive",
+  "created": "2026-12-27T23:25:34.339936+02:00",
+  "updated": "2026-12-27T23:25:34.339936+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 5248,
+    "output": 1889,
+    "cost_usd": 0.07977200000000001
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 5248,
+    "output": 1889,
+    "cost_usd": 0.07977200000000001
+  },
+  "entry": {
+    "word": "incentive",
+    "lang": "en",
+    "translation": "стимул; побуждение; поощрение",
+    "parts_of_speech": [
+      "существительное",
+      "прилагательное"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/ɪnˈsentɪv/"
+      },
+      {
+        "variant": "US",
+        "ipa": "/ɪnˈsentɪv/",
+        "note": "в беглой речи t после n может ослабляться: /ɪnˈsenɪv/"
+      }
+    ],
+    "cefr": "B2",
+    "frequency": {
+      "label": "medium",
+      "rank_approx": 3500,
+      "domains": [
+        "бизнес",
+        "экономика",
+        "новости",
+        "работа и мотивация",
+        "блокчейн"
+      ]
+    },
+    "forms": {
+      "title": "Формы существительного",
+      "items": [
+        {
+          "label": "Единственное число",
+          "value": "incentive"
+        },
+        {
+          "label": "Множественное число",
+          "value": "incentives"
+        }
+      ]
+    },
+    "meanings": [
+      {
+        "part_of_speech": "существительное",
+        "cefr": "B2",
+        "translation": "стимул, побуждение, мотивация",
+        "explanation": "То, что вызывает желание что-то сделать: выгода, награда или другая веская причина.",
+        "examples": [
+          {
+            "text": "Students need an incentive to work hard.",
+            "translation": "Студентам нужен стимул усердно учиться."
+          },
+          {
+            "text": "He has no incentive to change his job.",
+            "translation": "У него нет стимула менять работу."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "reason",
+            "cefr": "A2",
+            "note": "шире по смыслу: любая причина, не обязательно выгода",
+            "example": {
+              "text": "He has no reason to change his job.",
+              "translation": "У него нет причин менять работу."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "B2",
+        "translation": "поощрение, бонус, льгота",
+        "explanation": "Конкретная выгода, обычно деньги, скидка или налоговая льгота, которую компания или государство предлагает, чтобы повлиять на поведение людей.",
+        "style": "деловое",
+        "examples": [
+          {
+            "text": "The company offers cash incentives to new customers.",
+            "translation": "Компания предлагает новым клиентам денежные бонусы."
+          },
+          {
+            "text": "There are tax incentives for buying electric cars.",
+            "translation": "При покупке электромобиля действуют налоговые льготы."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "reward",
+            "cefr": "B1",
+            "note": "награда; обычно дают за уже сделанное",
+            "example": {
+              "text": "The company offers cash rewards to new customers.",
+              "translation": "Компания предлагает новым клиентам денежное вознаграждение."
+            }
+          }
+        ]
+      }
+    ],
+    "other_meanings": [
+      {
+        "part_of_speech": "прилагательное",
+        "cefr": "C1",
+        "translation": "поощрительный, стимулирующий",
+        "note": "только перед существительным: incentive scheme, incentive pay"
+      }
+    ],
+    "grammar": [
+      "Исчисляемое: an incentive, two incentives. В общем смысле бывает и неисчисляемым: There is little incentive to save.",
+      "Главная конструкция: incentive to do something (an incentive to learn).",
+      "Кому дают стимул, обозначает for: an incentive for employees. После for возможно и действие: incentives for saving energy.",
+      "Частые глаголы: give, offer, provide, create, have an incentive.",
+      "Однокоренные глаголы: incentivize (UK также incentivise) и более редкий incent, оба со значением «стимулировать»."
+    ],
+    "collocations": [
+      {
+        "text": "tax incentives",
+        "translation": "налоговые льготы"
+      },
+      {
+        "text": "financial incentive",
+        "translation": "финансовый стимул"
+      },
+      {
+        "text": "a strong incentive",
+        "translation": "сильный стимул"
+      },
+      {
+        "text": "have no incentive to do something",
+        "translation": "не иметь стимула что-то делать"
+      },
+      {
+        "text": "provide an incentive",
+        "translation": "создавать стимул, давать поощрение"
+      },
+      {
+        "text": "incentive scheme",
+        "translation": "система поощрений",
+        "note": "чаще UK; в US обычно incentive program или plan"
+      },
+      {
+        "text": "perverse incentive",
+        "translation": "порочный стимул",
+        "note": "поощрение, которое приводит к обратному результату: платят за число найденных багов, и багов становится больше"
+      }
+    ],
+    "etymology": {
+      "source_language": "латинский",
+      "source_word": "incentivum",
+      "literal": "то, что задаёт тон, побуждает",
+      "century": "примерно 15 век",
+      "explanation": "От латинского incinere «запевать, задавать тон»: in- + canere «петь». Стимул — это тот, кто «запевает», а остальные подхватывают. Того же корня chant и accent."
+    },
+    "mnemonics": [
+      "Созвучие с «цент»: in-CENT-ive. Программисту за каждый закрытый баг кидают в кружку цент, и он закрывает их всё быстрее. Цент — это стимул.",
+      "Запевала в хоре: слово происходит от латинского «петь». Один затянул песню, и все подхватили — он дал стимул.",
+      "IT-картинка: в блокчейне майнеры получают block reward. Это их incentive поддерживать сеть, без него майнить никто не станет."
+    ]
+  }
+}
