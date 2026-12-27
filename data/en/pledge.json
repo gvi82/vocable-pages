@@ -1,0 +1,250 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "pledge",
+  "key": "pledge",
+  "created": "2026-12-28T00:17:28.17864+02:00",
+  "updated": "2026-12-28T00:17:28.17864+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 1916,
+    "cache_read": 3333,
+    "output": 2541,
+    "cost_usd": 0.0668226
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 1916,
+    "cache_read": 3333,
+    "output": 2541,
+    "cost_usd": 0.0668226
+  },
+  "entry": {
+    "word": "pledge",
+    "lang": "en",
+    "translation": "обещать, обязаться; обещание, обязательство; залог",
+    "parts_of_speech": [
+      "глагол",
+      "существительное"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/pledʒ/"
+      },
+      {
+        "variant": "US",
+        "ipa": "/pledʒ/"
+      }
+    ],
+    "cefr": "C1",
+    "frequency": {
+      "label": "medium",
+      "rank_approx": 5000,
+      "domains": [
+        "новости",
+        "политика",
+        "благотворительность",
+        "краудфандинг"
+      ],
+      "note": "В новостях встречается намного чаще, чем в бытовом разговоре"
+    },
+    "forms": {
+      "title": "Формы глагола",
+      "items": [
+        {
+          "label": "Infinitive",
+          "value": "pledge"
+        },
+        {
+          "label": "Past Simple",
+          "value": "pledged"
+        },
+        {
+          "label": "Past Participle",
+          "value": "pledged"
+        },
+        {
+          "label": "-ing форма",
+          "value": "pledging"
+        }
+      ],
+      "type": "правильный",
+      "notes": [
+        "Конечная e выпадает перед -ing: pledge → pledging",
+        "В форме pledges окончание читается отдельным слогом: /ˈpledʒɪz/"
+      ]
+    },
+    "meanings": [
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "торжественно обещать, обязаться",
+        "explanation": "Дать серьёзное, часто публичное обещание. Обычно так говорят о политиках, компаниях и организациях.",
+        "style": "формальное, газетное",
+        "examples": [
+          {
+            "text": "The government pledged to build more schools.",
+            "translation": "Правительство обязалось построить больше школ."
+          },
+          {
+            "text": "They pledged their support for the plan.",
+            "translation": "Они пообещали поддержать этот план."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "promise",
+            "cefr": "A2",
+            "note": "нейтральное слово, подходит и для личных обещаний",
+            "example": {
+              "text": "The government promised to build more schools.",
+              "translation": "Правительство пообещало построить больше школ."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C1",
+        "translation": "обещание, обязательство",
+        "explanation": "Серьёзное, обычно публичное обещание что-то сделать, например предвыборное.",
+        "style": "формальное, газетное",
+        "examples": [
+          {
+            "text": "The president kept his pledge to cut taxes.",
+            "translation": "Президент сдержал обещание снизить налоги."
+          },
+          {
+            "text": "The company made a pledge to use less plastic.",
+            "translation": "Компания обязалась использовать меньше пластика."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "promise",
+            "cefr": "B1",
+            "note": "менее официально",
+            "example": {
+              "text": "The president kept his promise to cut taxes.",
+              "translation": "Президент сдержал обещание снизить налоги."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "обещать пожертвовать, внести деньги",
+        "explanation": "Пообещать конкретную сумму на благотворительность или проект. Так говорят и на краудфандинговых сайтах вроде Kickstarter: деньги обещаны, но списываются позже.",
+        "examples": [
+          {
+            "text": "She pledged $100 to the project on Kickstarter.",
+            "translation": "Она обязалась внести 100 долларов на проект на Kickstarter."
+          },
+          {
+            "text": "Many people pledged money to help the hospital.",
+            "translation": "Многие пообещали деньги, чтобы помочь больнице."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "promise to give",
+            "cefr": "A2",
+            "note": "описательно, без оттенка официальности",
+            "example": {
+              "text": "Many people promised to give money to help the hospital.",
+              "translation": "Многие пообещали дать денег, чтобы помочь больнице."
+            }
+          }
+        ]
+      }
+    ],
+    "other_meanings": [
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C1",
+        "translation": "обещанный взнос, пожертвование",
+        "note": "сумма, которую обещали внести"
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C2",
+        "translation": "залог",
+        "note": "юридическое, финансы: вещь как гарантия долга"
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C2",
+        "translation": "отдавать в залог",
+        "note": "юридическое, финансы"
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C2",
+        "translation": "знак, символ (любви, дружбы)",
+        "note": "книжное: a pledge of love"
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C2",
+        "translation": "кандидат в студенческое братство",
+        "note": "США, университетская жизнь"
+      }
+    ],
+    "grammar": [
+      "pledge to do something — обязаться что-то сделать: They pledged to help",
+      "pledge that + предложение: He pledged that taxes would not rise",
+      "pledge something to somebody/something — пообещать что-то кому-то: pledge money to a charity",
+      "Существительное исчисляемое: a pledge, two pledges; после него часто идёт to + глагол: a pledge to cut costs",
+      "В отличие от promise, обычно не ставят адресата сразу после глагола: не «pledge me to come», а promise me to come / promise me that..."
+    ],
+    "collocations": [
+      {
+        "text": "make a pledge",
+        "translation": "дать обещание, взять обязательство"
+      },
+      {
+        "text": "keep / honour a pledge",
+        "translation": "сдержать обещание",
+        "note": "в американском написании — honor"
+      },
+      {
+        "text": "break a pledge",
+        "translation": "нарушить обещание"
+      },
+      {
+        "text": "pledge support",
+        "translation": "пообещать поддержку"
+      },
+      {
+        "text": "election / campaign pledge",
+        "translation": "предвыборное обещание"
+      },
+      {
+        "text": "pledge allegiance to",
+        "translation": "присягать на верность",
+        "note": "например, флагу или стране"
+      },
+      {
+        "text": "the Pledge of Allegiance",
+        "translation": "Клятва верности флагу США",
+        "note": "её традиционно произносят в американских школах"
+      }
+    ],
+    "etymology": {
+      "source_language": "старофранцузский",
+      "source_word": "plege",
+      "literal": "поручитель, залог",
+      "century": "примерно 14 век",
+      "explanation": "Во французский слово пришло из позднелатинского plebium, вероятно, германского происхождения. Сначала так называли поручителя и залог, а позже — обещание: слово дают как гарантию.",
+      "uncertain": true
+    },
+    "mnemonics": [
+      "Pledge звучит похоже на «плед»: политик, закутавшись в плед, торжественно обещает стране тепло каждую зиму.",
+      "«Плед в залог»: в ломбарде вместо денег оставляют плед и клянутся за ним вернуться — сразу и залог, и обещание.",
+      "Для программиста: pledge похож на Promise в JavaScript — результат обещан сейчас, а придёт позже. На Kickstarter так же: деньги обещаны, но ещё не списаны."
+    ]
+  }
+}
