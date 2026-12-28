@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T20:01:18Z",
+ "generated": "2026-12-28T20:03:20Z",
  "languages": [
   {
    "code": "en",
@@ -13,6 +13,17 @@
   }
  ],
  "words": [
+  {
+   "lang": "en",
+   "slug": "acknowledge",
+   "word": "acknowledge",
+   "translation": "признавать; подтверждать получение; выражать благодарность",
+   "cefr": "B2",
+   "created": "2026-12-28T20:03:20Z",
+   "updated": "2026-12-28T20:03:20Z",
+   "image": false,
+   "ru": []
+  },
   {
    "lang": "en",
    "slug": "acquisition",

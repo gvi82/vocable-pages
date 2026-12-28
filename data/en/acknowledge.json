@@ -1,0 +1,232 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "acknowledge",
+  "key": "acknowledge",
+  "created": "2026-12-28T22:03:20.512702+02:00",
+  "updated": "2026-12-28T22:03:20.512702+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 1918,
+    "cache_read": 3333,
+    "output": 2450,
+    "cost_usd": 0.06501860000000001
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 1918,
+    "cache_read": 3333,
+    "output": 2450,
+    "cost_usd": 0.06501860000000001
+  },
+  "entry": {
+    "word": "acknowledge",
+    "lang": "en",
+    "translation": "признавать; подтверждать получение; выражать благодарность",
+    "parts_of_speech": [
+      "глагол"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/əkˈnɒlɪdʒ/",
+        "note": "ударение на 2-й слог; буква w не читается"
+      },
+      {
+        "variant": "US",
+        "ipa": "/əkˈnɑːlɪdʒ/",
+        "note": "ударение на 2-й слог; буква w не читается"
+      }
+    ],
+    "cefr": "B2",
+    "frequency": {
+      "label": "high",
+      "domains": [
+        "новости",
+        "деловая переписка",
+        "научные тексты",
+        "IT"
+      ],
+      "note": "чаще в письменной и официальной речи, чем в бытовом разговоре"
+    },
+    "forms": {
+      "title": "Формы глагола",
+      "items": [
+        {
+          "label": "Infinitive",
+          "value": "acknowledge"
+        },
+        {
+          "label": "Past Simple",
+          "value": "acknowledged"
+        },
+        {
+          "label": "Past Participle",
+          "value": "acknowledged"
+        },
+        {
+          "label": "-ing форма",
+          "value": "acknowledging"
+        }
+      ],
+      "type": "правильный",
+      "notes": [
+        "Конечная e выпадает перед -ing: acknowledge → acknowledging.",
+        "Существительное: acknowledgement (чаще UK) / acknowledgment (чаще US)."
+      ]
+    },
+    "meanings": [
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B2",
+        "translation": "признавать (факт, ошибку, проблему)",
+        "explanation": "Согласиться, что что-то правда или что проблема существует, иногда неохотно.",
+        "style": "скорее формальное",
+        "examples": [
+          {
+            "text": "He acknowledged that he was wrong.",
+            "translation": "Он признал, что был неправ."
+          },
+          {
+            "text": "We must acknowledge the problem first.",
+            "translation": "Сначала мы должны признать, что проблема есть."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "admit",
+            "cefr": "B1",
+            "note": "чаще о своей вине или о чём-то неприятном",
+            "example": {
+              "text": "He admitted that he was wrong.",
+              "translation": "Он признал, что был неправ."
+            }
+          },
+          {
+            "word": "agree",
+            "cefr": "A1",
+            "note": "нейтральное «согласиться», без оттенка неохотного признания",
+            "example": {
+              "text": "He agreed that he was wrong.",
+              "translation": "Он согласился, что был неправ."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "подтверждать получение (письма, сообщения, пакета)",
+        "explanation": "Сообщить отправителю, что его сообщение дошло. В IT так говорят о пакетах, сообщениях в очереди и алертах; отсюда сокращение ACK в протоколе TCP.",
+        "style": "деловое, IT",
+        "examples": [
+          {
+            "text": "Please acknowledge receipt of this email.",
+            "translation": "Пожалуйста, подтвердите получение этого письма."
+          },
+          {
+            "text": "The server acknowledges every packet.",
+            "translation": "Сервер подтверждает получение каждого пакета."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "confirm",
+            "cefr": "B1",
+            "note": "общее «подтвердить», не только получение",
+            "example": {
+              "text": "Please confirm that you got this email.",
+              "translation": "Пожалуйста, подтвердите, что получили это письмо."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "выражать благодарность, отмечать (чью-то помощь, вклад)",
+        "explanation": "Публично или письменно сказать, что кто-то помог: в речи, книге, статье.",
+        "style": "формальное",
+        "examples": [
+          {
+            "text": "The author acknowledges the help of her friends.",
+            "translation": "Автор благодарит друзей за помощь."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "thank",
+            "cefr": "A1",
+            "note": "прямое «благодарить»: thank somebody for something",
+            "example": {
+              "text": "The author thanks her friends for their help.",
+              "translation": "Автор благодарит друзей за помощь."
+            }
+          }
+        ]
+      }
+    ],
+    "other_meanings": [
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "показать, что заметил кого-то",
+        "note": "кивком, взглядом, улыбкой"
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "признавать статус, авторитет",
+        "note": "обычно acknowledge somebody as something"
+      }
+    ],
+    "grammar": [
+      "Переходный глагол, дополнение без предлога: acknowledge a mistake.",
+      "Часто с that: She acknowledged that the plan had failed.",
+      "Возможна форма -ing: He acknowledged making a mistake. Инфинитив в этом смысле не ставится: нельзя «acknowledged to make».",
+      "Кому признаются — через to: He acknowledged to me that he was tired.",
+      "Конструкция be acknowledged as / to be: She is acknowledged as an expert."
+    ],
+    "collocations": [
+      {
+        "text": "acknowledge receipt of something",
+        "translation": "подтвердить получение чего-либо",
+        "note": "деловая переписка"
+      },
+      {
+        "text": "acknowledge a mistake",
+        "translation": "признать ошибку"
+      },
+      {
+        "text": "acknowledge the fact that...",
+        "translation": "признать тот факт, что..."
+      },
+      {
+        "text": "acknowledge the need for something",
+        "translation": "признать необходимость чего-либо"
+      },
+      {
+        "text": "be widely acknowledged as",
+        "translation": "быть общепризнанным в качестве"
+      },
+      {
+        "text": "acknowledge an alert",
+        "translation": "подтвердить, что алерт принят в работу",
+        "note": "IT, дежурства и мониторинг"
+      }
+    ],
+    "etymology": {
+      "source_language": "английский (древне- и среднеанглийские корни)",
+      "source_word": "среднеанглийское aknow + knowledge",
+      "literal": "признавать, узнавать + знание",
+      "century": "примерно 15–16 век",
+      "explanation": "Вероятно, слились старый глагол aknow («признавать») и knowledge, которое раньше тоже было глаголом. Идея: открыто показать, что ты это знаешь."
+    },
+    "mnemonics": [
+      "acknowledge ← knowledge (B1): знание → показать, что знаешь, то есть признать или подтвердить.",
+      "ACK в TCP — это сокращение от acknowledgement: «пакет получил, подтверждаю».",
+      "Начало «эк» + «нолидж» похоже на «эк, ноль!»: программист видит 0 пройденных тестов, вздыхает «эк, ноль!» и признаёт свою ошибку."
+    ]
+  }
+}
