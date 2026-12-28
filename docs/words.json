@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T20:05:20Z",
+ "generated": "2026-12-28T20:51:35Z",
  "languages": [
   {
    "code": "en",
@@ -432,6 +432,17 @@
    "cefr": "C1",
    "created": "2026-11-28T21:20:51Z",
    "updated": "2026-11-28T21:20:51Z",
+   "image": false,
+   "ru": []
+  },
+  {
+   "lang": "en",
+   "slug": "marvel",
+   "word": "marvel",
+   "translation": "чудо; восхищаться, изумляться",
+   "cefr": "C1",
+   "created": "2026-12-28T20:51:35Z",
+   "updated": "2026-12-28T20:51:35Z",
    "image": false,
    "ru": []
   },

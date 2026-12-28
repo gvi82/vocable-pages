@@ -1,0 +1,209 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "marvel",
+  "key": "marvel",
+  "created": "2026-12-28T22:51:35.242245+02:00",
+  "updated": "2026-12-28T22:51:35.242245+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 1916,
+    "cache_read": 3333,
+    "output": 1856,
+    "cost_usd": 0.053122600000000006
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 1916,
+    "cache_read": 3333,
+    "output": 1856,
+    "cost_usd": 0.053122600000000006
+  },
+  "entry": {
+    "word": "marvel",
+    "lang": "en",
+    "translation": "чудо; восхищаться, изумляться",
+    "parts_of_speech": [
+      "существительное",
+      "глагол"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/ˈmɑːvəl/",
+        "note": "одинаково для существительного и глагола"
+      },
+      {
+        "variant": "US",
+        "ipa": "/ˈmɑːrvəl/",
+        "note": "одинаково для существительного и глагола"
+      }
+    ],
+    "cefr": "C1",
+    "frequency": {
+      "label": "medium",
+      "rank_approx": 8000,
+      "domains": [
+        "книги",
+        "статьи о путешествиях",
+        "научно-популярные тексты",
+        "новости"
+      ],
+      "note": "Ранг приблизительный. Имя собственное Marvel (комиксы и фильмы) встречается намного чаще самого слова."
+    },
+    "forms": {
+      "title": "Формы глагола",
+      "items": [
+        {
+          "label": "Infinitive",
+          "value": "marvel"
+        },
+        {
+          "label": "Past Simple",
+          "value": "marvelled (UK) / marveled (US)"
+        },
+        {
+          "label": "Past Participle",
+          "value": "marvelled (UK) / marveled (US)"
+        },
+        {
+          "label": "-ing форма",
+          "value": "marvelling (UK) / marveling (US)"
+        }
+      ],
+      "type": "правильный",
+      "notes": [
+        "В британском написании l удваивается: marvelled, marvelling. В американском остаётся одна l: marveled, marveling."
+      ]
+    },
+    "meanings": [
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C1",
+        "translation": "чудо, диво",
+        "explanation": "О вещи или явлении, которые поражают красотой, сложностью или мастерством. Часто о технике, архитектуре и природе.",
+        "examples": [
+          {
+            "text": "This bridge is a marvel of engineering.",
+            "translation": "Этот мост — чудо инженерной мысли."
+          },
+          {
+            "text": "The human brain is a marvel.",
+            "translation": "Человеческий мозг — настоящее чудо."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "wonder",
+            "cefr": "B1",
+            "note": "самый близкий синоним, тоже «чудо»",
+            "example": {
+              "text": "This bridge is a wonder of engineering.",
+              "translation": "Этот мост — чудо инженерной мысли."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "восхищаться, изумляться",
+        "explanation": "Испытывать сильное удивление и восторг, глядя на что-то или думая о чём-то. Обычно с предлогом at.",
+        "style": "книжное",
+        "examples": [
+          {
+            "text": "We marvelled at the view from the top.",
+            "translation": "Мы восхищались видом с вершины."
+          },
+          {
+            "text": "I marvel at how fast she learns.",
+            "translation": "Я поражаюсь тому, как быстро она учится."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "be amazed",
+            "cefr": "B1",
+            "note": "нейтральное, подходит для обычной речи; с предлогами at и by",
+            "example": {
+              "text": "I am amazed at how fast she learns.",
+              "translation": "Я поражаюсь тому, как быстро она учится."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C1",
+        "translation": "чудо (о человеке), молодчина",
+        "explanation": "О человеке, который удивительно хорошо справляется с делом или очень помогает другим.",
+        "style": "разговорное, чаще британское",
+        "examples": [
+          {
+            "text": "Thanks for your help. You're a marvel!",
+            "translation": "Спасибо за помощь. Ты просто чудо!"
+          }
+        ],
+        "simpler": [
+          {
+            "word": "amazing",
+            "cefr": "A2",
+            "note": "прилагательное, поэтому без артикля",
+            "example": {
+              "text": "Thanks for your help. You're amazing!",
+              "translation": "Спасибо за помощь. Ты потрясающий!"
+            }
+          }
+        ]
+      }
+    ],
+    "grammar": [
+      "Глагол требует предлога at: marvel at something. Нельзя сказать marvel something.",
+      "После глагола возможно придаточное с that: She marvelled that he was still alive.",
+      "Глаголом можно вводить прямую речь: 'It's huge!' he marvelled.",
+      "Существительное исчисляемое: a marvel, marvels.",
+      "Прилагательное от этого слова — marvellous (UK) / marvelous (US), «чудесный»."
+    ],
+    "collocations": [
+      {
+        "text": "marvel at something",
+        "translation": "восхищаться чем-то, изумляться чему-то"
+      },
+      {
+        "text": "a marvel of engineering",
+        "translation": "чудо инженерной мысли",
+        "note": "также an engineering marvel"
+      },
+      {
+        "text": "a technological marvel",
+        "translation": "чудо техники"
+      },
+      {
+        "text": "the marvels of nature",
+        "translation": "чудеса природы"
+      },
+      {
+        "text": "the marvels of modern science",
+        "translation": "чудеса современной науки"
+      },
+      {
+        "text": "work marvels",
+        "translation": "творить чудеса",
+        "note": "чаще говорят work wonders"
+      }
+    ],
+    "etymology": {
+      "source_language": "старофранцузский",
+      "source_word": "merveille",
+      "literal": "чудо, диво",
+      "century": "примерно 14 век",
+      "explanation": "Французское слово восходит к латинскому mirabilia — «удивительные вещи», от mirari — «удивляться». От того же латинского корня происходят miracle (чудо) и admire (восхищаться)."
+    },
+    "mnemonics": [
+      "marvel ← admire (B1): общий латинский корень со значением «удивляться». Восхищаться → изумляться, чудо.",
+      "Marvel — студия фильмов о супергероях: герои летают и творят чудеса, а зрители изумляются. Название студии и значит «чудо».",
+      "Созвучие «марвел» — «Марь вёл»: Иван вёл под руки сразу 10 Марь, и вся деревня изумлялась этому чуду."
+    ]
+  }
+}
