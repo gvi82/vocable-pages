@@ -1,0 +1,192 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "grateful",
+  "key": "grateful",
+  "created": "2026-12-28T22:54:14.271931+02:00",
+  "updated": "2026-12-28T22:54:14.271931+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 1916,
+    "cache_read": 3333,
+    "output": 1953,
+    "cost_usd": 0.05506260000000001
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 1916,
+    "cache_read": 3333,
+    "output": 1953,
+    "cost_usd": 0.05506260000000001
+  },
+  "entry": {
+    "word": "grateful",
+    "lang": "en",
+    "translation": "благодарный; признательный",
+    "parts_of_speech": [
+      "прилагательное"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/ˈɡreɪtfl/"
+      },
+      {
+        "variant": "US",
+        "ipa": "/ˈɡreɪtfl/",
+        "note": "также /ˈɡreɪtfəl/ — со слабым гласным в последнем слоге"
+      }
+    ],
+    "cefr": "B1",
+    "frequency": {
+      "label": "medium",
+      "rank_approx": 3500,
+      "domains": [
+        "разговор",
+        "деловая переписка",
+        "речи и благодарности",
+        "соцсети"
+      ],
+      "note": "ранг приблизительный"
+    },
+    "forms": {
+      "title": "Степени сравнения",
+      "items": [
+        {
+          "label": "Положительная",
+          "value": "grateful"
+        },
+        {
+          "label": "Сравнительная",
+          "value": "more grateful"
+        },
+        {
+          "label": "Превосходная",
+          "value": "most grateful"
+        }
+      ],
+      "notes": [
+        "Пишется grateful, а не greatful: слово не связано с great",
+        "На конце одна l, но в наречии две: gratefully"
+      ]
+    },
+    "meanings": [
+      {
+        "part_of_speech": "прилагательное",
+        "cefr": "B1",
+        "translation": "благодарный, признательный",
+        "explanation": "Когда человек чувствует благодарность за помощь, доброту или удачное стечение обстоятельств. Звучит теплее и серьёзнее, чем обычное thanks.",
+        "examples": [
+          {
+            "text": "I'm really grateful for your help.",
+            "translation": "Я очень благодарен за твою помощь."
+          },
+          {
+            "text": "She was grateful to her parents for their support.",
+            "translation": "Она была благодарна родителям за поддержку."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "thankful",
+            "cefr": "B1",
+            "note": "уровень примерно тот же, но слово прозрачнее: thank + ful; часто о радости, что всё обошлось",
+            "example": {
+              "text": "I'm really thankful for your help.",
+              "translation": "Я очень благодарен за твою помощь."
+            }
+          },
+          {
+            "word": "thank you",
+            "cefr": "A1",
+            "note": "самый простой способ поблагодарить напрямую",
+            "example": {
+              "text": "Thank you so much for your help.",
+              "translation": "Большое спасибо за твою помощь."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "прилагательное",
+        "cefr": "B2",
+        "translation": "был бы признателен (вежливая просьба)",
+        "explanation": "В конструкции I would be grateful if you could... — очень вежливая просьба в официальных письмах.",
+        "style": "формальное",
+        "examples": [
+          {
+            "text": "I would be grateful if you could reply by Friday.",
+            "translation": "Буду признателен, если вы ответите до пятницы."
+          },
+          {
+            "text": "We would be grateful for any feedback.",
+            "translation": "Мы будем признательны за любые отзывы."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "Could you..., please?",
+            "cefr": "A2",
+            "note": "вежливо, но менее официально",
+            "example": {
+              "text": "Could you reply by Friday, please?",
+              "translation": "Не могли бы вы ответить до пятницы?"
+            }
+          }
+        ]
+      }
+    ],
+    "grammar": [
+      "grateful to somebody — благодарен кому-то: grateful to my team",
+      "grateful for something — благодарен за что-то: grateful for the chance",
+      "grateful to somebody for something — оба предлога вместе: I'm grateful to you for your advice",
+      "grateful (that) + предложение: I'm grateful that you came",
+      "grateful to do something: I'm grateful to be here",
+      "В вежливой просьбе после if обычно идёт could или would: I'd be grateful if you could help",
+      "Родственные слова: gratefully (наречие), gratitude (существительное), ungrateful (неблагодарный)"
+    ],
+    "collocations": [
+      {
+        "text": "be grateful for",
+        "translation": "быть благодарным за что-то"
+      },
+      {
+        "text": "deeply grateful",
+        "translation": "глубоко благодарен",
+        "note": "более формально"
+      },
+      {
+        "text": "extremely grateful",
+        "translation": "чрезвычайно благодарен"
+      },
+      {
+        "text": "eternally grateful",
+        "translation": "вечно благодарен",
+        "note": "эмоционально, иногда в шутку"
+      },
+      {
+        "text": "I'd be grateful if you could...",
+        "translation": "буду признателен, если вы...",
+        "note": "деловые письма"
+      },
+      {
+        "text": "grateful thanks",
+        "translation": "искренняя благодарность",
+        "note": "формально"
+      }
+    ],
+    "etymology": {
+      "source_language": "латынь",
+      "source_word": "gratus",
+      "literal": "приятный; благодарный",
+      "century": "примерно 16 век",
+      "explanation": "Образовано от устаревшего английского прилагательного grate («приятный, благодарный»), восходящего к латинскому gratus, и суффикса -ful. От того же латинского корня — gratitude и congratulate."
+    },
+    "mnemonics": [
+      "grateful ← thankful: та же модель «чувство + -ful», то есть «полный благодарности»; thank you → thankful → grateful",
+      "Созвучие «грей» + «тёфл»: замёрзшему гостю дали тёплые туфли — «грей туфлями ноги!», и он безмерно благодарен",
+      "Чтобы не писать greatful, вспомни gratitude и «грация»: везде gra-, а не grea-"
+    ]
+  }
+}
