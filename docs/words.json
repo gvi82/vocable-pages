@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T22:17:28Z",
+ "generated": "2026-12-28T19:54:15Z",
  "languages": [
   {
    "code": "en",
@@ -43,6 +43,17 @@
    "cefr": "B2",
    "created": "2026-12-11T21:17:43Z",
    "updated": "2026-12-11T21:17:43Z",
+   "image": false,
+   "ru": []
+  },
+  {
+   "lang": "en",
+   "slug": "amendment",
+   "word": "amendment",
+   "translation": "поправка; изменение",
+   "cefr": "C1",
+   "created": "2026-12-28T19:54:15Z",
+   "updated": "2026-12-28T19:54:15Z",
    "image": false,
    "ru": []
   },

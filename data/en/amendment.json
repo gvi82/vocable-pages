@@ -1,0 +1,169 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "amendment",
+  "key": "amendment",
+  "created": "2026-12-28T21:54:15.281485+02:00",
+  "updated": "2026-12-28T21:54:15.281485+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 5248,
+    "output": 1525,
+    "cost_usd": 0.072492
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 5248,
+    "output": 1525,
+    "cost_usd": 0.072492
+  },
+  "entry": {
+    "word": "amendment",
+    "lang": "en",
+    "translation": "поправка; изменение",
+    "parts_of_speech": [
+      "существительное"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/əˈmendmənt/"
+      },
+      {
+        "variant": "US",
+        "ipa": "/əˈmendmənt/"
+      }
+    ],
+    "cefr": "C1",
+    "frequency": {
+      "label": "medium",
+      "rank_approx": 4000,
+      "domains": [
+        "право",
+        "политика",
+        "новости",
+        "договоры и документы"
+      ],
+      "note": "В американских текстах встречается чаще из-за поправок к Конституции США."
+    },
+    "meanings": [
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C1",
+        "translation": "поправка (к закону, конституции)",
+        "explanation": "Официальное изменение или дополнение к закону или законопроекту, которое обычно принимают голосованием. С большой буквы — о конкретной поправке к Конституции США.",
+        "style": "формальное",
+        "examples": [
+          {
+            "text": "Parliament voted for the amendment.",
+            "translation": "Парламент проголосовал за поправку."
+          },
+          {
+            "text": "The First Amendment protects free speech.",
+            "translation": "Первая поправка защищает свободу слова."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "change",
+            "cefr": "A1",
+            "note": "общее слово, без юридического оттенка",
+            "example": {
+              "text": "Parliament voted for the change to the law.",
+              "translation": "Парламент проголосовал за изменение закона."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C1",
+        "translation": "исправление, изменение (в тексте, договоре, плане)",
+        "explanation": "Небольшая правка в документе, чтобы уточнить или улучшить его. Так говорят о договорах, отчётах, планах.",
+        "style": "формальное",
+        "examples": [
+          {
+            "text": "We made a few amendments to the contract.",
+            "translation": "Мы внесли несколько изменений в договор."
+          },
+          {
+            "text": "Please send me your amendments by Friday.",
+            "translation": "Пожалуйста, пришлите мне ваши правки до пятницы."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "change",
+            "cefr": "A1",
+            "note": "самый простой и универсальный вариант",
+            "example": {
+              "text": "We made a few changes to the contract.",
+              "translation": "Мы внесли несколько изменений в договор."
+            }
+          },
+          {
+            "word": "correction",
+            "cefr": "B1",
+            "note": "когда исправляют именно ошибку",
+            "example": {
+              "text": "Please send me your corrections by Friday.",
+              "translation": "Пожалуйста, пришлите мне ваши исправления до пятницы."
+            }
+          }
+        ]
+      }
+    ],
+    "grammar": [
+      "Предлог to: an amendment to the law, an amendment to the contract (поправка к чему-либо).",
+      "Обычно исчисляемое: an amendment, two amendments. Неисчисляемое, когда речь о самом процессе: without amendment (без изменений), open to amendment (может быть изменён).",
+      "Глагол — amend (вносить поправки): amend the law. Программисту он знаком по команде git commit --amend, которая изменяет последний коммит.",
+      "Номера поправок к Конституции США пишутся с большой буквы и с артиклем the: the Second Amendment."
+    ],
+    "collocations": [
+      {
+        "text": "make an amendment to something",
+        "translation": "внести поправку во что-либо"
+      },
+      {
+        "text": "propose an amendment",
+        "translation": "предложить поправку"
+      },
+      {
+        "text": "pass an amendment",
+        "translation": "принять поправку",
+        "note": "о парламенте, конгрессе"
+      },
+      {
+        "text": "reject an amendment",
+        "translation": "отклонить поправку"
+      },
+      {
+        "text": "constitutional amendment",
+        "translation": "поправка к конституции"
+      },
+      {
+        "text": "the First Amendment",
+        "translation": "Первая поправка",
+        "note": "к Конституции США: свобода слова, религии, прессы и собраний"
+      },
+      {
+        "text": "without amendment",
+        "translation": "без изменений, без поправок",
+        "note": "формальное"
+      }
+    ],
+    "etymology": {
+      "source_language": "старофранцузский",
+      "source_word": "amendement",
+      "literal": "исправление, улучшение",
+      "century": "примерно 13 век",
+      "explanation": "Восходит к латинскому emendare — «исправлять, избавлять от ошибок»: ex- («из») + menda («ошибка, изъян»). То есть буквально «убрать ошибку из текста». Глагол mend («чинить») — сокращённая форма amend."
+    },
+    "mnemonics": [
+      "amendment ← mend (B1): чинить → «починка» закона или текста, то есть поправка.",
+      "git commit --amend: поправляешь последний коммит → amendment — такая же правка, только в законе или договоре.",
+      "Созвучие «а Менд — мент»: мент Менд стоит над законом с красной ручкой и вписывает в него поправку."
+    ]
+  }
+}
