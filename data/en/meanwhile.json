@@ -1,0 +1,187 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "meanwhile",
+  "key": "meanwhile",
+  "created": "2026-12-28T22:05:20.19551+02:00",
+  "updated": "2026-12-28T22:05:20.19551+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 1917,
+    "cache_read": 3333,
+    "output": 2197,
+    "cost_usd": 0.059950600000000014
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 1917,
+    "cache_read": 3333,
+    "output": 2197,
+    "cost_usd": 0.059950600000000014
+  },
+  "entry": {
+    "word": "meanwhile",
+    "lang": "en",
+    "translation": "тем временем; между тем; а вот",
+    "parts_of_speech": [
+      "наречие",
+      "существительное"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/ˈmiːnwaɪl/"
+      },
+      {
+        "variant": "US",
+        "ipa": "/ˈmiːnwaɪl/",
+        "note": "часть говорящих произносит /ˈmiːnhwaɪl/"
+      }
+    ],
+    "cefr": "B1",
+    "frequency": {
+      "label": "high",
+      "rank_approx": 2000,
+      "domains": [
+        "новости",
+        "рассказы",
+        "статьи",
+        "разговор"
+      ],
+      "note": "особенно часто встречается в начале предложения"
+    },
+    "meanings": [
+      {
+        "part_of_speech": "наречие",
+        "cefr": "B1",
+        "translation": "тем временем, в это же время",
+        "explanation": "Когда 2 действия идут одновременно, часто в разных местах или у разных людей.",
+        "examples": [
+          {
+            "text": "I cooked dinner. Meanwhile, Tom set the table.",
+            "translation": "Я готовил ужин. Тем временем Том накрывал на стол."
+          },
+          {
+            "text": "The tests are running. Meanwhile, I'll update the docs.",
+            "translation": "Тесты выполняются. Тем временем я обновлю документацию."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "at the same time",
+            "cefr": "A2",
+            "note": "прямо подчёркивает одновременность",
+            "example": {
+              "text": "I cooked dinner. At the same time, Tom set the table.",
+              "translation": "Я готовил ужин. В это же время Том накрывал на стол."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "наречие",
+        "cefr": "B1",
+        "translation": "пока, до тех пор",
+        "explanation": "О промежутке до какого-то будущего события: что делать, пока ждём.",
+        "examples": [
+          {
+            "text": "The doctor will come soon. Meanwhile, try to rest.",
+            "translation": "Врач скоро придёт. А пока постарайтесь отдохнуть."
+          },
+          {
+            "text": "My new laptop arrives Friday. Meanwhile, I'm using an old one.",
+            "translation": "Мой новый ноутбук привезут в пятницу. Пока я пользуюсь старым."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "for now",
+            "cefr": "A2",
+            "note": "«пока что», подчёркивает временность",
+            "example": {
+              "text": "My new laptop arrives Friday. For now, I'm using an old one.",
+              "translation": "Мой новый ноутбук привезут в пятницу. Пока что я пользуюсь старым."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "наречие",
+        "cefr": "B2",
+        "translation": "между тем, а вот, в то же время",
+        "explanation": "Для сравнения или контраста 2 фактов, людей или ситуаций. Часто в новостях и статьях.",
+        "examples": [
+          {
+            "text": "Rents are rising. Meanwhile, wages stay the same.",
+            "translation": "Аренда дорожает. Между тем зарплаты остаются прежними."
+          },
+          {
+            "text": "Anna loves big cities. Her brother, meanwhile, prefers villages.",
+            "translation": "Анна любит большие города. А вот её брат предпочитает деревни."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "but",
+            "cefr": "A1",
+            "note": "прямое противопоставление, соединяет части одного предложения",
+            "example": {
+              "text": "Rents are rising, but wages stay the same.",
+              "translation": "Аренда дорожает, но зарплаты остаются прежними."
+            }
+          }
+        ]
+      }
+    ],
+    "other_meanings": [
+      {
+        "part_of_speech": "существительное",
+        "cefr": "B2",
+        "translation": "промежуток времени, это время",
+        "note": "почти только в выражениях in the meanwhile и for the meanwhile"
+      }
+    ],
+    "grammar": [
+      "В начале предложения после meanwhile обычно ставится запятая: Meanwhile, the server restarted.",
+      "В середине предложения в значении контраста выделяется запятыми с 2 сторон: Her brother, meanwhile, prefers villages.",
+      "Это наречие, а не союз: 2 предложения разделяют точкой или точкой с запятой, а не просто запятой.",
+      "Не путай с while: while соединяет 2 части одного предложения (While I cooked, Tom set the table), а meanwhile начинает новую мысль.",
+      "Пишется слитно, в 1 слово."
+    ],
+    "collocations": [
+      {
+        "text": "in the meantime",
+        "translation": "тем временем, а пока",
+        "note": "близкий синоним, особенно в значении «пока ждём»"
+      },
+      {
+        "text": "in the meanwhile",
+        "translation": "тем временем",
+        "note": "встречается реже, чем in the meantime"
+      },
+      {
+        "text": "meanwhile, back at the ranch",
+        "translation": "а тем временем дома",
+        "note": "шутливый переход к другой сюжетной линии, штамп из вестернов"
+      },
+      {
+        "text": "meanwhile, in another part of town",
+        "translation": "тем временем в другой части города",
+        "note": "типичный переход между сценами в рассказах"
+      }
+    ],
+    "etymology": {
+      "source_language": "среднеанглийский",
+      "source_word": "mean + while",
+      "literal": "промежуточное время",
+      "century": "примерно 14–15 век",
+      "explanation": "Mean здесь не «означать», а старое прилагательное «средний, промежуточный», пришедшее через французский из латинского medianus. While — исконное слово «промежуток времени». Сначала было выражение in the mean while, потом оно слилось в 1 слово."
+    },
+    "mnemonics": [
+      "meanwhile ← while (A2): «пока, в то время как» → «тем временем». Внутри слова уже спрятано время.",
+      "Созвучие «мин. вайл» → «МИНуты ВАЙЛдберриз»: ты минутами стоишь в очереди в пункте выдачи, а тем временем дома выкипает суп.",
+      "Как асинхронный код: запрос отправлен и ждёт ответа, meanwhile программа выполняет другие задачи."
+    ]
+  }
+}
