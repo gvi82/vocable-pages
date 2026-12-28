@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T19:54:15Z",
+ "generated": "2026-12-28T20:01:18Z",
  "languages": [
   {
    "code": "en",
@@ -556,6 +556,17 @@
    "cefr": "C1",
    "created": "2026-12-27T22:17:28Z",
    "updated": "2026-12-27T22:17:28Z",
+   "image": false,
+   "ru": []
+  },
+  {
+   "lang": "en",
+   "slug": "possess",
+   "word": "possess",
+   "translation": "обладать; владеть; овладевать (о чувстве, духе)",
+   "cefr": "B2",
+   "created": "2026-12-28T20:01:18Z",
+   "updated": "2026-12-28T20:01:18Z",
    "image": false,
    "ru": []
   },

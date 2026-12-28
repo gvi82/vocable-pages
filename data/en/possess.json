@@ -1,0 +1,232 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "possess",
+  "key": "possess",
+  "created": "2026-12-28T22:01:18.002318+02:00",
+  "updated": "2026-12-28T22:01:18.002318+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 1914,
+    "cache_read": 3333,
+    "output": 2398,
+    "cost_usd": 0.0639466
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 1914,
+    "cache_read": 3333,
+    "output": 2398,
+    "cost_usd": 0.0639466
+  },
+  "entry": {
+    "word": "possess",
+    "lang": "en",
+    "translation": "обладать; владеть; овладевать (о чувстве, духе)",
+    "parts_of_speech": [
+      "глагол"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/pəˈzes/",
+        "note": "первая ss читается как /z/, вторая — как /s/"
+      },
+      {
+        "variant": "US",
+        "ipa": "/pəˈzes/",
+        "note": "ударение на 2-й слог"
+      }
+    ],
+    "cefr": "B2",
+    "frequency": {
+      "label": "medium",
+      "rank_approx": 3500,
+      "domains": [
+        "книги",
+        "новости",
+        "юридические тексты",
+        "научные тексты"
+      ],
+      "note": "в разговоре вместо него почти всегда говорят have или own"
+    },
+    "forms": {
+      "title": "Формы глагола",
+      "items": [
+        {
+          "label": "Infinitive",
+          "value": "possess"
+        },
+        {
+          "label": "Past Simple",
+          "value": "possessed"
+        },
+        {
+          "label": "Past Participle",
+          "value": "possessed"
+        },
+        {
+          "label": "-ing форма",
+          "value": "possessing"
+        },
+        {
+          "label": "3-е лицо ед. числа",
+          "value": "possesses"
+        }
+      ],
+      "type": "правильный",
+      "notes": [
+        "В слове 2 пары ss: po-ss-e-ss. Частая ошибка — posess или posses.",
+        "В 3-м лице добавляется -es: possesses /pəˈzesɪz/."
+      ]
+    },
+    "meanings": [
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B2",
+        "translation": "обладать (качеством, способностью)",
+        "explanation": "Когда у человека или предмета есть какое-то качество, навык или свойство.",
+        "style": "формальное",
+        "examples": [
+          {
+            "text": "She possesses a great sense of humour.",
+            "translation": "Она обладает отличным чувством юмора."
+          },
+          {
+            "text": "He possesses all the skills for this job.",
+            "translation": "Он обладает всеми навыками для этой работы."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "have",
+            "cefr": "A1",
+            "note": "нейтральное, подходит почти всегда",
+            "example": {
+              "text": "She has a great sense of humour.",
+              "translation": "У неё отличное чувство юмора."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B2",
+        "translation": "владеть, иметь (вещь, имущество)",
+        "explanation": "О собственности или о том, что находится у человека при себе. Часто встречается в законах и новостях: оружие, наркотики, документы.",
+        "style": "формальное",
+        "examples": [
+          {
+            "text": "They lost everything they possessed in the fire.",
+            "translation": "В пожаре они потеряли всё, что имели."
+          },
+          {
+            "text": "It is illegal to possess a gun here.",
+            "translation": "Здесь незаконно иметь оружие."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "own",
+            "cefr": "B1",
+            "note": "именно быть собственником",
+            "example": {
+              "text": "They lost everything they owned in the fire.",
+              "translation": "В пожаре они потеряли всё, чем владели."
+            }
+          },
+          {
+            "word": "have",
+            "cefr": "A1",
+            "note": "самое общее слово",
+            "example": {
+              "text": "It is illegal to have a gun here.",
+              "translation": "Здесь незаконно иметь оружие."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C2",
+        "translation": "овладевать, завладевать (о чувстве, духе)",
+        "explanation": "Когда сильное чувство или злой дух управляет человеком. О духах обычно в пассиве: be possessed by.",
+        "style": "книжное",
+        "examples": [
+          {
+            "text": "A terrible fear possessed him.",
+            "translation": "Им овладел ужасный страх."
+          },
+          {
+            "text": "They believed the girl was possessed by a demon.",
+            "translation": "Они верили, что девочка одержима демоном."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "take control of",
+            "cefr": "B1",
+            "note": "менее книжно",
+            "example": {
+              "text": "A terrible fear took control of him.",
+              "translation": "Ужасный страх взял над ним верх."
+            }
+          }
+        ]
+      }
+    ],
+    "grammar": [
+      "Переходный глагол, дополнение идёт сразу, без предлога: possess a skill (не possess of a skill).",
+      "В значении «обладать, иметь» это глагол состояния: в Continuous обычно не ставится. Говорят I possess, а не I am possessing.",
+      "Одержимость передаёт пассив с by: be possessed by a demon, be possessed by jealousy.",
+      "Книжный оборот be possessed of something значит «обладать чем-то»: She was possessed of great courage.",
+      "Существительное — possession: in possession of something (владея чем-то); possessions во мн. числе — «вещи, имущество»."
+    ],
+    "collocations": [
+      {
+        "text": "possess a skill / an ability",
+        "translation": "обладать навыком / способностью"
+      },
+      {
+        "text": "possess qualities",
+        "translation": "обладать качествами"
+      },
+      {
+        "text": "possess knowledge",
+        "translation": "обладать знаниями"
+      },
+      {
+        "text": "possess nuclear weapons",
+        "translation": "обладать ядерным оружием",
+        "note": "часто в новостях"
+      },
+      {
+        "text": "be possessed by something",
+        "translation": "быть одержимым чем-то"
+      },
+      {
+        "text": "like a man possessed",
+        "translation": "как одержимый",
+        "note": "делать что-то с бешеной энергией; о женщине — like a woman possessed"
+      },
+      {
+        "text": "What possessed you to do that?",
+        "translation": "Что на тебя нашло? Зачем ты это сделал?",
+        "note": "удивление или возмущение глупым поступком"
+      }
+    ],
+    "etymology": {
+      "source_language": "латынь (через старофранцузский)",
+      "source_word": "possidere (причастие possessus)",
+      "literal": "вероятно, «сидеть хозяином»",
+      "century": "примерно 14–15 век",
+      "explanation": "Латинское слово обычно объясняют как соединение корня potis («способный, имеющий власть») и sedere («сидеть»): кто сидит на земле как хозяин, тот ею и владеет. В английский пришло через старофранцузский possesser."
+    },
+    "mnemonics": [
+      "Созвучие «позе́с» ← «поза» + «sess» (сидеть, как в session): хозяин уселся в важной позе на сундук с золотом — он им обладает.",
+      "«Пазе́с» ≈ «пó-за-лез»: бес залез в человека и завладел им — he is possessed.",
+      "Для написания: в possess целых 4 буквы s — слово само жадно обладает буквами, по 2 в каждой паре."
+    ]
+  }
+}
