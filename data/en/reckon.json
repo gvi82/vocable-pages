@@ -1,0 +1,218 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "reckon",
+  "key": "reckon",
+  "created": "2026-12-31T20:15:20.290309+02:00",
+  "updated": "2026-12-31T20:15:20.290309+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 5249,
+    "output": 1921,
+    "cost_usd": 0.08041999999999999
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 5249,
+    "output": 1921,
+    "cost_usd": 0.08041999999999999
+  },
+  "entry": {
+    "word": "reckon",
+    "lang": "en",
+    "translation": "думать, полагать; считать, оценивать; рассчитывать",
+    "parts_of_speech": [
+      "глагол"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/ˈrekən/"
+      },
+      {
+        "variant": "US",
+        "ipa": "/ˈrekən/"
+      }
+    ],
+    "cefr": "B1",
+    "frequency": {
+      "label": "medium",
+      "rank_approx": 4000,
+      "domains": [
+        "разговор",
+        "британские и австралийские СМИ",
+        "художественная литература"
+      ],
+      "note": "В британской и австралийской речи встречается намного чаще, чем в американской; в США звучит по-южному или по-деревенски."
+    },
+    "forms": {
+      "title": "Формы глагола",
+      "items": [
+        {
+          "label": "Infinitive",
+          "value": "reckon"
+        },
+        {
+          "label": "Past Simple",
+          "value": "reckoned"
+        },
+        {
+          "label": "Past Participle",
+          "value": "reckoned"
+        },
+        {
+          "label": "-ing форма",
+          "value": "reckoning"
+        }
+      ],
+      "type": "правильный",
+      "notes": [
+        "Конечная n не удваивается, потому что ударение падает на 1-й слог: reckoned, reckoning."
+      ]
+    },
+    "meanings": [
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B1",
+        "translation": "думать, полагать",
+        "explanation": "Так высказывают своё мнение или догадку в неформальной беседе, особенно в Британии и Австралии.",
+        "style": "разговорное",
+        "examples": [
+          {
+            "text": "I reckon it's going to rain.",
+            "translation": "Думаю, будет дождь."
+          },
+          {
+            "text": "What do you reckon?",
+            "translation": "Что скажешь? Как думаешь?"
+          }
+        ],
+        "simpler": [
+          {
+            "word": "think",
+            "cefr": "A1",
+            "note": "нейтральное, подходит в любой ситуации",
+            "example": {
+              "text": "I think it's going to rain.",
+              "translation": "Думаю, будет дождь."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "B2",
+        "translation": "оценивать, примерно подсчитывать",
+        "explanation": "Когда называют приблизительное число, сумму или срок. Часто в пассиве: is reckoned to be.",
+        "examples": [
+          {
+            "text": "They reckon the repairs will cost about £500.",
+            "translation": "По их оценке, ремонт обойдётся примерно в 500 фунтов."
+          },
+          {
+            "text": "The house is reckoned to be 200 years old.",
+            "translation": "Считается, что этому дому около 200 лет."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "guess",
+            "cefr": "A2",
+            "note": "менее точно, скорее догадка",
+            "example": {
+              "text": "They guess the repairs will cost about £500.",
+              "translation": "Они прикидывают, что ремонт обойдётся примерно в 500 фунтов."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "считать кем-то или чем-то, относить к числу",
+        "explanation": "Когда говорят об общепринятой оценке человека или вещи. Обычно в пассиве.",
+        "examples": [
+          {
+            "text": "She is reckoned to be the best player here.",
+            "translation": "Она считается здесь лучшим игроком."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "people think",
+            "cefr": "A1",
+            "note": "вместо пассива — простая активная фраза",
+            "example": {
+              "text": "People think she is the best player here.",
+              "translation": "Люди считают, что она здесь лучший игрок."
+            }
+          }
+        ]
+      }
+    ],
+    "other_meanings": [
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "рассчитывать (сделать что-то)",
+        "note": "reckon to do something; в основном британское, разговорное"
+      },
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C2",
+        "translation": "вычислять, исчислять",
+        "note": "книжное: о датах, времени, суммах"
+      }
+    ],
+    "grammar": [
+      "После reckon обычно идёт придаточное, that часто опускают: I reckon (that) he's right.",
+      "В значении «думать» обычно не используется в Continuous: I reckon, а не I'm reckoning.",
+      "Отрицание чаще ставят в главную часть: I don't reckon he'll come.",
+      "Пассивная конструкция: be reckoned to be / to do something.",
+      "Предлоги меняют смысл: reckon on — рассчитывать на, reckon with — считаться с, принимать в расчёт."
+    ],
+    "collocations": [
+      {
+        "text": "What do you reckon?",
+        "translation": "Как думаешь?",
+        "note": "разговорное"
+      },
+      {
+        "text": "I reckon so",
+        "translation": "Думаю, да",
+        "note": "разговорный краткий ответ"
+      },
+      {
+        "text": "reckon on something",
+        "translation": "рассчитывать на что-то",
+        "note": "We didn't reckon on the traffic. — Мы не учли пробки."
+      },
+      {
+        "text": "reckon with somebody/something",
+        "translation": "считаться с кем-то или чем-то; принимать в расчёт"
+      },
+      {
+        "text": "a force to be reckoned with",
+        "translation": "сила, с которой приходится считаться"
+      },
+      {
+        "text": "reckon without something",
+        "translation": "не учесть чего-то",
+        "note": "в основном британское"
+      }
+    ],
+    "etymology": {
+      "source_language": "древнеанглийский",
+      "source_word": "gerecenian",
+      "literal": "объяснять, излагать",
+      "century": "до 12 века",
+      "explanation": "Исконно германское слово, родственное немецкому rechnen («считать, вычислять»). Смысл развивался так: излагать → перечислять, считать → полагать. В русском похоже: «считать» — это и числа, и мнение."
+    },
+    "mnemonics": [
+      "Русское «считать» работает так же, как reckon: и «считать деньги», и «я считаю, что...».",
+      "Созвучие «рек он»: «рек» — старинное «сказал». Бородатый мудрец важно рек: «Я полагаю, будет дождь!»",
+      "Созвучие «рэкет»: рэкетир с калькулятором прикидывает: «I reckon, с тебя 500 фунтов»."
+    ]
+  }
+}
