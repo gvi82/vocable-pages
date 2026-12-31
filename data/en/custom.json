@@ -1,0 +1,211 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "custom",
+  "key": "custom",
+  "created": "2026-12-31T10:14:42.833635+02:00",
+  "updated": "2026-12-31T10:14:42.833635+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 5248,
+    "output": 1950,
+    "cost_usd": 0.08099200000000001
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 5248,
+    "output": 1950,
+    "cost_usd": 0.08099200000000001
+  },
+  "entry": {
+    "word": "custom",
+    "lang": "en",
+    "translation": "обычай; пользовательский, сделанный на заказ",
+    "parts_of_speech": [
+      "существительное",
+      "прилагательное"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/ˈkʌstəm/",
+        "note": "одинаково для существительного и прилагательного"
+      },
+      {
+        "variant": "US",
+        "ipa": "/ˈkʌstəm/",
+        "note": "одинаково для существительного и прилагательного"
+      }
+    ],
+    "cefr": "B1",
+    "frequency": {
+      "label": "high",
+      "rank_approx": 3000,
+      "domains": [
+        "IT",
+        "культура и традиции",
+        "торговля",
+        "путешествия"
+      ],
+      "note": "в IT-текстах встречается заметно чаще, чем в обычной речи"
+    },
+    "forms": {
+      "title": "Формы существительного",
+      "items": [
+        {
+          "label": "Единственное число",
+          "value": "custom"
+        },
+        {
+          "label": "Множественное число",
+          "value": "customs"
+        }
+      ],
+      "notes": [
+        "customs — это и «обычаи», и отдельное слово «таможня»: смысл понятен по контексту"
+      ]
+    },
+    "meanings": [
+      {
+        "part_of_speech": "существительное",
+        "cefr": "B1",
+        "translation": "обычай, традиция",
+        "explanation": "То, что принято делать в какой-то стране, общине или семье.",
+        "examples": [
+          {
+            "text": "It is a local custom to bring a small gift.",
+            "translation": "Здесь принято приносить небольшой подарок."
+          },
+          {
+            "text": "Every country has its own customs.",
+            "translation": "В каждой стране свои обычаи."
+          }
+        ]
+      },
+      {
+        "part_of_speech": "прилагательное",
+        "cefr": "B2",
+        "translation": "пользовательский, нестандартный, собственный (в IT)",
+        "explanation": "Так говорят о том, что написано или настроено под себя, а не взято по умолчанию: custom hook, custom exception, custom domain. Противоположность — default или built-in.",
+        "examples": [
+          {
+            "text": "We wrote a custom exception for this error.",
+            "translation": "Мы написали собственное исключение для этой ошибки."
+          },
+          {
+            "text": "You can add custom fields to the form.",
+            "translation": "В форму можно добавить пользовательские поля."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "our own",
+            "cefr": "A2",
+            "note": "подчёркивает, что вещь сделали мы сами; own ставится после my, our, your и т. п.",
+            "example": {
+              "text": "We wrote our own exception for this error.",
+              "translation": "Мы написали своё исключение для этой ошибки."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "прилагательное",
+        "cefr": "B2",
+        "translation": "сделанный на заказ, индивидуальный",
+        "explanation": "О вещах, которые изготовили специально для конкретного человека: мебель, одежда, велосипед. Стоит только перед существительным.",
+        "examples": [
+          {
+            "text": "He rides a custom bike.",
+            "translation": "Он ездит на велосипеде, сделанном на заказ."
+          },
+          {
+            "text": "They make custom furniture for small flats.",
+            "translation": "Они делают мебель на заказ для маленьких квартир."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "special",
+            "cefr": "A2",
+            "note": "более общее слово: «особый», не обязательно на заказ",
+            "example": {
+              "text": "They make special furniture for small flats.",
+              "translation": "Они делают особую мебель для маленьких квартир."
+            }
+          }
+        ]
+      }
+    ],
+    "other_meanings": [
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C1",
+        "translation": "привычка, обыкновение",
+        "note": "о действиях одного человека; формальное, книжное"
+      },
+      {
+        "part_of_speech": "существительное",
+        "cefr": "C1",
+        "translation": "клиентура, покупки у одного продавца",
+        "note": "торговля, в основном британское, формальное; неисчисляемое"
+      }
+    ],
+    "grammar": [
+      "В значении «обычай» исчисляемое: a custom, many customs.",
+      "В значении «клиентура» неисчисляемое: We value your custom.",
+      "Прилагательное custom ставится только перед существительным: a custom theme. После be говорят custom-made или customized: The theme is customized.",
+      "Конструкция: it is the custom (for somebody) to do something — «принято, чтобы кто-то что-то делал».",
+      "Customs в значении «таможня» употребляется только с -s: go through customs.",
+      "Глагол от этого слова — customize (брит. также customise): «настраивать под себя»."
+    ],
+    "collocations": [
+      {
+        "text": "local custom",
+        "translation": "местный обычай"
+      },
+      {
+        "text": "an ancient custom",
+        "translation": "древний обычай"
+      },
+      {
+        "text": "custom settings",
+        "translation": "пользовательские настройки"
+      },
+      {
+        "text": "custom build",
+        "translation": "нестандартная сборка",
+        "note": "о программе или компьютере"
+      },
+      {
+        "text": "custom-made",
+        "translation": "сделанный на заказ"
+      },
+      {
+        "text": "go through customs",
+        "translation": "проходить таможню",
+        "note": "здесь customs — «таможня»"
+      }
+    ],
+    "false_friends": [
+      {
+        "word": "custom",
+        "looks_like": "костюм",
+        "explanation": "Custom — «обычай» или «сделанный на заказ». Костюм — это suit (деловой) или costume (маскарадный, театральный)."
+      }
+    ],
+    "etymology": {
+      "source_language": "латынь, через старофранцузский",
+      "source_word": "consuetudo → custume",
+      "literal": "привычка, обыкновение",
+      "century": "примерно 12–13 век",
+      "explanation": "Сначала слово значило «привычка, обычай». Отсюда customer — тот, кто привычно ходит к одному продавцу. Значение «на заказ» появилось позже. Слово costume — родственник: оно пришло от того же латинского слова через итальянский и французский."
+    },
+    "mnemonics": [
+      "custom ← customer (A2): покупатель → сделано под покупателя, на заказ.",
+      "Созвучие с «кастомный»: кастомная тема, кастомный хук — это и есть custom, «сделанный под себя».",
+      "Созвучие «кастом» — «каста»: у каждой касты свои обычаи. Представьте касту программистов, у которой обычай — кланяться серверу перед релизом."
+    ]
+  }
+}

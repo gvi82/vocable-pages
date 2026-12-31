@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T20:54:14Z",
+ "generated": "2026-12-31T08:14:43Z",
  "languages": [
   {
    "code": "en",
@@ -199,6 +199,17 @@
    "cefr": "B2",
    "created": "2026-11-28T21:29:08Z",
    "updated": "2026-11-28T21:29:08Z",
+   "image": false,
+   "ru": []
+  },
+  {
+   "lang": "en",
+   "slug": "custom",
+   "word": "custom",
+   "translation": "обычай; пользовательский, сделанный на заказ",
+   "cefr": "B1",
+   "created": "2026-12-31T08:14:42Z",
+   "updated": "2026-12-31T08:14:42Z",
    "image": false,
    "ru": []
   },
