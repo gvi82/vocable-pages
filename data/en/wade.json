@@ -1,0 +1,209 @@
+{
+  "schema_version": 2,
+  "lang": "en",
+  "slug": "wade",
+  "key": "wade",
+  "created": "2027-01-02T14:10:16.796567+02:00",
+  "updated": "2027-01-02T14:10:16.796567+02:00",
+  "model": "claude/opus",
+  "usage": {
+    "input": 2,
+    "cache_write": 1915,
+    "cache_read": 3333,
+    "output": 1880,
+    "cost_usd": 0.053594600000000006
+  },
+  "usage_total": {
+    "input": 2,
+    "cache_write": 1915,
+    "cache_read": 3333,
+    "output": 1880,
+    "cost_usd": 0.053594600000000006
+  },
+  "entry": {
+    "word": "wade",
+    "lang": "en",
+    "translation": "идти вброд; брести по воде; продираться (через текст)",
+    "parts_of_speech": [
+      "глагол"
+    ],
+    "pronunciation": [
+      {
+        "variant": "UK",
+        "ipa": "/weɪd/"
+      },
+      {
+        "variant": "US",
+        "ipa": "/weɪd/"
+      }
+    ],
+    "cefr": "C1",
+    "frequency": {
+      "label": "low",
+      "rank_approx": 10000,
+      "domains": [
+        "художественная литература",
+        "рассказы о природе и рыбалке",
+        "новости",
+        "разговор (wade through)"
+      ],
+      "note": "Место в списке приблизительное. Как имя Wade встречается отдельно от глагола."
+    },
+    "forms": {
+      "title": "Формы глагола",
+      "items": [
+        {
+          "label": "Infinitive",
+          "value": "wade"
+        },
+        {
+          "label": "Past Simple",
+          "value": "waded"
+        },
+        {
+          "label": "Past Participle",
+          "value": "waded"
+        },
+        {
+          "label": "-ing форма",
+          "value": "wading"
+        }
+      ],
+      "type": "правильный",
+      "notes": [
+        "Перед -ing конечная e выпадает: wade → wading.",
+        "Окончание -ed читается как отдельный слог: waded /ˈweɪdɪd/."
+      ]
+    },
+    "meanings": [
+      {
+        "part_of_speech": "глагол",
+        "cefr": "C1",
+        "translation": "идти вброд, брести по воде или грязи",
+        "explanation": "Идти пешком, с усилием, когда ноги в воде, грязи или другой густой массе. Человек именно идёт по дну, а не плывёт.",
+        "examples": [
+          {
+            "text": "We waded across the river.",
+            "translation": "Мы перешли реку вброд."
+          },
+          {
+            "text": "She waded into the sea up to her knees.",
+            "translation": "Она зашла в море по колено."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "walk",
+            "cefr": "A1",
+            "note": "нейтральное слово, не передаёт усилия; воду нужно назвать отдельно",
+            "example": {
+              "text": "We walked through the water to the other side.",
+              "translation": "Мы прошли по воде на другую сторону."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "фразовый глагол (wade through)",
+        "cefr": "C1",
+        "translation": "продираться через (текст, документы), с трудом осиливать",
+        "explanation": "Долго и со скукой читать или разбирать большой объём материала: логи, документацию, почту. Образ тот же: будто бредёшь по вязкой грязи.",
+        "examples": [
+          {
+            "text": "I waded through hundreds of emails this morning.",
+            "translation": "Сегодня утром я продирался через сотни писем."
+          },
+          {
+            "text": "He waded through the logs to find the bug.",
+            "translation": "Он перелопатил логи, чтобы найти баг."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "read through",
+            "cefr": "B1",
+            "note": "просто «прочитать целиком», без оттенка скуки и усилия",
+            "example": {
+              "text": "I read through hundreds of emails this morning.",
+              "translation": "Сегодня утром я прочитал сотни писем."
+            }
+          }
+        ]
+      },
+      {
+        "part_of_speech": "фразовый глагол (wade in / wade into)",
+        "cefr": "C2",
+        "translation": "резко вмешаться, ввязаться (в спор, драку)",
+        "explanation": "Решительно и часто не подумав влезть в чужой спор, драку или обсуждение. Обычно звучит с лёгким неодобрением.",
+        "style": "разговорное",
+        "examples": [
+          {
+            "text": "He always wades in without knowing the facts.",
+            "translation": "Он всегда влезает, не зная фактов."
+          },
+          {
+            "text": "The minister waded into the debate.",
+            "translation": "Министр ввязался в дискуссию."
+          }
+        ],
+        "simpler": [
+          {
+            "word": "join",
+            "cefr": "A1",
+            "note": "нейтрально: «присоединиться», без резкости",
+            "example": {
+              "text": "The minister joined the debate.",
+              "translation": "Министр присоединился к дискуссии."
+            }
+          }
+        ]
+      }
+    ],
+    "grammar": [
+      "Чаще всего непереходный и требует предлога направления: wade across (через), wade into (в), wade through (сквозь), wade out (от берега).",
+      "Возможен и с прямым дополнением: wade the river — «перейти реку вброд», но wade across the river встречается чаще.",
+      "Wade through в значении «продираться через текст» не разделяется: wade through the report, а не wade the report through.",
+      "Wade in употребляется без дополнения, а wade into требует его: he waded in, но he waded into the argument."
+    ],
+    "collocations": [
+      {
+        "text": "wade across a river",
+        "translation": "перейти реку вброд"
+      },
+      {
+        "text": "wade through mud",
+        "translation": "брести по грязи"
+      },
+      {
+        "text": "wade through paperwork",
+        "translation": "продираться через кипу бумаг"
+      },
+      {
+        "text": "wade into a debate",
+        "translation": "ввязаться в дискуссию"
+      },
+      {
+        "text": "wading pool",
+        "translation": "детский бассейн, «лягушатник»",
+        "note": "американский вариант; в Великобритании — paddling pool"
+      },
+      {
+        "text": "wading bird",
+        "translation": "болотная птица",
+        "note": "длинноногая птица, которая ходит по мелководью"
+      }
+    ],
+    "etymology": {
+      "source_language": "древнеанглийский",
+      "source_word": "wadan",
+      "literal": "идти, продвигаться",
+      "century": "до 12 века (древнеанглийский период)",
+      "explanation": "Исконное германское слово, родственное немецкому waten «идти вброд». Родственно и латинскому vadum «брод». Сначала значило просто «идти вперёд», затем сузилось до «идти по воде»."
+    },
+    "mnemonics": [
+      "Wade ← water (A1): корни разные, но начало похоже. Вода → идти по воде.",
+      "Wade звучит как «вэйд», почти как «вейп»: вейпер бредёт по колено в густом пару, как в реке.",
+      "Программист в рыбацких сапогах бредёт по реке из логов и ищет баг на дне: это wade through the logs."
+    ]
+  }
+}
